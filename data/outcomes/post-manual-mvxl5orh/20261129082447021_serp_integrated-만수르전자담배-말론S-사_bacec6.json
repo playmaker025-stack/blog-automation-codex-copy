@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mvxl5orh",
+  "source": "serp",
+  "capturedAt": "2026-11-29T08:24:47.021Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261129082447021_serp_integrated-만수르전자담배-말론S-사_bacec6",
+  "target": {
+    "surface": "integrated",
+    "query": "만수르전자담배 말론S 사용기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수르전자담배 말론S 사용기",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 18,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224461274201",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223827602764",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224304878566",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223828894442",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224001541622",
+        "rank": 5
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224453253250",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224091470290",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223831864745",
+        "rank": 9
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224187138794",
+        "rank": 14
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
