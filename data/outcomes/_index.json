@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-29T03:24:53.797Z",
+  "updatedAt": "2026-11-29T04:44:56.240Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12888,27 +12888,29 @@
       "queries": {
         "integrated::칸탈 클랩튼 코일은 맛표현과": {
           "okAgeHours": [
-            0
+            0,
+            169
           ],
-          "lastCapturedAt": "2026-11-29T03:24:47.295Z",
-          "total": 2,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-11-29T03:24:47.295Z"
+          "lastCapturedAt": "2026-11-29T04:44:46.623Z",
+          "total": 3,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-29T04:44:46.623Z"
         },
         "blog_tab::칸탈 클랩튼 코일은 맛표현과": {
           "okAgeHours": [
-            0
+            0,
+            169
           ],
-          "lastCapturedAt": "2026-11-29T03:24:53.163Z",
-          "total": 2,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-11-29T03:24:53.163Z"
+          "lastCapturedAt": "2026-11-29T04:44:53.367Z",
+          "total": 3,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-11-29T04:44:53.367Z"
         }
       },
-      "lastCapturedAt": "2026-11-29T03:24:53.163Z",
-      "total": 4
+      "lastCapturedAt": "2026-11-29T04:44:53.367Z",
+      "total": 6
     },
     "post-manual-mwuglpj4": {
       "queries": {
@@ -13042,8 +13044,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-11-29T03:24:46.811Z",
-    "lastOkAt": "2026-11-28T11:24:46.038Z",
-    "consecutiveFailedRuns": 1
+    "lastRunAt": "2026-11-29T04:44:46.288Z",
+    "lastOkAt": "2026-11-29T04:44:46.288Z",
+    "consecutiveFailedRuns": 0
   }
 }
