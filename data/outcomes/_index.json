@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-29T08:24:56.632Z",
+  "updatedAt": "2026-11-29T09:04:57.022Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12735,28 +12735,30 @@
         "integrated::무화량 많은 폐호흡": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-11-22T09:05:22.409Z",
-          "total": 2,
+          "lastCapturedAt": "2026-11-29T09:04:47.248Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-22T09:05:22.409Z"
+          "lastAttemptAt": "2026-11-29T09:04:47.248Z"
         },
         "blog_tab::무화량 많은 폐호흡": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-11-22T09:05:29.180Z",
-          "total": 2,
+          "lastCapturedAt": "2026-11-29T09:04:54.323Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-22T09:05:29.180Z"
+          "lastAttemptAt": "2026-11-29T09:04:54.323Z"
         }
       },
-      "lastCapturedAt": "2026-11-22T09:05:29.180Z",
-      "total": 4
+      "lastCapturedAt": "2026-11-29T09:04:54.323Z",
+      "total": 6
     },
     "post-manual-mwltsj5j": {
       "queries": {
@@ -13072,8 +13074,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-11-29T08:24:46.723Z",
-    "lastOkAt": "2026-11-29T08:24:46.723Z",
+    "lastRunAt": "2026-11-29T09:04:46.732Z",
+    "lastOkAt": "2026-11-29T09:04:46.732Z",
     "consecutiveFailedRuns": 0
   }
 }

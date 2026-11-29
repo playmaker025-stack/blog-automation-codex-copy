@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwhmqcnj",
+  "source": "serp",
+  "capturedAt": "2026-11-29T09:04:47.248Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261129090447248_serp_integrated-무화량-많은-폐호흡_775206",
+  "target": {
+    "surface": "integrated",
+    "query": "무화량 많은 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화량 많은 폐호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 27,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224478066235",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224475775112",
+        "rank": 4
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224395287849",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "221183967965",
+        "rank": 12
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223037819126",
+        "rank": 14
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "221112079466",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223828766105",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220892384040",
+        "rank": 18
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223829793388",
+        "rank": 19
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224408708342",
+        "rank": 24
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224476660371",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
