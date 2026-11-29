@@ -2,42 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-ce19e0e3",
-      "product": "SUPA X3",
-      "field": "form",
-      "value": "박스모양",
-      "evidence": "완전히 박스모양도 아니고 굴곡져있어 그립감 되게 좋아요 굿",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
-      "id": "cand-fa3d99d9",
-      "product": "SUPA X3",
-      "field": "inhaleMode",
-      "value": "자동/버튼 겸용",
-      "evidence": "위에 위치한 버튼 은 파워버튼 이고용 눌러서 베이핑 가능하시고 누르지 않으셔도 오토베이핑이 가능해요",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
-      "id": "cand-3c1e7eea",
-      "product": "SUPA X3",
-      "field": "drawStyle",
-      "value": "입호흡",
-      "evidence": "저는 되도록이면 팟 을 갈아 줘야 하고 액상 을 채워 줘야 하는 기본적인 관리 가 필요한 일반적인 입호흡기기 를 추천드리지않고 일회용 디바이스 를 추천드리는데",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
       "id": "cand-058b7434",
       "product": "SUPA X3",
       "field": "wattControl",
@@ -5785,7 +5749,40 @@
       "postTitle": "폐호흡 전자담배 닷220W V2 모드기기 이야 이거 완전 요물! 인천 만수르",
       "extractedAt": "2026-11-29T06:53:50.455Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-70e1d62a",
+      "product": "옥스바 오네오",
+      "field": "wattRange",
+      "value": "40w",
+      "evidence": "성능 또한 나쁘지 않은게 빠때리가 1600mah에 출력이 무려 40w까지 나오고 팟 용량도 거의 4ml에 육박합니다.",
+      "postId": "post-manual-mx1hgxm2",
+      "postTitle": "부평 전자담배 만수르 옥스바 오네오 추천 리뷰 믿기 어렵겠지만 전세계 순위권입니다.",
+      "extractedAt": "2026-11-29T06:54:15.262Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-2a8e58f6",
+      "product": "옥스바 오네오",
+      "field": "podMl",
+      "value": "거의 4ml",
+      "evidence": "성능 또한 나쁘지 않은게 빠때리가 1600mah에 출력이 무려 40w까지 나오고 팟 용량도 거의 4ml에 육박합니다.",
+      "postId": "post-manual-mx1hgxm2",
+      "postTitle": "부평 전자담배 만수르 옥스바 오네오 추천 리뷰 믿기 어렵겠지만 전세계 순위권입니다.",
+      "extractedAt": "2026-11-29T06:54:15.262Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-06cae77e",
+      "product": "옥스바 오네오",
+      "field": "resistanceOhm",
+      "value": "0.4 / 0.6/ 0.8옴",
+      "evidence": "저항은 0.4 / 0.6/ 0.8옴으로 액상 장르에 취향에 맞게 쓸수 있겠습니다.",
+      "postId": "post-manual-mx1hgxm2",
+      "postTitle": "부평 전자담배 만수르 옥스바 오네오 추천 리뷰 믿기 어렵겠지만 전세계 순위권입니다.",
+      "extractedAt": "2026-11-29T06:54:15.262Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2026-11-29T06:53:51.250Z"
+  "updatedAt": "2026-11-29T06:54:15.850Z"
 }
