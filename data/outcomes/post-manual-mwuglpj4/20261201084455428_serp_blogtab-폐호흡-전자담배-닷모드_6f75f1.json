@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwuglpj4",
+  "source": "serp",
+  "capturedAt": "2026-12-01T08:44:55.428Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261201084455428_serp_blogtab-폐호흡-전자담배-닷모드_6f75f1",
+  "target": {
+    "surface": "blog_tab",
+    "query": "폐호흡 전자담배 닷모드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "폐호흡 전자담배 닷모드",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224490239865",
+        "rank": 4
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224406431446",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 20
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
