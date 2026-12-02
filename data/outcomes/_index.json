@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-02T11:05:13.871Z",
+  "updatedAt": "2026-12-02T12:04:52.144Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12980,13 +12980,14 @@
       "queries": {
         "integrated::부평 전자담배 맛있는": {
           "okAgeHours": [
-            0
+            0,
+            169
           ],
-          "lastCapturedAt": "2026-12-02T10:44:48.638Z",
-          "total": 2,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-02T10:44:48.638Z"
+          "lastCapturedAt": "2026-12-02T12:04:49.081Z",
+          "total": 3,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T12:04:49.081Z"
         },
         "blog_tab::부평 전자담배 맛있는": {
           "okAgeHours": [
@@ -13000,8 +13001,8 @@
           "lastAttemptAt": "2026-12-02T10:44:53.710Z"
         }
       },
-      "lastCapturedAt": "2026-12-02T10:44:53.710Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-02T12:04:49.081Z",
+      "total": 5
     },
     "post-manual-mwyztnq4": {
       "queries": {
@@ -13109,8 +13110,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-02T11:04:48.521Z",
-    "lastOkAt": "2026-12-02T10:44:48.272Z",
-    "consecutiveFailedRuns": 1
+    "lastRunAt": "2026-12-02T12:04:48.657Z",
+    "lastOkAt": "2026-12-02T12:04:48.657Z",
+    "consecutiveFailedRuns": 0
   }
 }
