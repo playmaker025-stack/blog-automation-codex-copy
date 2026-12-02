@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mww0k9jj",
+  "source": "serp",
+  "capturedAt": "2026-12-02T10:44:48.638Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261202104448638_serp_integrated-부평-전자담배-맛있는_b43ab0",
+  "target": {
+    "surface": "integrated",
+    "query": "부평 전자담배 맛있는"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
