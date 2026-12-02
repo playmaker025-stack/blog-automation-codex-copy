@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-02T12:24:59.158Z",
+  "updatedAt": "2026-12-02T15:25:25.805Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12769,72 +12769,78 @@
         "integrated::갈산동전자담배": {
           "okAgeHours": [
             2,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:05:00.296Z",
-          "total": 6,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:05:00.296Z"
+          "lastCapturedAt": "2026-12-02T15:25:02.830Z",
+          "total": 7,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:25:02.830Z"
         },
         "blog_tab::갈산동전자담배": {
           "okAgeHours": [
             2,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:05:04.607Z",
-          "total": 6,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:05:04.607Z"
+          "lastCapturedAt": "2026-12-02T15:25:09.644Z",
+          "total": 7,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:25:09.644Z"
         },
         "integrated::입호흡액상": {
           "okAgeHours": [
             2,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:05:08.918Z",
-          "total": 6,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:05:08.918Z"
+          "lastCapturedAt": "2026-12-02T15:25:15.968Z",
+          "total": 7,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:25:15.968Z"
         },
         "blog_tab::입호흡액상": {
           "okAgeHours": [
             2,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:05:13.233Z",
-          "total": 6,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:05:13.233Z"
+          "lastCapturedAt": "2026-12-02T15:25:22.941Z",
+          "total": 7,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:25:22.941Z"
         },
         "integrated::디저트액상": {
           "okAgeHours": [
             0,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:04:48.918Z",
-          "total": 5,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:04:48.918Z"
+          "lastCapturedAt": "2026-12-02T15:24:48.909Z",
+          "total": 6,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:24:48.909Z"
         },
         "blog_tab::디저트액상": {
           "okAgeHours": [
             0,
-            168
+            168,
+            344
           ],
-          "lastCapturedAt": "2026-12-02T11:04:54.754Z",
-          "total": 5,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 3,
-          "lastAttemptAt": "2026-12-02T11:04:54.754Z"
+          "lastCapturedAt": "2026-12-02T15:24:56.496Z",
+          "total": 6,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-02T15:24:56.496Z"
         }
       },
-      "lastCapturedAt": "2026-12-02T11:05:13.233Z",
-      "total": 34
+      "lastCapturedAt": "2026-12-02T15:25:22.941Z",
+      "total": 40
     },
     "post-manual-mwm3znp8": {
       "queries": {
@@ -13112,8 +13118,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-02T12:24:48.788Z",
-    "lastOkAt": "2026-12-02T12:24:48.788Z",
+    "lastRunAt": "2026-12-02T15:24:48.519Z",
+    "lastOkAt": "2026-12-02T15:24:48.519Z",
     "consecutiveFailedRuns": 0
   }
 }
