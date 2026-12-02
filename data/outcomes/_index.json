@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-02T06:04:48.954Z",
+  "updatedAt": "2026-12-02T07:25:16.313Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12769,70 +12769,70 @@
             2,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:24:58.666Z",
-          "total": 3,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:24:58.666Z"
+          "lastCapturedAt": "2026-12-02T07:24:58.712Z",
+          "total": 4,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:24:58.712Z"
         },
         "blog_tab::갈산동전자담배": {
           "okAgeHours": [
             2,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:25:05.538Z",
-          "total": 3,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:25:05.538Z"
+          "lastCapturedAt": "2026-12-02T07:25:04.312Z",
+          "total": 4,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:25:04.312Z"
         },
         "integrated::입호흡액상": {
           "okAgeHours": [
             2,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:25:11.904Z",
-          "total": 3,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:25:11.904Z"
+          "lastCapturedAt": "2026-12-02T07:25:08.681Z",
+          "total": 4,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:25:08.681Z"
         },
         "blog_tab::입호흡액상": {
           "okAgeHours": [
             2,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:25:18.984Z",
-          "total": 3,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:25:18.984Z"
+          "lastCapturedAt": "2026-12-02T07:25:14.313Z",
+          "total": 4,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:25:14.313Z"
         },
         "integrated::디저트액상": {
           "okAgeHours": [
             0,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:24:44.757Z",
-          "total": 2,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:24:44.757Z"
+          "lastCapturedAt": "2026-12-02T07:24:48.815Z",
+          "total": 3,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:24:48.815Z"
         },
         "blog_tab::디저트액상": {
           "okAgeHours": [
             0,
             168
           ],
-          "lastCapturedAt": "2026-11-25T07:24:52.372Z",
-          "total": 2,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T07:24:52.372Z"
+          "lastCapturedAt": "2026-12-02T07:24:54.369Z",
+          "total": 3,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T07:24:54.369Z"
         }
       },
-      "lastCapturedAt": "2026-11-25T07:25:18.984Z",
-      "total": 16
+      "lastCapturedAt": "2026-12-02T07:25:14.313Z",
+      "total": 22
     },
     "post-manual-mwm3znp8": {
       "queries": {
@@ -13106,8 +13106,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-02T06:04:48.350Z",
+    "lastRunAt": "2026-12-02T07:24:48.406Z",
     "lastOkAt": "2026-12-01T12:04:47.844Z",
-    "consecutiveFailedRuns": 0
+    "consecutiveFailedRuns": 1
   }
 }

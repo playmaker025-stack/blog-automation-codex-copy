@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwltsj5j",
+  "source": "serp",
+  "capturedAt": "2026-12-02T07:24:48.815Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261202072448815_serp_integrated-디저트액상_c2a93f",
+  "target": {
+    "surface": "integrated",
+    "query": "디저트액상"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
