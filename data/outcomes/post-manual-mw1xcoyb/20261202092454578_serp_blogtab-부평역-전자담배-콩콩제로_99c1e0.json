@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw1xcoyb",
+  "source": "serp",
+  "capturedAt": "2026-12-02T09:24:54.578Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261202092454578_serp_blogtab-부평역-전자담배-콩콩제로_99c1e0",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평역 전자담배 콩콩제로"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}

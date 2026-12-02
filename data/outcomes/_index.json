@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-02T08:45:17.634Z",
+  "updatedAt": "2026-12-02T09:24:55.147Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12177,26 +12177,26 @@
             244,
             336
           ],
-          "lastCapturedAt": "2026-11-18T09:24:41.301Z",
-          "total": 2,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-18T09:24:41.301Z"
+          "lastCapturedAt": "2026-12-02T09:24:48.786Z",
+          "total": 3,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T09:24:48.786Z"
         },
         "blog_tab::부평역 전자담배 콩콩제로": {
           "okAgeHours": [
             244,
             336
           ],
-          "lastCapturedAt": "2026-11-18T09:24:47.486Z",
-          "total": 2,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-18T09:24:47.486Z"
+          "lastCapturedAt": "2026-12-02T09:24:54.578Z",
+          "total": 3,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-02T09:24:54.578Z"
         }
       },
-      "lastCapturedAt": "2026-11-18T09:24:47.486Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-02T09:24:54.578Z",
+      "total": 6
     },
     "post-manual-mw64hnf5": {
       "queries": {
@@ -13106,8 +13106,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-02T08:44:48.374Z",
+    "lastRunAt": "2026-12-02T09:24:48.238Z",
     "lastOkAt": "2026-12-01T12:04:47.844Z",
-    "consecutiveFailedRuns": 2
+    "consecutiveFailedRuns": 3
   }
 }
