@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-02T12:04:52.144Z",
+  "updatedAt": "2026-12-02T12:24:59.158Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12841,28 +12841,30 @@
         "integrated::닷모드 닷 팟": {
           "okAgeHours": [
             0,
-            169
+            169,
+            336
           ],
-          "lastCapturedAt": "2026-11-25T13:24:45.626Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-02T12:24:49.256Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T13:24:45.626Z"
+          "lastAttemptAt": "2026-12-02T12:24:49.256Z"
         },
         "blog_tab::닷모드 닷 팟": {
           "okAgeHours": [
             0,
-            169
+            169,
+            336
           ],
-          "lastCapturedAt": "2026-11-25T13:44:44.718Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-02T12:24:56.418Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-25T13:44:44.718Z"
+          "lastAttemptAt": "2026-12-02T12:24:56.418Z"
         }
       },
-      "lastCapturedAt": "2026-11-25T13:44:44.718Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-02T12:24:56.418Z",
+      "total": 8
     },
     "post-manual-mwqc3asu": {
       "queries": {
@@ -13110,8 +13112,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-02T12:04:48.657Z",
-    "lastOkAt": "2026-12-02T12:04:48.657Z",
+    "lastRunAt": "2026-12-02T12:24:48.788Z",
+    "lastOkAt": "2026-12-02T12:24:48.788Z",
     "consecutiveFailedRuns": 0
   }
 }
