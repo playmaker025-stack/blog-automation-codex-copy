@@ -2,42 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-058b7434",
-      "product": "SUPA X3",
-      "field": "wattControl",
-      "value": "가능",
-      "evidence": "아래 위치한 버튼 은 와트 출력 조절 이 가능합니다 ! 와트조절 도 쉽고 간단한데 영상 보여드릴게용",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
-      "id": "cand-ff7fa4b3",
-      "product": "SUPA X3",
-      "field": "wattRange",
-      "value": "12W ~ 20W",
-      "evidence": "와트는 12W ~ 20W 이내로 조절 가능 하고 출력에 따라 맛표현과 타격감도 달라지기에 맘에 안드는 맛을 구매 하셨더라도 이 기능으로 타협을 볼수있겠네용",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
-      "id": "cand-173c8d0e",
-      "product": "SUPA X3",
-      "field": "airflowControl",
-      "value": "가능",
-      "evidence": "하단 에는 에어홀 조절바",
-      "postId": "post-manual-mt87qx6m",
-      "postTitle": "산곡동전자담배 SUPA X3 수파 일회용 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:17:45.729Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.798Z"
-    },
-    {
       "id": "cand-6df2ab8c",
       "product": "SUPA X3",
       "field": "batteryRechargeable",
@@ -5782,7 +5746,40 @@
       "postTitle": "부평 전자담배 만수르 옥스바 오네오 추천 리뷰 믿기 어렵겠지만 전세계 순위권입니다.",
       "extractedAt": "2026-11-29T06:54:15.262Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-0c65b7eb",
+      "product": "메가킥 제로 민트 아이스",
+      "field": "liquidMl",
+      "value": "30ml",
+      "evidence": "용량은 30ml이고 니코틴 함유량은 제로라서 무니코 입니당",
+      "postId": "post-manual-mx79eis8",
+      "postTitle": "부평 전자담배 만수르 베이포 입호흡 액상 2종 후기!",
+      "extractedAt": "2026-12-03T07:55:07.931Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-1e7725ca",
+      "product": "메가엣지 플럼",
+      "field": "liquidMl",
+      "value": "30ml",
+      "evidence": "용량은 30ml이고 니코틴 함유량은 0.98% (9.8mg)입니다",
+      "postId": "post-manual-mx79eis8",
+      "postTitle": "부평 전자담배 만수르 베이포 입호흡 액상 2종 후기!",
+      "extractedAt": "2026-12-03T07:55:07.931Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-37491ea9",
+      "product": "메가엣지 플럼",
+      "field": "nicotinePercent",
+      "value": "0.98%",
+      "evidence": "용량은 30ml이고 니코틴 함유량은 0.98% (9.8mg)입니다",
+      "postId": "post-manual-mx79eis8",
+      "postTitle": "부평 전자담배 만수르 베이포 입호흡 액상 2종 후기!",
+      "extractedAt": "2026-12-03T07:55:07.931Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2026-11-29T06:54:15.850Z"
+  "updatedAt": "2026-12-03T07:55:08.542Z"
 }
