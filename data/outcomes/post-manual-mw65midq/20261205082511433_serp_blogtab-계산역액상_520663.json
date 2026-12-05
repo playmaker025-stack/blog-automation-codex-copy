@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw65midq",
+  "source": "serp",
+  "capturedAt": "2026-12-05T08:25:11.433Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261205082511433_serp_blogtab-계산역액상_520663",
+  "target": {
+    "surface": "blog_tab",
+    "query": "계산역액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "계산역액상",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224468430088",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224282236121",
+        "rank": 22
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224413829217",
+        "rank": 25
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224286543558",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
