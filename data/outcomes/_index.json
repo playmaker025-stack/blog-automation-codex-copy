@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-05T09:25:00.796Z",
+  "updatedAt": "2026-12-05T11:25:00.612Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12889,28 +12889,30 @@
         "integrated::부평 전자담배 만수르점": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-11-28T11:24:46.576Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-05T11:24:51.426Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-28T11:24:46.576Z"
+          "lastAttemptAt": "2026-12-05T11:24:51.426Z"
         },
         "blog_tab::부평 전자담배 만수르점": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-11-28T11:24:53.573Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-05T11:24:57.929Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-28T11:24:53.573Z"
+          "lastAttemptAt": "2026-12-05T11:24:57.929Z"
         }
       },
-      "lastCapturedAt": "2026-11-28T11:24:53.573Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-05T11:24:57.929Z",
+      "total": 6
     },
     "post-manual-mwraerg2": {
       "queries": {
@@ -13212,8 +13214,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-05T09:24:50.766Z",
-    "lastOkAt": "2026-12-05T09:24:50.766Z",
+    "lastRunAt": "2026-12-05T11:24:50.749Z",
+    "lastOkAt": "2026-12-05T11:24:50.749Z",
     "consecutiveFailedRuns": 0
   }
 }
