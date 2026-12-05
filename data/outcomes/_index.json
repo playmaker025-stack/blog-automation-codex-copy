@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-05T07:04:51.308Z",
+  "updatedAt": "2026-12-05T07:45:00.389Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12205,28 +12205,30 @@
         "integrated::남동구 전자담배 다양한": {
           "okAgeHours": [
             174,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-11-21T07:44:42.470Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-05T07:44:50.902Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-21T07:44:42.470Z"
+          "lastAttemptAt": "2026-12-05T07:44:50.902Z"
         },
         "blog_tab::남동구 전자담배 다양한": {
           "okAgeHours": [
             174,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-11-21T07:44:48.734Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-05T07:44:57.845Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-21T07:44:48.734Z"
+          "lastAttemptAt": "2026-12-05T07:44:57.845Z"
         }
       },
-      "lastCapturedAt": "2026-11-21T07:44:48.734Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-05T07:44:57.845Z",
+      "total": 6
     },
     "post-manual-mw65midq": {
       "queries": {
@@ -13172,8 +13174,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-05T07:04:50.762Z",
-    "lastOkAt": "2026-12-04T12:44:50.059Z",
+    "lastRunAt": "2026-12-05T07:44:50.584Z",
+    "lastOkAt": "2026-12-05T07:44:50.584Z",
     "consecutiveFailedRuns": 0
   }
 }
