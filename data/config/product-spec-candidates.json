@@ -2,18 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-1da3aa31",
-      "product": "닷투엑스",
-      "field": "charging",
-      "value": "C타입",
-      "evidence": "충전 : C타입",
-      "postId": "post-manual-mt87rzfg",
-      "postTitle": "상동전자담배 닷투엑스 입호흡 전담 후기 만수르",
-      "extractedAt": "2026-08-25T05:18:26.803Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.797Z"
-    },
-    {
       "id": "cand-550c501c",
       "product": "닷투엑스",
       "field": "drawStyle",
@@ -5769,7 +5757,18 @@
       "postTitle": "인천 전자담배 무화량 좋은 폐호흡 모드기기 로스트베이프 켄타우루스 M200 한정판 에디션 입고",
       "extractedAt": "2026-12-05T09:16:41.255Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-1af915bc",
+      "product": "도조 오팔 제로 플러스",
+      "field": "form",
+      "value": "일회용",
+      "evidence": "DOJO OPAL이 뭐냐면 애초에 일회용을 쓰시던 분들이면 잘 아시겠지만 아예 관심이 없었다면 잘 모르실수도 있겠습니다.",
+      "postId": "post-manual-mxbjm2si",
+      "postTitle": "일회용 전자담배 도조 오팔 제로 플러스 리뷰 후기 부평 만수르 전자담배",
+      "extractedAt": "2026-12-06T07:51:59.668Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2026-12-05T09:16:41.973Z"
+  "updatedAt": "2026-12-06T07:52:00.376Z"
 }
