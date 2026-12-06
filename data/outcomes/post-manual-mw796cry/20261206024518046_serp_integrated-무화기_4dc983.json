@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw796cry",
+  "source": "serp",
+  "capturedAt": "2026-12-06T02:45:18.046Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261206024518046_serp_integrated-무화기_4dc983",
+  "target": {
+    "surface": "integrated",
+    "query": "무화기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화기",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 23,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224503035074",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224468407841",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224469048063",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224405046760",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
