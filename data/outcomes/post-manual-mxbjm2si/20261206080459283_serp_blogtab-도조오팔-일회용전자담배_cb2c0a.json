@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxbjm2si",
+  "source": "serp",
+  "capturedAt": "2026-12-06T08:04:59.283Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261206080459283_serp_blogtab-도조오팔-일회용전자담배_cb2c0a",
+  "target": {
+    "surface": "blog_tab",
+    "query": "도조오팔 일회용전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "도조오팔 일회용전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 14,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224501465735",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224506152885",
+        "rank": 14
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
