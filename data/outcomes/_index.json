@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-07T06:45:02.419Z",
+  "updatedAt": "2026-12-07T07:45:02.623Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13126,27 +13126,29 @@
       "queries": {
         "integrated::부천전자담배 델리 제로": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-11-30T08:04:47.990Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-07T07:44:52.889Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-30T08:04:47.990Z"
+          "lastAttemptAt": "2026-12-07T07:44:52.889Z"
         },
         "blog_tab::부천전자담배 델리 제로": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-11-30T08:04:54.958Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-07T07:44:59.935Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-30T08:04:54.958Z"
+          "lastAttemptAt": "2026-12-07T07:44:59.935Z"
         }
       },
-      "lastCapturedAt": "2026-11-30T08:04:54.958Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-07T07:44:59.935Z",
+      "total": 4
     },
     "post-manual-mx79eis8": {
       "queries": {
@@ -13280,8 +13282,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-07T06:44:52.420Z",
-    "lastOkAt": "2026-12-07T06:44:52.420Z",
+    "lastRunAt": "2026-12-07T07:44:52.532Z",
+    "lastOkAt": "2026-12-07T07:44:52.532Z",
     "consecutiveFailedRuns": 0
   }
 }

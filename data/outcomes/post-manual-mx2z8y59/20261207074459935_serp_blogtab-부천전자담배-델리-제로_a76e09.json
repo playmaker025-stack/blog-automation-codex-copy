@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mx2z8y59",
+  "source": "serp",
+  "capturedAt": "2026-12-07T07:44:59.935Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261207074459935_serp_blogtab-부천전자담배-델리-제로_a76e09",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부천전자담배 델리 제로"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부천전자담배 델리 제로",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 27,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224498468137",
+        "rank": 1
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
