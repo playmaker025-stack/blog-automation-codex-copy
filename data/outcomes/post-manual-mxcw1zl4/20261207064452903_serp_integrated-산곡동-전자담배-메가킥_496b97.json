@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxcw1zl4",
+  "source": "serp",
+  "capturedAt": "2026-12-07T06:44:52.903Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261207064452903_serp_integrated-산곡동-전자담배-메가킥_496b97",
+  "target": {
+    "surface": "integrated",
+    "query": "산곡동 전자담배 메가킥"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "산곡동 전자담배 메가킥",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 34,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224507292646",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224226770455",
+        "rank": 12
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
