@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwagobr1",
+  "source": "serp",
+  "capturedAt": "2026-12-08T08:45:40.863Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261208084540863_serp_blogtab-다비도프_262c31",
+  "target": {
+    "surface": "blog_tab",
+    "query": "다비도프"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "다비도프",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 10,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224491965546",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224471923059",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
