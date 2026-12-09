@@ -2,54 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-16996e08",
-      "product": "엘프바 조인원 아이스",
-      "field": "batteryMah",
-      "value": "1000mAh",
-      "evidence": "기기의 경우에는 아까 말씀 드렸듯이 충전하며 계속 사용 가능한데 배터리 용량은 1000mAh 이고 5V2A 고속충전 이 가능하답니다!",
-      "postId": "post-manual-mt87suy8",
-      "postTitle": "청천동전자담배 엘프바 조인원 아이스 20000퍼프 일회용 전담 만수르 후기!!",
-      "extractedAt": "2026-08-25T05:19:09.883Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.797Z"
-    },
-    {
-      "id": "cand-ea615344",
-      "product": "엘프바 조인원 아이스",
-      "field": "batteryRechargeable",
-      "value": "가능",
-      "evidence": "기기는 그대로 버리지 않고 충전하며 사용가능하고",
-      "postId": "post-manual-mt87suy8",
-      "postTitle": "청천동전자담배 엘프바 조인원 아이스 20000퍼프 일회용 전담 만수르 후기!!",
-      "extractedAt": "2026-08-25T05:19:09.883Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.797Z"
-    },
-    {
-      "id": "cand-198ce29a",
-      "product": "엘프바 조인원 아이스",
-      "field": "charging",
-      "value": "5V2A 고속충전",
-      "evidence": "배터리 용량은 1000mAh 이고 5V2A 고속충전 이 가능하답니다!",
-      "postId": "post-manual-mt87suy8",
-      "postTitle": "청천동전자담배 엘프바 조인원 아이스 20000퍼프 일회용 전담 만수르 후기!!",
-      "extractedAt": "2026-08-25T05:19:09.883Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.797Z"
-    },
-    {
-      "id": "cand-690ddfd4",
-      "product": "엘프바 조인원 아이스",
-      "field": "liquidRefillable",
-      "value": "불가",
-      "evidence": "이놈 기기와 팟을 따로 분리 가능 한 일회용 제품입니다!",
-      "postId": "post-manual-mt87suy8",
-      "postTitle": "청천동전자담배 엘프바 조인원 아이스 20000퍼프 일회용 전담 만수르 후기!!",
-      "extractedAt": "2026-08-25T05:19:09.883Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.797Z"
-    },
-    {
       "id": "cand-5fc7bf75",
       "product": "엘프바 조인원 아이스",
       "field": "podMl",
@@ -5760,7 +5712,51 @@
       "postTitle": "산곡동 전자담배 메가킥 입호흡 액상 4종 추천!",
       "extractedAt": "2026-12-07T06:28:08.064Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-a4d30d04",
+      "product": "슈퍼쿨 오렌지 레몬에이드",
+      "field": "liquidMl",
+      "value": "60ml",
+      "evidence": "용량은 60ml이고 니코틴 함량은 3MG VG:30 PG:70입니다.",
+      "postId": "post-manual-mxfvjodf",
+      "postTitle": "부평 전자담배 슈퍼쿨 폐호흡 액상 2종 추천!",
+      "extractedAt": "2026-12-09T08:37:10.647Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-41e54962",
+      "product": "슈퍼쿨 오렌지 레몬에이드",
+      "field": "nicotinePercent",
+      "value": "3MG",
+      "evidence": "용량은 60ml이고 니코틴 함량은 3MG VG:30 PG:70입니다.",
+      "postId": "post-manual-mxfvjodf",
+      "postTitle": "부평 전자담배 슈퍼쿨 폐호흡 액상 2종 추천!",
+      "extractedAt": "2026-12-09T08:37:10.647Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-6335e1e3",
+      "product": "슈퍼쿨 리치 용안",
+      "field": "liquidMl",
+      "value": "60ml",
+      "evidence": "용량은 60ml이고 니코틴 함량은 3MG VG:30 PG:70입니다.",
+      "postId": "post-manual-mxfvjodf",
+      "postTitle": "부평 전자담배 슈퍼쿨 폐호흡 액상 2종 추천!",
+      "extractedAt": "2026-12-09T08:37:10.647Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-5f4f644a",
+      "product": "슈퍼쿨 리치 용안",
+      "field": "nicotinePercent",
+      "value": "3MG",
+      "evidence": "용량은 60ml이고 니코틴 함량은 3MG VG:30 PG:70입니다.",
+      "postId": "post-manual-mxfvjodf",
+      "postTitle": "부평 전자담배 슈퍼쿨 폐호흡 액상 2종 추천!",
+      "extractedAt": "2026-12-09T08:37:10.647Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2026-12-07T06:28:09.044Z"
+  "updatedAt": "2026-12-09T08:37:11.670Z"
 }
