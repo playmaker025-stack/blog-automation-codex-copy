@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mww0k9jj",
+  "source": "serp",
+  "capturedAt": "2026-12-09T10:44:54.685Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261209104454685_serp_blogtab-부평-전자담배-맛있는_8678ff",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평 전자담배 맛있는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 맛있는",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224491965546",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224358595068",
+        "rank": 10
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224224880775",
+        "rank": 25
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224453253250",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
