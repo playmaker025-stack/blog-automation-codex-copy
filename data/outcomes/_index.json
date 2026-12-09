@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T05:44:54.744Z",
+  "updatedAt": "2026-12-09T08:45:05.009Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13293,11 +13293,37 @@
       },
       "lastCapturedAt": "2026-12-07T06:45:00.076Z",
       "total": 2
+    },
+    "post-manual-mxfvjodf": {
+      "queries": {
+        "integrated::부평 전자담배 슈퍼쿨": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-09T08:44:55.247Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-09T08:44:55.247Z"
+        },
+        "blog_tab::부평 전자담배 슈퍼쿨": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-09T08:45:02.461Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-09T08:45:02.461Z"
+        }
+      },
+      "lastCapturedAt": "2026-12-09T08:45:02.461Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2026-12-09T05:44:54.187Z",
-    "lastOkAt": "2026-12-08T11:24:53.795Z",
+    "lastRunAt": "2026-12-09T08:44:54.312Z",
+    "lastOkAt": "2026-12-09T08:44:54.312Z",
     "consecutiveFailedRuns": 0
   }
 }

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxfvjodf",
+  "source": "serp",
+  "capturedAt": "2026-12-09T08:44:55.247Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261209084455247_serp_integrated-부평-전자담배-슈퍼쿨_8168db",
+  "target": {
+    "surface": "integrated",
+    "query": "부평 전자담배 슈퍼쿨"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 슈퍼쿨",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 39,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223984322617",
+        "rank": 37
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
