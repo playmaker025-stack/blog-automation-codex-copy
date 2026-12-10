@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-10T07:25:05.262Z",
+  "updatedAt": "2026-12-10T10:45:04.358Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13198,27 +13198,29 @@
       "queries": {
         "integrated::만수르 베이프 얼리버드": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-03T11:24:49.863Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-10T10:44:55.603Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-03T11:24:49.863Z"
+          "lastAttemptAt": "2026-12-10T10:44:55.603Z"
         },
         "blog_tab::만수르 베이프 얼리버드": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-03T11:24:55.865Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-10T10:45:02.119Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-03T11:24:55.865Z"
+          "lastAttemptAt": "2026-12-10T10:45:02.119Z"
         }
       },
-      "lastCapturedAt": "2026-12-03T11:24:55.865Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-10T10:45:02.119Z",
+      "total": 4
     },
     "post-manual-mxa7702i": {
       "queries": {
@@ -13326,8 +13328,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-10T07:24:55.229Z",
-    "lastOkAt": "2026-12-10T07:24:55.229Z",
+    "lastRunAt": "2026-12-10T10:44:55.123Z",
+    "lastOkAt": "2026-12-10T10:44:55.123Z",
     "consecutiveFailedRuns": 0
   }
 }

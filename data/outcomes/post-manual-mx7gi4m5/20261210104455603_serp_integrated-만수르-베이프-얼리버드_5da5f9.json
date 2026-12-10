@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mx7gi4m5",
+  "source": "serp",
+  "capturedAt": "2026-12-10T10:44:55.603Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261210104455603_serp_integrated-만수르-베이프-얼리버드_5da5f9",
+  "target": {
+    "surface": "integrated",
+    "query": "만수르 베이프 얼리버드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수르 베이프 얼리버드",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 1,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224503035074",
+        "rank": 1
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
