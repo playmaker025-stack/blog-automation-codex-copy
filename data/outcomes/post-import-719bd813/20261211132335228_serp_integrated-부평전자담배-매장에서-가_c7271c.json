@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-719bd813",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:23:35.228Z",
+  "postAgeHours": 6589,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211132335228_serp_integrated-부평전자담배-매장에서-가_c7271c",
+  "target": {
+    "surface": "integrated",
+    "query": "부평전자담배 매장에서 가장"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 매장에서 가장",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 10,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224427045485",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224486296946",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224512647893",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

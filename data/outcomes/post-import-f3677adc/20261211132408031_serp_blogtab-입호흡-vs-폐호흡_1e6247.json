@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-f3677adc",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:24:08.031Z",
+  "postAgeHours": 6565,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211132408031_serp_blogtab-입호흡-vs-폐호흡_1e6247",
+  "target": {
+    "surface": "blog_tab",
+    "query": "입호흡 vs 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "입호흡 vs 폐호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224396167944",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224360766083",
+        "rank": 16
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

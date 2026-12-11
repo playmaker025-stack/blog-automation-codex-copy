@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-b2691864",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:23:02.755Z",
+  "postAgeHours": 6613,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211132302755_serp_blogtab-그래피티2-vs-그래피티3_d31880",
+  "target": {
+    "surface": "blog_tab",
+    "query": "그래피티2 vs 그래피티3"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "그래피티2 vs 그래피티3",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224212618496",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224196934494",
+        "rank": 21
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

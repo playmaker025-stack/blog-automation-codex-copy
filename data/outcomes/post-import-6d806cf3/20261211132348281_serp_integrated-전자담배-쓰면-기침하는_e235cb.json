@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-6d806cf3",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:23:48.281Z",
+  "postAgeHours": 6589,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211132348281_serp_integrated-전자담배-쓰면-기침하는_e235cb",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 쓰면 기침하는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 쓰면 기침하는",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 3,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
