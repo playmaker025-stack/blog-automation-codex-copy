@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-704ae75896",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:23:19.896Z",
+  "postAgeHours": 5753,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211172319896_serp_integrated-부개동-전자담배-처음_e9a9d6",
+  "target": {
+    "surface": "integrated",
+    "query": "부개동 전자담배 처음"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부개동 전자담배 처음",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 19,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224254880929",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224232580002",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223970665546",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224427045485",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223969318812",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224290681822",
+        "rank": 13
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223968247166",
+        "rank": 15
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224295089906",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

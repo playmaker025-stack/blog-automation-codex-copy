@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-ff82669480",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:23:01.410Z",
+  "postAgeHours": 5777,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211172301410_serp_blogtab-전자담배-액상-입에_493a6e",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상 입에"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상 입에",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 25
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224498468137",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

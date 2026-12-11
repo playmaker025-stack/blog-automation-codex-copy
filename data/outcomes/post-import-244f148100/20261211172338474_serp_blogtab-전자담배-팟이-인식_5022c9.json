@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-244f148100",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:23:38.474Z",
+  "postAgeHours": 5753,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211172338474_serp_blogtab-전자담배-팟이-인식_5022c9",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 팟이 인식"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 팟이 인식",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224157456326",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224194575061",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224344003193",
+        "rank": 19
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
