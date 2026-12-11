@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mrbo3baf",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:03:09.198Z",
+  "postAgeHours": 3757,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211190309198_serp_integrated-부평전자담배-크로스미니6_e15eaa",
+  "target": {
+    "surface": "integrated",
+    "query": "부평전자담배 크로스미니6 vs"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 크로스미니6 vs",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 14,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224340378304",
+        "rank": 1
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mralr041",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:03:02.880Z",
+  "postAgeHours": 3775,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211190302880_serp_blogtab-전자담배-액상을-바꿀_89b0fb",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상을 바꿀"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상을 바꿀",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 9,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224339591207",
+        "rank": 9
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
