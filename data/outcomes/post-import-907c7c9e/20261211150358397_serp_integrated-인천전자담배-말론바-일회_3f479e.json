@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-907c7c9e",
+  "source": "serp",
+  "capturedAt": "2026-12-11T15:03:58.397Z",
+  "postAgeHours": 6231,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211150358397_serp_integrated-인천전자담배-말론바-일회_3f479e",
+  "target": {
+    "surface": "integrated",
+    "query": "인천전자담배 말론바 일회용"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 말론바 일회용",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 18,
+    "searchedResultLimit": 19,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224453253250",
+        "rank": 4
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224365923075",
+        "rank": 5
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224236314484",
+        "rank": 13
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224231483313",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
