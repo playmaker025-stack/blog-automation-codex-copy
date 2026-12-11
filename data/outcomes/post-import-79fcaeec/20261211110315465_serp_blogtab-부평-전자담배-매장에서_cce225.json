@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-79fcaeec",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:03:15.465Z",
+  "postAgeHours": 6875,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211110315465_serp_blogtab-부평-전자담배-매장에서_cce225",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평 전자담배 매장에서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 매장에서",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224301960336",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224455875422",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224461274201",
+        "rank": 13
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224346348410",
+        "rank": 19
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224427045485",
+        "rank": 24
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224415853960",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-d3256aea",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:03:41.452Z",
+  "postAgeHours": 6851,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211110341452_serp_blogtab-베놈-아스트로-MK3_82f9ac",
+  "target": {
+    "surface": "blog_tab",
+    "query": "베놈 아스트로 MK3"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "베놈 아스트로 MK3",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224164492213",
+        "rank": 21
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

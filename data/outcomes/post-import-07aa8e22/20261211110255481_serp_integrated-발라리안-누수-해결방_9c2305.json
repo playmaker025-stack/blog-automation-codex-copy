@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-07aa8e22",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:02:55.481Z",
+  "postAgeHours": 6875,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211110255481_serp_integrated-발라리안-누수-해결방_9c2305",
+  "target": {
+    "surface": "integrated",
+    "query": "발라리안 누수 해결방"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "발라리안 누수 해결방",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 7,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224199324118",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224338082019",
+        "rank": 2
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

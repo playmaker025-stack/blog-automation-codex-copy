@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-d3256aea",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:03:34.733Z",
+  "postAgeHours": 6851,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211110334733_serp_integrated-베놈-아스트로-MK3_b031fc",
+  "target": {
+    "surface": "integrated",
+    "query": "베놈 아스트로 MK3"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "베놈 아스트로 MK3",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 29,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224129547631",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

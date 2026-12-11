@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-6d13341a",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:03:54.113Z",
+  "postAgeHours": 6851,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211110354113_serp_blogtab-부평구청-전자담배-입호흡_d35a94",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평구청 전자담배 입호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평구청 전자담배 입호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224019076773",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224167899721",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224346348410",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224289508330",
+        "rank": 9
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224264935958",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224295302695",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224284661872",
+        "rank": 17
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224236314484",
+        "rank": 18
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224278096804",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
