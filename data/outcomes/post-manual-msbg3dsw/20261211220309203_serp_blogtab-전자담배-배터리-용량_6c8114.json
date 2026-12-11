@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-msbg3dsw",
+  "source": "serp",
+  "capturedAt": "2026-12-11T22:03:09.203Z",
+  "postAgeHours": 3159,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211220309203_serp_blogtab-전자담배-배터리-용량_6c8114",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 배터리 용량"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 배터리 용량",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224396167944",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

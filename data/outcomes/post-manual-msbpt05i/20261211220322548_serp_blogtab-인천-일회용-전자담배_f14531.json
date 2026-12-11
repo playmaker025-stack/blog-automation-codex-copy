@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-msbpt05i",
+  "source": "serp",
+  "capturedAt": "2026-12-11T22:03:22.548Z",
+  "postAgeHours": 3155,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211220322548_serp_blogtab-인천-일회용-전자담배_f14531",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 일회용 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 일회용 전자담배",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224501465735",
+        "rank": 11
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224435119042",
+        "rank": 16
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

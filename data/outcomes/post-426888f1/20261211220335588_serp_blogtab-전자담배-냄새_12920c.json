@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-426888f1",
+  "source": "serp",
+  "capturedAt": "2026-12-11T22:03:35.588Z",
+  "postAgeHours": 3134,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211220335588_serp_blogtab-전자담배-냄새_12920c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 냄새"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 냄새",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 29,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224387703192",
+        "rank": 26
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224366844975",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
