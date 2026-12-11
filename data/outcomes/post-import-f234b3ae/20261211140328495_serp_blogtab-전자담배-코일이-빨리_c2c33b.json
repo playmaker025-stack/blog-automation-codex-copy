@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-f234b3ae",
+  "source": "serp",
+  "capturedAt": "2026-12-11T14:03:28.495Z",
+  "postAgeHours": 6494,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211140328495_serp_blogtab-전자담배-코일이-빨리_c2c33b",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 코일이 빨리"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 코일이 빨리",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224218767162",
+        "rank": 5
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224243215965",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224408594214",
+        "rank": 19
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
