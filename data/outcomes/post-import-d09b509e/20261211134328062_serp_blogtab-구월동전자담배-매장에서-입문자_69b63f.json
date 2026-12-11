@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-d09b509e",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:43:28.062Z",
+  "postAgeHours": 6542,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211134328062_serp_blogtab-구월동전자담배-매장에서-입문자_69b63f",
+  "target": {
+    "surface": "blog_tab",
+    "query": "구월동전자담배 매장에서 입문자가"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동전자담배 매장에서 입문자가",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224211530647",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224435119042",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224242669366",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224346587073",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224093237305",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224198373019",
+        "rank": 20
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224117744480",
+        "rank": 23
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224096074626",
+        "rank": 26
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224087773782",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

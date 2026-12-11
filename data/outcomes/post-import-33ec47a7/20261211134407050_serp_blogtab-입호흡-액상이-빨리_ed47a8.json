@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-33ec47a7",
+  "source": "serp",
+  "capturedAt": "2026-12-11T13:44:07.050Z",
+  "postAgeHours": 6518,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211134407050_serp_blogtab-입호흡-액상이-빨리_ed47a8",
+  "target": {
+    "surface": "blog_tab",
+    "query": "입호흡 액상이 빨리"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "입호흡 액상이 빨리",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 21,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224217132992",
+        "rank": 21
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224288091222",
+        "rank": 26
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224482203220",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
