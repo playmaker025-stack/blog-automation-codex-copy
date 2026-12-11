@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-625b437e",
+  "source": "serp",
+  "capturedAt": "2026-12-11T14:23:13.760Z",
+  "postAgeHours": 6446,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211142313760_serp_blogtab-릴렉스-후노즈-전자담배_4611c5",
+  "target": {
+    "surface": "blog_tab",
+    "query": "릴렉스 후노즈 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "릴렉스 후노즈 전자담배",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 29,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224219913172",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224221496892",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224221110021",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
