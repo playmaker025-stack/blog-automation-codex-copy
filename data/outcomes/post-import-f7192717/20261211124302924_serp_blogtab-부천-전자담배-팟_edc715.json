@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-f7192717",
+  "source": "serp",
+  "capturedAt": "2026-12-11T12:43:02.924Z",
+  "postAgeHours": 6733,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211124302924_serp_blogtab-부천-전자담배-팟_edc715",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부천 전자담배 팟"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부천 전자담배 팟",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 17,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224329094040",
+        "rank": 13
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224207174362",
+        "rank": 17
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224381332631",
+        "rank": 18
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224388730074",
+        "rank": 26
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224479422982",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

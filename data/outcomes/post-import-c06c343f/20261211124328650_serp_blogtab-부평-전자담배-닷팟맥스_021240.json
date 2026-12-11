@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-c06c343f",
+  "source": "serp",
+  "capturedAt": "2026-12-11T12:43:28.650Z",
+  "postAgeHours": 6709,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211124328650_serp_blogtab-부평-전자담배-닷팟맥스_021240",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평 전자담배 닷팟맥스"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 닷팟맥스",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224208075783",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224479422982",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224482538807",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224209102690",
+        "rank": 9
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 15
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224143782159",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

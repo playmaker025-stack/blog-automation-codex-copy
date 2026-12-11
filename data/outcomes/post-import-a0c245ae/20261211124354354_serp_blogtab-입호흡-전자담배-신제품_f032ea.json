@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-a0c245ae",
+  "source": "serp",
+  "capturedAt": "2026-12-11T12:43:54.354Z",
+  "postAgeHours": 6685,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211124354354_serp_blogtab-입호흡-전자담배-신제품_f032ea",
+  "target": {
+    "surface": "blog_tab",
+    "query": "입호흡 전자담배 신제품"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "입호흡 전자담배 신제품",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224209081110",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
