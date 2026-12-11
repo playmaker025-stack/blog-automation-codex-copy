@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-6de3673d",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:23:55.451Z",
+  "postAgeHours": 3637,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211192355451_serp_blogtab-인천-부천-상동_c32bad",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 부천 상동"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 부천 상동",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

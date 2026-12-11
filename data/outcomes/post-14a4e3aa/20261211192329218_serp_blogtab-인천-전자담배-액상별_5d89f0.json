@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-14a4e3aa",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:23:29.218Z",
+  "postAgeHours": 3681,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211192329218_serp_blogtab-인천-전자담배-액상별_5d89f0",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 전자담배 액상별"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 전자담배 액상별",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224497269122",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224298313996",
+        "rank": 14
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
