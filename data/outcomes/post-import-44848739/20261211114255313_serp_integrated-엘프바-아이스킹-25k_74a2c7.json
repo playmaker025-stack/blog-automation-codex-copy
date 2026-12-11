@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-44848739",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:42:55.313Z",
+  "postAgeHours": 11988,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211114255313_serp_integrated-엘프바-아이스킹-25k_74a2c7",
+  "target": {
+    "surface": "integrated",
+    "query": "엘프바 아이스킹 25k"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "엘프바 아이스킹 25k",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 13,
+    "searchedResultLimit": 17,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "223952608333",
+        "rank": 13
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

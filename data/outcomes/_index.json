@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T11:24:08.897Z",
+  "updatedAt": "2026-12-11T11:44:09.277Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -648,157 +648,169 @@
       "queries": {
         "integrated::엘프바 아이스킹 25k": {
           "okAgeHours": [
-            11316
+            11316,
+            11988
           ],
-          "lastCapturedAt": "2026-11-13T11:44:38.264Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:42:55.313Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:44:38.264Z"
+          "lastAttemptAt": "2026-12-11T11:42:55.313Z"
         },
         "blog_tab::엘프바 아이스킹 25k": {
           "okAgeHours": [
-            11316
+            11316,
+            11988
           ],
-          "lastCapturedAt": "2026-11-13T11:44:44.584Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:02.096Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:44:44.584Z"
+          "lastAttemptAt": "2026-12-11T11:43:02.096Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:44:44.584Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:43:02.096Z",
+      "total": 4
     },
     "post-import-2bbdd188": {
       "queries": {
         "integrated::만수동 전자담배 만수르": {
           "okAgeHours": [
-            10980
+            10980,
+            11652
           ],
-          "lastCapturedAt": "2026-11-13T11:44:50.802Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:08.277Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:44:50.802Z"
+          "lastAttemptAt": "2026-12-11T11:43:08.277Z"
         },
         "blog_tab::만수동 전자담배 만수르": {
           "okAgeHours": [
-            10980
+            10980,
+            11652
           ],
-          "lastCapturedAt": "2026-11-13T11:44:57.188Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:14.909Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:44:57.188Z"
+          "lastAttemptAt": "2026-12-11T11:43:14.909Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:44:57.188Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:43:14.909Z",
+      "total": 4
     },
     "post-import-54aa03e1": {
       "queries": {
         "integrated::인천전자담배매장 부평 구월동": {
           "okAgeHours": [
-            10572
+            10572,
+            11244
           ],
-          "lastCapturedAt": "2026-11-13T11:45:02.633Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:21.104Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:02.633Z"
+          "lastAttemptAt": "2026-12-11T11:43:21.104Z"
         },
         "blog_tab::인천전자담배매장 부평 구월동": {
           "okAgeHours": [
-            10572
+            10572,
+            11244
           ],
-          "lastCapturedAt": "2026-11-13T11:45:09.727Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:28.143Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:09.727Z"
+          "lastAttemptAt": "2026-12-11T11:43:28.143Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:45:09.727Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:43:28.143Z",
+      "total": 4
     },
     "post-import-366637d5": {
       "queries": {
         "integrated::부평 전자담배 만수르": {
           "okAgeHours": [
-            10332
+            10332,
+            11004
           ],
-          "lastCapturedAt": "2026-11-13T11:45:15.985Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:34.468Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:15.985Z"
+          "lastAttemptAt": "2026-12-11T11:43:34.468Z"
         },
         "blog_tab::부평 전자담배 만수르": {
           "okAgeHours": [
-            10332
+            10332,
+            11004
           ],
-          "lastCapturedAt": "2026-11-13T11:45:22.729Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:41.218Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:22.729Z"
+          "lastAttemptAt": "2026-12-11T11:43:41.218Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:45:22.729Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:43:41.218Z",
+      "total": 4
     },
     "post-import-8c38c02a": {
       "queries": {
         "integrated::부평 만수르 매장에서": {
           "okAgeHours": [
-            6156
+            6156,
+            6828
           ],
-          "lastCapturedAt": "2026-11-13T11:45:28.931Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:47.437Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:28.931Z"
+          "lastAttemptAt": "2026-12-11T11:43:47.437Z"
         },
         "blog_tab::부평 만수르 매장에서": {
           "okAgeHours": [
-            6156
+            6156,
+            6828
           ],
-          "lastCapturedAt": "2026-11-13T11:45:35.304Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:53.777Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:35.304Z"
+          "lastAttemptAt": "2026-12-11T11:43:53.777Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:45:35.304Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:43:53.777Z",
+      "total": 4
     },
     "post-import-7f7429f1": {
       "queries": {
         "integrated::연수동 전자담배 말론": {
           "okAgeHours": [
-            6156
+            6156,
+            6828
           ],
-          "lastCapturedAt": "2026-11-13T11:45:41.473Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:43:59.995Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:41.473Z"
+          "lastAttemptAt": "2026-12-11T11:43:59.995Z"
         },
         "blog_tab::연수동 전자담배 말론": {
           "okAgeHours": [
-            6156
+            6156,
+            6828
           ],
-          "lastCapturedAt": "2026-11-13T11:45:48.272Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T11:44:06.731Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T11:45:48.272Z"
+          "lastAttemptAt": "2026-12-11T11:44:06.731Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T11:45:48.272Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T11:44:06.731Z",
+      "total": 4
     },
     "post-import-880a7971": {
       "queries": {
@@ -13424,8 +13436,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-11T11:22:54.784Z",
-    "lastOkAt": "2026-12-11T11:22:54.784Z",
+    "lastRunAt": "2026-12-11T11:42:54.705Z",
+    "lastOkAt": "2026-12-11T11:42:54.705Z",
     "consecutiveFailedRuns": 0
   }
 }

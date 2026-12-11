@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-8c38c02a",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:43:47.437Z",
+  "postAgeHours": 6828,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211114347437_serp_integrated-부평-만수르-매장에서_427bed",
+  "target": {
+    "surface": "integrated",
+    "query": "부평 만수르 매장에서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 만수르 매장에서",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 8,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224486296946",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224461274201",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224453360618",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224496996929",
+        "rank": 7
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224512647893",
+        "rank": 8
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

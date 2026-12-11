@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-54aa03e1",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:43:28.143Z",
+  "postAgeHours": 11244,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211114328143_serp_blogtab-인천전자담배매장-부평-구월동_d423db",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천전자담배매장 부평 구월동"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배매장 부평 구월동",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224453360618",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224435119042",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224210207434",
+        "rank": 7
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224206949911",
+        "rank": 8
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224211530647",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "223989939554",
+        "rank": 10
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224262715643",
+        "rank": 12
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224376572221",
+        "rank": 14
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224198373019",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
