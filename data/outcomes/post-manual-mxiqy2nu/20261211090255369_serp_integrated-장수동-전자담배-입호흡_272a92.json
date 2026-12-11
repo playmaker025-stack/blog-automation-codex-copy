@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxiqy2nu",
+  "source": "serp",
+  "capturedAt": "2026-12-11T09:02:55.369Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211090255369_serp_integrated-장수동-전자담배-입호흡_272a92",
+  "target": {
+    "surface": "integrated",
+    "query": "장수동 전자담배 입호흡"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
