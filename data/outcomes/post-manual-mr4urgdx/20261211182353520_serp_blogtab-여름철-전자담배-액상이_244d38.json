@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mr4urgdx",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:23:53.520Z",
+  "postAgeHours": 3871,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211182353520_serp_blogtab-여름철-전자담배-액상이_244d38",
+  "target": {
+    "surface": "blog_tab",
+    "query": "여름철 전자담배 액상이"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "여름철 전자담배 액상이",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 23,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224334604479",
+        "rank": 18
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224398637176",
+        "rank": 20
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224335663783",
+        "rank": 23
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224316872246",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mr4m14xy",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:23:40.510Z",
+  "postAgeHours": 3875,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211182340510_serp_blogtab-젤로맥스-누수-잡는법_5feb47",
+  "target": {
+    "surface": "blog_tab",
+    "query": "젤로맥스 누수 잡는법"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "젤로맥스 누수 잡는법",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224144141875",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224335447763",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224082732225",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224037030255",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224088120039",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224282009935",
+        "rank": 23
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

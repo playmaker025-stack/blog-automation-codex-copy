@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mr5y47o6",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:23:59.821Z",
+  "postAgeHours": 3853,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211182359821_serp_integrated-마이팟프로-누수-잡는법_7413a3",
+  "target": {
+    "surface": "integrated",
+    "query": "마이팟프로 누수 잡는법"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "마이팟프로 누수 잡는법",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 15,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224336195481",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224376572221",
+        "rank": 4
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
