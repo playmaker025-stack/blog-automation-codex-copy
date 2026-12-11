@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-9c88b3affb",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:23:41.331Z",
+  "postAgeHours": 5968,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211162341331_serp_blogtab-전자담배-액상은-기기마다_1fa4f2",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상은 기기마다"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상은 기기마다",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
