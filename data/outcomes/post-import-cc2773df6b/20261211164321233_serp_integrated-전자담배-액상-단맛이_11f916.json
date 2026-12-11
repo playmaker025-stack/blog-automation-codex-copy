@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-cc2773df6b",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:43:21.233Z",
+  "postAgeHours": 5921,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211164321233_serp_integrated-전자담배-액상-단맛이_11f916",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 액상 단맛이"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상 단맛이",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 39,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "222464638210",
+        "rank": 23
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223984459713",
+        "rank": 36
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

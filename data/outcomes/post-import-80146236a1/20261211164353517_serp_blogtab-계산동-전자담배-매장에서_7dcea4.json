@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-80146236a1",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:43:53.517Z",
+  "postAgeHours": 5873,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211164353517_serp_blogtab-계산동-전자담배-매장에서_7dcea4",
+  "target": {
+    "surface": "blog_tab",
+    "query": "계산동 전자담배 매장에서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "계산동 전자담배 매장에서",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 12,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224248924118",
+        "rank": 12
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224218539513",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

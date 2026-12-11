@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-9123eaa0cd",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:43:15.775Z",
+  "postAgeHours": 5921,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211164315775_serp_blogtab-송내-전자담배-입문자가_4d6b8d",
+  "target": {
+    "surface": "blog_tab",
+    "query": "송내 전자담배 입문자가"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "송내 전자담배 입문자가",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224246746959",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224264935958",
+        "rank": 11
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224216366603",
+        "rank": 12
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224158436391",
+        "rank": 17
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
