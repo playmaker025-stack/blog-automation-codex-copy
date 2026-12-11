@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-9ca987c5",
+  "source": "serp",
+  "capturedAt": "2026-12-11T12:23:22.469Z",
+  "postAgeHours": 6756,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211122322469_serp_integrated-간석동-전자담배-매장에서_7c3d55",
+  "target": {
+    "surface": "integrated",
+    "query": "간석동 전자담배 매장에서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 매장에서",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224360910281",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224205678365",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
