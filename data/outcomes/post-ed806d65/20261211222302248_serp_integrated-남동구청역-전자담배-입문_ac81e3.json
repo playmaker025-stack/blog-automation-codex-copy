@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-ed806d65",
+  "source": "serp",
+  "capturedAt": "2026-12-11T22:23:02.248Z",
+  "postAgeHours": 3107,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211222302248_serp_integrated-남동구청역-전자담배-입문_ac81e3",
+  "target": {
+    "surface": "integrated",
+    "query": "남동구청역 전자담배 입문자"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "남동구청역 전자담배 입문자",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 18,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224368143303",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224412892154",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224317693159",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

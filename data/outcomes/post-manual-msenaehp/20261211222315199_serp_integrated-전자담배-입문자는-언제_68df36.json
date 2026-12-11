@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-msenaehp",
+  "source": "serp",
+  "capturedAt": "2026-12-11T22:23:15.199Z",
+  "postAgeHours": 3106,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211222315199_serp_integrated-전자담배-입문자는-언제_68df36",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 입문자는 언제"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 입문자는 언제",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 5,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "223234881617",
+        "rank": 4
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
