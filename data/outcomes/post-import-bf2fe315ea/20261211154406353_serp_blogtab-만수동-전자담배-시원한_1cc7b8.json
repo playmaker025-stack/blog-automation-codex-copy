@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-bf2fe315ea",
+  "source": "serp",
+  "capturedAt": "2026-12-11T15:44:06.353Z",
+  "postAgeHours": 6088,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211154406353_serp_blogtab-만수동-전자담배-시원한_1cc7b8",
+  "target": {
+    "surface": "blog_tab",
+    "query": "만수동 전자담배 시원한"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배 시원한",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 10,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224507292646",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224159093782",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224238674976",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223881136565",
+        "rank": 12
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224351924908",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224081308021",
+        "rank": 23
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

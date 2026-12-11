@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-7c5f00f8d5",
+  "source": "serp",
+  "capturedAt": "2026-12-11T15:43:21.408Z",
+  "postAgeHours": 6112,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211154321408_serp_integrated-전자담배-처음-사용할_d6d124",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 처음 사용할"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 처음 사용할",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
