@@ -12,6 +12,7 @@ import {
   describeSpecViolation,
   type ProductSpecRegistry,
 } from "./product-specs.ts";
+import { buildAiToneRevisionInstructions, findAiToneTells } from "./human-voice.ts";
 
 const DEFER_PHRASES = [
   "다음 글에서",
@@ -354,7 +355,11 @@ export function runFinalDraftCheck(params: {
     .filter((v) => v.kind !== "모순")
     .map(describeSpecViolation);
 
+  // AI 티: 자리표시 누출과 상투 문구 반복은 차단해 재작성 라운드를 연다.
+  const aiTone = findAiToneTells(params.content);
+
   const blockingReasons = uniq([
+    ...aiTone.blocking,
     ...matchedForbiddenPhrases.map((phrase) => `금지 표현 감지: ${phrase}`),
     ...questionStuffing,
     ...keywordLimitFindings,
@@ -370,6 +375,7 @@ export function runFinalDraftCheck(params: {
     ...(overlapReport?.riskLevel === "high" ? overlapFindings : []),
     ...(overlapReport?.riskLevel === "medium" ? overlapFindings : []),
     ...specSoftFindings,
+    ...aiTone.warnings,
   ]);
 
   return {
@@ -382,6 +388,7 @@ export function runFinalDraftCheck(params: {
     contractCoverageFindings,
     overlapFindings,
     specFindings: uniq([...specContradictions, ...specSoftFindings]),
+    aiToneFindings: uniq([...aiTone.blocking, ...aiTone.warnings]),
   };
 }
 
@@ -434,7 +441,9 @@ export function collectFinalDraftCheckMessages(check: FinalDraftCheck | null | u
 // ============================================================
 
 export function buildFinalDraftRevisionInstructions(check: FinalDraftCheck): string[] {
+  const aiToneBlocking = (check.aiToneFindings ?? []).filter((f) => check.blockingReasons.includes(f));
   return uniq([
+    ...buildAiToneRevisionInstructions({ blocking: aiToneBlocking, warnings: [] }),
     ...check.matchedForbiddenPhrases.map(
       (phrase) => `금지 표현 '${phrase}'을(를) 쓰지 말고, 같은 뜻을 사용자 말투의 다른 문장으로 다시 쓰세요. 단어만 지우지 말고 문장을 다시 쓰세요.`
     ),

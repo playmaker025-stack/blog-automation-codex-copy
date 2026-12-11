@@ -26,98 +26,15 @@ import { formatOverlapReport } from "./overlap-report-utils";
 import { runFinalDraftCheck, buildFinalDraftRevisionInstructions } from "./final-draft-check";
 import { evaluateCitationReadiness } from "./citation-readiness";
 import { buildDuplicateModeWriterGuidance, formatArticlePlan } from "./article-plan.ts";
+import { formatHumanVoiceRules } from "./human-voice.ts";
 
 // ============================================================
 // 발행용 본문은 이 에이전트만 작성한다 — 핵심 원칙
 // ============================================================
 
-// 네이버 블로그 줄바꿈 규칙: 모바일에서 읽기 쉽게 어절 단위로 래핑
-function wrapTextByWords(content: string, max: number, prefix = ""): string[] {
-  const words = content.split(/(\s+)/).filter(Boolean);
-  const result: string[] = [];
-  let current = prefix;
-
-  for (const word of words) {
-    const candidate = `${current}${word}`;
-    if (candidate.length <= max) {
-      current = candidate;
-      continue;
-    }
-
-    if (current.trim()) {
-      result.push(current.trimEnd());
-      current = prefix;
-    }
-
-    const bareWord = word.trim();
-    if (bareWord && `${prefix}${bareWord}`.length > max) {
-      let remaining = bareWord;
-      const available = Math.max(1, max - prefix.length);
-      while (remaining.length > available) {
-        result.push(`${prefix}${remaining.slice(0, available)}`);
-        remaining = remaining.slice(available);
-      }
-      current = remaining ? `${prefix}${remaining}` : prefix;
-      continue;
-    }
-
-    current = `${prefix}${word.trimStart()}`;
-  }
-
-  if (current.trim()) {
-    result.push(current.trimEnd());
-  }
-
-  return result;
-}
-
-export function wrapForNaverMobile(text: string): string {
-  const MAX = 26;
-  const lines = text.split("\n");
-  const result: string[] = [];
-
-  for (const line of lines) {
-    const trimmed = line.trimStart();
-
-    // 빈 줄 또는 구분선 → 그대로
-    if (trimmed === "" || /^-{3,}$/.test(trimmed)) {
-      result.push(line);
-      continue;
-    }
-
-    // 마크다운 헤더(#), 표 행(|), URL 단독 라인, 마크다운 링크 단독 라인 → 그대로
-    // 표 행을 26자로 접으면 마크다운 표가 깨진다. AI가 파싱할 구조를 만들어야 하므로 보존한다.
-    if (
-      trimmed.startsWith("#") ||
-      trimmed.startsWith("|") ||
-      /^https?:\/\/\S+$/i.test(trimmed) ||
-      /^\[[^\]]+\]\([^)]+\)$/.test(trimmed)
-    ) {
-      result.push(line);
-      continue;
-    }
-
-    const listMatch = line.match(/^(\s*(?:[-*]|\d+\.)\s+)(.+)$/);
-    if (listMatch) {
-      const [, marker, content] = listMatch;
-      if (`${marker}${content}`.length <= MAX) {
-        result.push(line);
-        continue;
-      }
-      result.push(...wrapTextByWords(content, MAX, marker));
-      continue;
-    }
-
-    if (line.length <= MAX) {
-      result.push(line);
-      continue;
-    }
-
-    result.push(...wrapTextByWords(line, MAX));
-  }
-
-  return result.join("\n");
-}
+// 네이버 블로그 줄바꿈: 글자 수로 채우지 않고 문장·절 경계에서 끊는다 (naver-mobile-wrap.ts 참고)
+export { wrapForNaverMobile } from "./naver-mobile-wrap.ts";
+import { wrapForNaverMobile } from "./naver-mobile-wrap.ts";
 
 function stripExcerptMeta(excerpt: string): string {
   return excerpt
@@ -254,6 +171,9 @@ ${step1}
 - 일반 글은 핵심 답변을 다음 글로 미루지 않고 이 글 안에서 완결
 - 첫 2문단은 실제 손님 질문이나 상황에서 시작하되, 그 질문에 대한 답을 미루지 말고 바로 준다
 - '한 번에 정리', '실패 없는 선택', '체크포인트', '핵심 포인트' 같은 AI형 표현과 소제목 금지
+
+## 사람이 쓴 글처럼 (모든 작성 경로 공통 규칙)
+${formatHumanVoiceRules()}
 
 ## AI 인용 필수 요건 (네이버 AI탭/AI 브리핑 노출 목표)
 이 블로그의 목표는 네이버 AI탭과 AI 브리핑에 출처로 인용되는 것이다.
@@ -538,8 +458,11 @@ export function buildOpenAIWriterSystemPrompt(): string {
     buildPolicyPromptSection(),
     "When Naver community demand or KnowledgeIn problem signals are provided, make them visible through the article's angle, subheadings, examples, and decision criteria.",
     "2026 Naver — AEO (AI Briefing Citation): The first two paragraphs must contain 1-2 complete, quotable sentences that directly answer the reader's core search question. Include at least one concrete fact per paragraph: a number, price, duration, or date. Naver AI Briefing extracts and cites these sentences, so they must stand alone as a clear answer.",
-    "2026 Naver — Human Fingerprint (D.I.A.+ AI-content detection avoidance): Every section must include 1-2 first-person experience sentences. Required phrase patterns: '직접 써봤더니', '가격이 XX,000원이었는데', 'N일 쓰고 느낀 건', '처음엔 저도 몰랐는데', '실제로 해보니'. Without these anchors, Naver D.I.A.+ classifies the draft as AI-generated and suppresses distribution.",
-    "2026 Naver — Dwell time structure: (1) Open the body with a 3-4 line informal content roadmap as a scroll anchor so readers know where to look. (2) Insert one interest-transfer sentence mid-article: '사실 여기서 많이들 실수하는데요', '처음엔 몰랐던 건데', '이게 핵심인데요'. (3) Close with a natural next-step direction tied to the bridge keyword to encourage return visits and improve C-Rank behavioral signals.",
+    // 2026-12-11: 여기 있던 'Human Fingerprint' 필수 문구 지시('직접 써봤더니', 'N일 쓰고 느낀 건' 등)와
+    // 고정 로드맵/중간 훅 지시를 걷어냈다. 그 지시가 상투 문구 반복과 자리표시 발행을 만들었다.
+    // 규칙은 human-voice.ts 한 곳에 두고 모든 작성 경로가 같이 쓴다.
+    formatHumanVoiceRules(),
+    "Close with a natural next step that matches the search intent.",
     "2026 Naver — Structural variety (AI pattern detection): Vary sentence length, paragraph length, and section format naturally across sections. Identical structural patterns across consecutive sections are flagged by AI content detectors.",
   ].join("\n");
 }
@@ -687,12 +610,9 @@ export function buildOpenAIWriterUserPrompt(params: {
       const isInformational = ["general_info", "howto", "problem_solution"].includes(articleType);
       return isInformational
         ? "- AEO (2026): The first 2 paragraphs must directly answer the search question in 1-2 complete, quotable sentences with at least one concrete fact (number, date, price, duration). Naver AI Briefing extracts these for citations — write them to stand alone."
-        : "- Commercial intent (2026): Lead with a personal experience summary that includes actual price, usage duration, or before/after result as the first concrete anchor sentence.";
+        : "- Commercial intent (2026): Lead with the reader's concrete buying situation and the confirmed facts that decide it (spec, price only if given, what customers ask at the counter).";
     })(),
-    "- Human fingerprint (mandatory, every section): Insert 1-2 first-person experience sentences per section ('직접 써봤더니', 'N일 써보고', '가격이 X원이었는데', '처음엔 몰랐는데'). Pure-information sections with no experience anchor are classified as AI-generated by Naver D.I.A.+.",
-    "- Include 1-2 counterintuitive or surprising findings across the article: things that differed from expectations, mistakes made, adjustments needed. These cannot be fabricated by a generic AI and boost human-signal credibility.",
-    "- Open the body with a 3-4 line informal roadmap of what this article covers and why it matters (scroll anchor for dwell time).",
-    "- Insert one mid-article interest hook: '사실 이게 핵심인데요', '여기서 많이들 실수하더라고요', '처음엔 저도 헷갈렸는데'. Place it at a natural inflection point, not forced.",
+    formatHumanVoiceRules(),
     "- Close with a next-step section tied to the bridge keyword direction that naturally encourages return visits (C-Rank behavioral signal optimization).",
     "- Output only the final body markdown.",
   ].join("\n");
@@ -823,10 +743,9 @@ function buildOpenAIWriterCompactUserPrompt(params: {
     // 2026-08-24: 이 지시가 거짓 경험을 만들고 있었다. "직접 써봤더니"를 강제하니
     // 사양도 모르는 제품의 사용감을 지어냈다(크로스미니6/말론S 사고). 1인칭은
     // 유지하되 검증 가능한 세부는 확인된 사실로만 쓰게 제한한다.
-    "- Human fingerprint (2026, mandatory): Every section needs 1-2 first-person sentences grounded in shop experience (상담하면서 본 것, 손님이 자주 묻는 것). No pure-information sections.",
     "- Never invent verifiable product details you were not given: device shape, wattage/airflow control, battery, capacity, resistance, price. If it is not in the confirmed spec sheet above, do not state it — and do not soften it into a guess either.",
-    "- Do not claim hands-on product testing ('직접 써봤더니', 'N일 써보고') unless that specific usage was provided to you. Shop-counter observation is fine and is what you actually have.",
-    "- Dwell structure (2026): Brief roadmap at the top, one mid-article hook sentence ('사실 이게 핵심인데요' style), next-step close tied to bridge keyword.",
+    formatHumanVoiceRules(),
+    "- Close with a next step tied to the bridge keyword direction.",
     "- Output only the final Korean markdown body.",
   ].join("\n");
 }
@@ -896,6 +815,8 @@ export function buildOpenAIWriterRevisionPrompt(params: {
     "Revision priorities:",
     "- Preserve the article's actual topic and reader intent.",
     "- Keep the user's sentence endings and signature expressions above. Do not smooth them into generic blog phrasing.",
+    // 보강 패스에서 상투 문구·로드맵이 다시 덧씌워지지 않도록 같은 규칙을 다시 건다.
+    formatHumanVoiceRules(),
     strategy.articlePlan?.duplicateMode === "force_duplicate"
       ? "- Duplicate mode is force_duplicate. Do not revise the draft into a different angle just to reduce overlap risk."
       : "- If overlap risk exists, differentiate the intro, examples, and CTA without changing the requested search intent.",

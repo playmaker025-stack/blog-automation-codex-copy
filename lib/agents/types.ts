@@ -480,6 +480,8 @@ export interface FinalDraftCheck {
   overlapFindings: string[];
   /** 제품 사양 원장과 대조한 결과. 모순은 차단, 미확인은 경고. */
   specFindings: string[];
+  /** AI 티 감지(자리표시 누출·상투 문구 반복은 차단, 나머지는 경고). human-voice.ts 참고. */
+  aiToneFindings?: string[];
 }
 
 /**
