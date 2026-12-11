@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-aace5597",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:02:57.282Z",
+  "postAgeHours": 5601,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211180257282_serp_integrated-인천-만수동-만수르_40ed7d",
+  "target": {
+    "surface": "integrated",
+    "query": "인천 만수동 만수르"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 만수동 만수르",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 28,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224453360618",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224510312704",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 4
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224497269122",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224482515084",
+        "rank": 7
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224449436657",
+        "rank": 9
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421252466",
+        "rank": 11
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224410398468",
+        "rank": 12
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 13
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224416282372",
+        "rank": 14
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221856411906",
+        "rank": 16
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221712576092",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221578688907",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221847399947",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221214176713",
+        "rank": 21
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221796307356",
+        "rank": 22
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221261341590",
+        "rank": 23
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224430969295",
+        "rank": 24
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "222694243327",
+        "rank": 25
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221925066411",
+        "rank": 26
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221763098312",
+        "rank": 27
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "220516539646",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

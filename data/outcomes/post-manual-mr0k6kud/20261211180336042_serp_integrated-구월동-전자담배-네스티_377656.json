@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mr0k6kud",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:03:36.042Z",
+  "postAgeHours": 3943,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211180336042_serp_integrated-구월동-전자담배-네스티_377656",
+  "target": {
+    "surface": "integrated",
+    "query": "구월동 전자담배 네스티"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 네스티",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 12,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224332153941",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224392407236",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

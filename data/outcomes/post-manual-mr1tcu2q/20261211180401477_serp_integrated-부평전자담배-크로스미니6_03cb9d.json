@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mr1tcu2q",
+  "source": "serp",
+  "capturedAt": "2026-12-11T18:04:01.477Z",
+  "postAgeHours": 3922,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211180401477_serp_integrated-부평전자담배-크로스미니6_03cb9d",
+  "target": {
+    "surface": "integrated",
+    "query": "부평전자담배 크로스미니6 후기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 크로스미니6 후기",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 14,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224340378304",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224333224334",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224333365162",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224338245201",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
