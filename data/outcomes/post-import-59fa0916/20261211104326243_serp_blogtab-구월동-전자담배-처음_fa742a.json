@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-59fa0916",
+  "source": "serp",
+  "capturedAt": "2026-12-11T10:43:26.243Z",
+  "postAgeHours": 6899,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211104326243_serp_blogtab-구월동-전자담배-처음_fa742a",
+  "target": {
+    "surface": "blog_tab",
+    "query": "구월동 전자담배 처음"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 처음",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224211530647",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224242669366",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224117744480",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224198373019",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224395287849",
+        "rank": 21
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224093237305",
+        "rank": 25
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224365065716",
+        "rank": 26
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

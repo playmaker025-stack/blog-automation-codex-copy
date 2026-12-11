@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-cbd16776",
+  "source": "serp",
+  "capturedAt": "2026-12-11T10:44:03.789Z",
+  "postAgeHours": 9083,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211104403789_serp_blogtab-인천전자담배-액상형-전담_69e98d",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천전자담배 액상형 전담"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 액상형 전담",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224413829217",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224298313996",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224206949911",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
