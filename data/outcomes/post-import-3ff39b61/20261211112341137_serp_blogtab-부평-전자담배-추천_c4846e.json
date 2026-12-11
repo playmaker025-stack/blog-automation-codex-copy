@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-3ff39b61",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:23:41.137Z",
+  "postAgeHours": 10091,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211112341137_serp_blogtab-부평-전자담배-추천_c4846e",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평 전자담배 추천"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 추천",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224496996929",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224486296946",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224301960336",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224443843678",
+        "rank": 14
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224270948447",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-8a428bee",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:23:02.125Z",
+  "postAgeHours": 9107,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211112302125_serp_blogtab-2025년-기준-입호흡_984935",
+  "target": {
+    "surface": "blog_tab",
+    "query": "2025년 기준 입호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "2025년 기준 입호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224090385537",
+        "rank": 6
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224091389416",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

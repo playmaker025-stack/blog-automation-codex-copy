@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-8d99c329",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:23:21.291Z",
+  "postAgeHours": 15587,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211112321291_serp_integrated-전자담배-코일-교체시기_5480cf",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 코일 교체시기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 코일 교체시기",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 11,
+    "searchedResultLimit": 27,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "222163144516",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224238798633",
+        "rank": 23
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

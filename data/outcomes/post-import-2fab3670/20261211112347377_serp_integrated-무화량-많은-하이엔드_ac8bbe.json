@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-2fab3670",
+  "source": "serp",
+  "capturedAt": "2026-12-11T11:23:47.377Z",
+  "postAgeHours": 9635,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211112347377_serp_integrated-무화량-많은-하이엔드_ac8bbe",
+  "target": {
+    "surface": "integrated",
+    "query": "무화량 많은 하이엔드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화량 많은 하이엔드",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 23,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224393476732",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224065861273",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224417738172",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224408708342",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224201507449",
+        "rank": 6
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221321692981",
+        "rank": 11
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221309542814",
+        "rank": 12
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223888550516",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221330954809",
+        "rank": 19
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223037819126",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221070410979",
+        "rank": 21
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
