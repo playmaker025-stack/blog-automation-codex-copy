@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-9e76eacdcd",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:03:28.501Z",
+  "postAgeHours": 5801,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211170328501_serp_blogtab-같은-액상인데-어떤_841ab0",
+  "target": {
+    "surface": "blog_tab",
+    "query": "같은 액상인데 어떤"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "같은 액상인데 어떤",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224510264044",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224445681418",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
