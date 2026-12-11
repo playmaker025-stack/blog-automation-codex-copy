@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms7fg4gm",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:43:08.069Z",
+  "postAgeHours": 3226,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211214308069_serp_blogtab-전자담배-같은-액상인데_241706",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 같은 액상인데"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 같은 액상인데",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224497269122",
+        "rank": 13
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 17
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224501465735",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

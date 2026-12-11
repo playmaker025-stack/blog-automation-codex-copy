@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-e83cf288",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:43:33.098Z",
+  "postAgeHours": 3204,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211214333098_serp_blogtab-일회용-전담-탄맛_50ca74",
+  "target": {
+    "surface": "blog_tab",
+    "query": "일회용 전담 탄맛"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "일회용 전담 탄맛",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224364116644",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224420074157",
+        "rank": 12
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224435119042",
+        "rank": 17
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

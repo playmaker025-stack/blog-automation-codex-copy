@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms8vjho9",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:43:39.234Z",
+  "postAgeHours": 3202,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211214339234_serp_integrated-전자담배-출력-W_a07634",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 출력 W"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 출력 W",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 19,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

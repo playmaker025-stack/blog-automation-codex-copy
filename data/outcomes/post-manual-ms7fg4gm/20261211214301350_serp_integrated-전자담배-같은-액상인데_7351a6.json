@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms7fg4gm",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:43:01.350Z",
+  "postAgeHours": 3226,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211214301350_serp_integrated-전자담배-같은-액상인데_7351a6",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 같은 액상인데"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 같은 액상인데",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 33,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224101467765",
+        "rank": 33
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

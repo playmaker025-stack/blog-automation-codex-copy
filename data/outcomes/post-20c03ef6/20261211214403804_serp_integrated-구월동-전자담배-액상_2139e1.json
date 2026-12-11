@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-20c03ef6",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:44:03.804Z",
+  "postAgeHours": 3179,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211214403804_serp_integrated-구월동-전자담배-액상_2139e1",
+  "target": {
+    "surface": "integrated",
+    "query": "구월동 전자담배 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 액상",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 13,
+    "searchedResultLimit": 33,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421252466",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224346587073",
+        "rank": 10
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224365065716",
+        "rank": 13
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223241148088",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
