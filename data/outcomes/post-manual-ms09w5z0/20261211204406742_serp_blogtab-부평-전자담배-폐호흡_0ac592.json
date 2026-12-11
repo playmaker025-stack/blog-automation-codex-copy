@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms09w5z0",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:44:06.742Z",
+  "postAgeHours": 3345,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211204406742_serp_blogtab-부평-전자담배-폐호흡_0ac592",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평 전자담배 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 폐호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224288091222",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224410398468",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224421992036",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224449397910",
+        "rank": 12
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224471923059",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
