@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms4juy5w",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:23:15.623Z",
+  "postAgeHours": 3274,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211212315623_serp_integrated-전자담배는-세게-빨수록_1111be",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배는 세게 빨수록"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배는 세게 빨수록",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 11,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224360849248",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

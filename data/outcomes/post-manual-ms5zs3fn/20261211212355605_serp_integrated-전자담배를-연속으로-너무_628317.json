@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms5zs3fn",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:23:55.605Z",
+  "postAgeHours": 3250,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211212355605_serp_integrated-전자담배를-연속으로-너무_628317",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배를 연속으로 너무"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배를 연속으로 너무",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 7,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

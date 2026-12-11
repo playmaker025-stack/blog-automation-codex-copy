@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-fcd2d1c7",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:23:02.276Z",
+  "postAgeHours": 3273,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211212302276_serp_integrated-간석동-전자담배-기기_e178fa",
+  "target": {
+    "surface": "integrated",
+    "query": "간석동 전자담배 기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 기기",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224360910281",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224277953493",
+        "rank": 4
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224417088500",
+        "rank": 14
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

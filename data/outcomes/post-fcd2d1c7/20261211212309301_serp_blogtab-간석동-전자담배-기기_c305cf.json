@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-fcd2d1c7",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:23:09.301Z",
+  "postAgeHours": 3273,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211212309301_serp_blogtab-간석동-전자담배-기기_c305cf",
+  "target": {
+    "surface": "blog_tab",
+    "query": "간석동 전자담배 기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 기기",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 8,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224277953493",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224417088500",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224360910281",
+        "rank": 8
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224240765494",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223802560487",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223688868365",
+        "rank": 21
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

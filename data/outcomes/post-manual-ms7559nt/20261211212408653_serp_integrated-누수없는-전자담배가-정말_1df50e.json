@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-ms7559nt",
+  "source": "serp",
+  "capturedAt": "2026-12-11T21:24:08.653Z",
+  "postAgeHours": 3231,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211212408653_serp_integrated-누수없는-전자담배가-정말_1df50e",
+  "target": {
+    "surface": "integrated",
+    "query": "누수없는 전자담배가 정말"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "누수없는 전자담배가 정말",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 10,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224282009935",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224362877173",
+        "rank": 6
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
