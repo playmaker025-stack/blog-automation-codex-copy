@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mu6u9v3o",
+  "source": "serp",
+  "capturedAt": "2026-12-11T10:23:35.555Z",
+  "postAgeHours": 2016,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211102335555_serp_integrated-리빌드무화기_d0fa19",
+  "target": {
+    "surface": "integrated",
+    "query": "리빌드무화기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "리빌드무화기",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 5,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224503035074",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224414188029",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
