@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-3647da1c69",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:43:42.095Z",
+  "postAgeHours": 5658,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211174342095_serp_blogtab-주안-전자담배-제품_edefda",
+  "target": {
+    "surface": "blog_tab",
+    "query": "주안 전자담배 제품"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "주안 전자담배 제품",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

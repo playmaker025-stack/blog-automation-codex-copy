@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-08c915d5f3",
+  "source": "serp",
+  "capturedAt": "2026-12-11T17:43:15.765Z",
+  "postAgeHours": 5706,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211174315765_serp_blogtab-간석오거리-전자담배-기기_a86381",
+  "target": {
+    "surface": "blog_tab",
+    "query": "간석오거리 전자담배 기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석오거리 전자담배 기기",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224256858676",
+        "rank": 6
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "223976225706",
+        "rank": 26
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
