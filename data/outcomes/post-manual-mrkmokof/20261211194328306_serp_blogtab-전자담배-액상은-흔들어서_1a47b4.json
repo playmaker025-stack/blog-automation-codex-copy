@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mrkmokof",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:43:28.306Z",
+  "postAgeHours": 3607,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211194328306_serp_blogtab-전자담배-액상은-흔들어서_1a47b4",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상은 흔들어서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상은 흔들어서",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 13,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224326174633",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224346694331",
+        "rank": 13
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224421116037",
+        "rank": 14
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224354691142",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

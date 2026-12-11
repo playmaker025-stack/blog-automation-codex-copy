@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mrkmokof",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:43:21.683Z",
+  "postAgeHours": 3607,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211194321683_serp_integrated-전자담배-액상은-흔들어서_949d0e",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 액상은 흔들어서"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상은 흔들어서",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 3,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

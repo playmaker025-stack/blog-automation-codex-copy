@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-928f746e",
+  "source": "serp",
+  "capturedAt": "2026-12-11T19:42:55.584Z",
+  "postAgeHours": 3613,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211194255584_serp_integrated-젤로-전자담배-불량_8e401d",
+  "target": {
+    "surface": "integrated",
+    "query": "젤로 전자담배 불량"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "젤로 전자담배 불량",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 10,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224346348410",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224194575061",
+        "rank": 5
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224144141875",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224364905887",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
