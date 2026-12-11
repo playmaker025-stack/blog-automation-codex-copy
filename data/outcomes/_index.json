@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T15:04:07.615Z",
+  "updatedAt": "2026-12-11T15:24:09.102Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -2468,157 +2468,169 @@
       "queries": {
         "integrated::삼산동 전자담배 오래": {
           "okAgeHours": [
-            5559
+            5559,
+            6231
           ],
-          "lastCapturedAt": "2026-11-13T15:05:43.947Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:22:55.332Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:05:43.947Z"
+          "lastAttemptAt": "2026-12-11T15:22:55.332Z"
         },
         "blog_tab::삼산동 전자담배 오래": {
           "okAgeHours": [
-            5559
+            5559,
+            6231
           ],
-          "lastCapturedAt": "2026-11-13T15:05:50.401Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:02.112Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:05:50.401Z"
+          "lastAttemptAt": "2026-12-11T15:23:02.112Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:05:50.401Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:23:02.112Z",
+      "total": 4
     },
     "post-import-8b5424b8": {
       "queries": {
         "integrated::전자담배 흡입할 때": {
           "okAgeHours": [
-            5535
+            5535,
+            6207
           ],
-          "lastCapturedAt": "2026-11-13T15:24:38.469Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:08.103Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:24:38.469Z"
+          "lastAttemptAt": "2026-12-11T15:23:08.103Z"
         },
         "blog_tab::전자담배 흡입할 때": {
           "okAgeHours": [
-            5535
+            5535,
+            6207
           ],
-          "lastCapturedAt": "2026-11-13T15:24:44.850Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:14.517Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:24:44.850Z"
+          "lastAttemptAt": "2026-12-11T15:23:14.517Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:24:44.850Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:23:14.517Z",
+      "total": 4
     },
     "post-import-45d28343": {
       "queries": {
         "integrated::부개동 전자담배 입문자가": {
           "okAgeHours": [
-            5535
+            5535,
+            6207
           ],
-          "lastCapturedAt": "2026-11-13T15:24:51.150Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:20.881Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:24:51.150Z"
+          "lastAttemptAt": "2026-12-11T15:23:20.881Z"
         },
         "blog_tab::부개동 전자담배 입문자가": {
           "okAgeHours": [
-            5535
+            5535,
+            6207
           ],
-          "lastCapturedAt": "2026-11-13T15:24:57.791Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:27.532Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:24:57.791Z"
+          "lastAttemptAt": "2026-12-11T15:23:27.532Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:24:57.791Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:23:27.532Z",
+      "total": 4
     },
     "post-import-7b7c198c35": {
       "queries": {
         "integrated::전자담배 흡입이 답답할": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:03.485Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:33.721Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:03.485Z"
+          "lastAttemptAt": "2026-12-11T15:23:33.721Z"
         },
         "blog_tab::전자담배 흡입이 답답할": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:10.165Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:40.402Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:10.165Z"
+          "lastAttemptAt": "2026-12-11T15:23:40.402Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:25:10.165Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:23:40.402Z",
+      "total": 4
     },
     "post-import-e55b8a16c1": {
       "queries": {
         "integrated::갈산동 전자담배 입문용": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:16.436Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:46.734Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:16.436Z"
+          "lastAttemptAt": "2026-12-11T15:23:46.734Z"
         },
         "blog_tab::갈산동 전자담배 입문용": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:23.155Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:53.470Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:23.155Z"
+          "lastAttemptAt": "2026-12-11T15:23:53.470Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:25:23.155Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:23:53.470Z",
+      "total": 4
     },
     "post-import-1036c0362a": {
       "queries": {
         "integrated::전자담배에서 탄맛이 나는": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:29.100Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:23:59.694Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:29.100Z"
+          "lastAttemptAt": "2026-12-11T15:23:59.694Z"
         },
         "blog_tab::전자담배에서 탄맛이 나는": {
           "okAgeHours": [
-            5487
+            5487,
+            6159
           ],
-          "lastCapturedAt": "2026-11-13T15:25:35.856Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-11T15:24:06.463Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-13T15:25:35.856Z"
+          "lastAttemptAt": "2026-12-11T15:24:06.463Z"
         }
       },
-      "lastCapturedAt": "2026-11-13T15:25:35.856Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-11T15:24:06.463Z",
+      "total": 4
     },
     "post-import-9ef7d78833": {
       "queries": {
@@ -13580,8 +13592,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-11T15:02:54.903Z",
-    "lastOkAt": "2026-12-11T15:02:54.903Z",
+    "lastRunAt": "2026-12-11T15:22:55.006Z",
+    "lastOkAt": "2026-12-11T15:22:55.006Z",
     "consecutiveFailedRuns": 0
   }
 }
