@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-b626b001",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:23:16.046Z",
+  "postAgeHours": 3440,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211202316046_serp_blogtab-장수동-전자담배-시원한_bde4c7",
+  "target": {
+    "surface": "blog_tab",
+    "query": "장수동 전자담배 시원한"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "장수동 전자담배 시원한",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224353627929",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224022984677",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224159093782",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

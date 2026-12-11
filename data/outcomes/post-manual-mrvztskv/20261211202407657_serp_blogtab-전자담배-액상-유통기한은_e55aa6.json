@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mrvztskv",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:24:07.657Z",
+  "postAgeHours": 3417,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211202407657_serp_blogtab-전자담배-액상-유통기한은_e55aa6",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상 유통기한은"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상 유통기한은",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 24,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224229635477",
+        "rank": 9
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224255877212",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224354691142",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

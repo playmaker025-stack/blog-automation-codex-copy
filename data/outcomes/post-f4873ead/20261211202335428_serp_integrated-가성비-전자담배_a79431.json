@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-f4873ead",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:23:35.428Z",
+  "postAgeHours": 3423,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211202335428_serp_integrated-가성비-전자담배_a79431",
+  "target": {
+    "surface": "integrated",
+    "query": "가성비, 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "가성비, 전자담배",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 38,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
