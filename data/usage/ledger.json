@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lifetimeUsd": 10.207411800000001,
-  "lifetimeCalls": 464,
+  "lifetimeUsd": 10.2081306,
+  "lifetimeCalls": 465,
   "days": [
     {
       "date": "2026-08-24",
@@ -1409,12 +1409,12 @@
       "date": "2026-12-11",
       "models": {
         "gpt-4.1-mini": {
-          "calls": 2,
-          "inputTokens": 4058,
-          "outputTokens": 541,
+          "calls": 3,
+          "inputTokens": 5835,
+          "outputTokens": 546,
           "cacheReadTokens": 0,
           "cacheWriteTokens": 0,
-          "usd": 0.0024888,
+          "usd": 0.0032076,
           "unpriced": false
         }
       }
@@ -1434,7 +1434,7 @@
     }
   ],
   "lifetimeByProvider": {
-    "openai": 3.5798780999999975
+    "openai": 3.5805968999999975
   },
-  "updatedAt": "2026-12-11T08:51:45.947Z"
+  "updatedAt": "2026-12-11T11:45:27.264Z"
 }
