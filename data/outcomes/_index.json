@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T04:44:56.926Z",
+  "updatedAt": "2026-12-11T08:23:04.622Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13325,11 +13325,37 @@
       },
       "lastCapturedAt": "2026-12-09T08:45:02.461Z",
       "total": 2
+    },
+    "post-manual-mxipvie3": {
+      "queries": {
+        "integrated::슈퍼쿨맥스입호흡액상": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-11T08:22:55.434Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T08:22:55.434Z"
+        },
+        "blog_tab::슈퍼쿨맥스입호흡액상": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-11T08:23:02.117Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-11T08:23:02.117Z"
+        }
+      },
+      "lastCapturedAt": "2026-12-11T08:23:02.117Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2026-12-11T04:44:56.327Z",
-    "lastOkAt": "2026-12-10T10:44:55.123Z",
+    "lastRunAt": "2026-12-11T08:22:54.746Z",
+    "lastOkAt": "2026-12-11T08:22:54.746Z",
     "consecutiveFailedRuns": 0
   }
 }
