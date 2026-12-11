@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mrt7jy67",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:04:07.845Z",
+  "postAgeHours": 3463,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211200407845_serp_blogtab-전자담배-액상은-많이_ffef75",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상은 많이"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상은 많이",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224507292646",
+        "rank": 10
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224332187539",
+        "rank": 23
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224497269122",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

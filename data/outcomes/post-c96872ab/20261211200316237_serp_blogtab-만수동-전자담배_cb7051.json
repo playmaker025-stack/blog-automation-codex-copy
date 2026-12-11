@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-c96872ab",
+  "source": "serp",
+  "capturedAt": "2026-12-11T20:03:16.237Z",
+  "postAgeHours": 3513,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211200316237_serp_blogtab-만수동-전자담배_cb7051",
+  "target": {
+    "surface": "blog_tab",
+    "query": "만수동 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 11
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224327309099",
+        "rank": 13
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224159093782",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
