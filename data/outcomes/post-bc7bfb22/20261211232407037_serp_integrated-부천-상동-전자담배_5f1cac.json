@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-bc7bfb22",
+  "source": "serp",
+  "capturedAt": "2026-12-11T23:24:07.037Z",
+  "postAgeHours": 2798,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211232407037_serp_integrated-부천-상동-전자담배_5f1cac",
+  "target": {
+    "surface": "integrated",
+    "query": "부천 상동 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부천 상동 전자담배",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 15,
+    "searchedResultLimit": 27,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224313055083",
+        "rank": 11
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224381332631",
+        "rank": 15
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

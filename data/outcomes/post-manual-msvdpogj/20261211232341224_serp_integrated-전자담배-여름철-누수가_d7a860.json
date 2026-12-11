@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-msvdpogj",
+  "source": "serp",
+  "capturedAt": "2026-12-11T23:23:41.224Z",
+  "postAgeHours": 2826,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211232341224_serp_integrated-전자담배-여름철-누수가_d7a860",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 여름철 누수가"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 여름철 누수가",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 23,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

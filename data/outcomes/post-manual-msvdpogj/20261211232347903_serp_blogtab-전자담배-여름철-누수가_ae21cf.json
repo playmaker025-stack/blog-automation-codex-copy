@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-msvdpogj",
+  "source": "serp",
+  "capturedAt": "2026-12-11T23:23:47.903Z",
+  "postAgeHours": 2826,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211232347903_serp_blogtab-전자담배-여름철-누수가_ae21cf",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 여름철 누수가"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 여름철 누수가",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 12,
+    "searchedResultLimit": 32,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224334604479",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224362877173",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224380267194",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224316872246",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224366844975",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

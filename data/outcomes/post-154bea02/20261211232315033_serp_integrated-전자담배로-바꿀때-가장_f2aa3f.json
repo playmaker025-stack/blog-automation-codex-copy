@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-154bea02",
+  "source": "serp",
+  "capturedAt": "2026-12-11T23:23:15.033Z",
+  "postAgeHours": 2866,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211232315033_serp_integrated-전자담배로-바꿀때-가장_f2aa3f",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배로 바꿀때 가장"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배로 바꿀때 가장",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 8,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
