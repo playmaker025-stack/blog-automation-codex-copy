@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-0cbc5e41",
+  "source": "serp",
+  "capturedAt": "2026-12-11T12:04:07.396Z",
+  "postAgeHours": 6780,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211120407396_serp_blogtab-구월동-전자담배-입호흡_7d55e4",
+  "target": {
+    "surface": "blog_tab",
+    "query": "구월동 전자담배 입호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 입호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224159381891",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224202841961",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224204499964",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224117744480",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224180202326",
+        "rank": 7
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224395287849",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224131698601",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224132046324",
+        "rank": 12
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224073750994",
+        "rank": 15
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224093237305",
+        "rank": 17
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "222869534884",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
