@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-bde6327092",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:03:28.374Z",
+  "postAgeHours": 6040,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211160328374_serp_blogtab-전자담배-액상-빨리_98e323",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 액상 빨리"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 액상 빨리",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224243215965",
+        "rank": 10
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

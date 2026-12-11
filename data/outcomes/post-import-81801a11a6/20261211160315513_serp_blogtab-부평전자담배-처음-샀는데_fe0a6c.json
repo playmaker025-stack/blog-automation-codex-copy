@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-81801a11a6",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:03:15.513Z",
+  "postAgeHours": 6064,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211160315513_serp_blogtab-부평전자담배-처음-샀는데_fe0a6c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평전자담배 처음 샀는데"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 처음 샀는데",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224486296946",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224301960336",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224297087986",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224250808729",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224271622758",
+        "rank": 8
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224423937307",
+        "rank": 11
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 20
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

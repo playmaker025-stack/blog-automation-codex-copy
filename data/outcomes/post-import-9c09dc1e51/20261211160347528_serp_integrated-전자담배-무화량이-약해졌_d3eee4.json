@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-9c09dc1e51",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:03:47.528Z",
+  "postAgeHours": 6016,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211160347528_serp_integrated-전자담배-무화량이-약해졌_d3eee4",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 무화량이 약해졌을"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 무화량이 약해졌을",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 11,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224360849248",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224359756182",
+        "rank": 8
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

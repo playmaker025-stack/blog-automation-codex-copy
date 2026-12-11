@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-916ead25df",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:03:41.302Z",
+  "postAgeHours": 6040,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211160341302_serp_blogtab-간석동-전자담배-액상_616a29",
+  "target": {
+    "surface": "blog_tab",
+    "query": "간석동 전자담배 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 액상",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 20,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224277953493",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "222857203838",
+        "rank": 8
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224417088500",
+        "rank": 13
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224240765494",
+        "rank": 20
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

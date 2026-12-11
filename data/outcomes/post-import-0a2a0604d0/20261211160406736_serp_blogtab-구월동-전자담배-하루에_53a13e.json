@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-import-0a2a0604d0",
+  "source": "serp",
+  "capturedAt": "2026-12-11T16:04:06.736Z",
+  "postAgeHours": 5992,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261211160406736_serp_blogtab-구월동-전자담배-하루에_53a13e",
+  "target": {
+    "surface": "blog_tab",
+    "query": "구월동 전자담배 하루에"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 하루에",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224242669366",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224211530647",
+        "rank": 13
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224166431521",
+        "rank": 16
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224204499964",
+        "rank": 19
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 23
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224087773782",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
