@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-d34540b8",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:44:07.913Z",
+  "postAgeHours": 2513,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212044407913_serp_integrated-부평구-전자담배_a0c322",
+  "target": {
+    "surface": "integrated",
+    "query": "부평구 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평구 전자담배",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 21,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224423937307",
+        "rank": 13
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

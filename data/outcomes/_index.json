@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T04:24:09.065Z",
+  "updatedAt": "2026-12-12T04:44:11.471Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -9027,135 +9027,147 @@
         },
         "blog_tab::인천 고농도 전자담배": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:25:49.099Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:42:56.373Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:25:49.099Z"
+          "lastAttemptAt": "2026-12-12T04:42:56.373Z"
         },
         "integrated::네스티원": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:44:39.046Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:02.935Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:44:39.046Z"
+          "lastAttemptAt": "2026-12-12T04:43:02.935Z"
         },
         "blog_tab::네스티원": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:44:46.327Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:09.814Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:44:46.327Z"
+          "lastAttemptAt": "2026-12-12T04:43:09.814Z"
         },
         "integrated::인천네스티원": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:44:52.643Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:16.139Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:44:52.643Z"
+          "lastAttemptAt": "2026-12-12T04:43:16.139Z"
         },
         "blog_tab::인천네스티원": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:44:59.429Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:22.841Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:44:59.429Z"
+          "lastAttemptAt": "2026-12-12T04:43:22.841Z"
         },
         "integrated::네스티 고농도": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:45:05.619Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:29.156Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:05.619Z"
+          "lastAttemptAt": "2026-12-12T04:43:29.156Z"
         },
         "blog_tab::네스티 고농도": {
           "okAgeHours": [
-            1889
+            1889,
+            2561
           ],
-          "lastCapturedAt": "2026-11-14T04:45:12.217Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:35.622Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:12.217Z"
+          "lastAttemptAt": "2026-12-12T04:43:35.622Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T04:24:06.066Z",
-      "total": 9
+      "lastCapturedAt": "2026-12-12T04:43:35.622Z",
+      "total": 16
     },
     "post-a28929d7": {
       "queries": {
         "integrated::폐호흡 전자담배": {
           "okAgeHours": [
-            1843
+            1843,
+            2515
           ],
-          "lastCapturedAt": "2026-11-14T04:45:18.535Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:41.922Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:18.535Z"
+          "lastAttemptAt": "2026-12-12T04:43:41.922Z"
         },
         "blog_tab::폐호흡 전자담배": {
           "okAgeHours": [
-            1843
+            1843,
+            2515
           ],
-          "lastCapturedAt": "2026-11-14T04:45:25.382Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:48.527Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:25.382Z"
+          "lastAttemptAt": "2026-12-12T04:43:48.527Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T04:45:25.382Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T04:43:48.527Z",
+      "total": 4
     },
     "post-d34540b8": {
       "queries": {
         "integrated::인천 전자담배": {
           "okAgeHours": [
-            1841
+            1841,
+            2513
           ],
-          "lastCapturedAt": "2026-11-14T04:45:31.759Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:43:54.830Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:31.759Z"
+          "lastAttemptAt": "2026-12-12T04:43:54.830Z"
         },
         "blog_tab::인천 전자담배": {
           "okAgeHours": [
-            1841
+            1841,
+            2513
           ],
-          "lastCapturedAt": "2026-11-14T04:45:38.562Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:44:01.550Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:38.562Z"
+          "lastAttemptAt": "2026-12-12T04:44:01.550Z"
         },
         "integrated::부평구 전자담배": {
           "okAgeHours": [
-            1841
+            1841,
+            2513
           ],
-          "lastCapturedAt": "2026-11-14T04:45:44.946Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T04:44:07.913Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T04:45:44.946Z"
+          "lastAttemptAt": "2026-12-12T04:44:07.913Z"
         },
         "blog_tab::부평구 전자담배": {
           "okAgeHours": [
@@ -9188,8 +9200,8 @@
           "lastAttemptAt": "2026-11-14T05:04:46.032Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T05:04:46.032Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-12T04:44:07.913Z",
+      "total": 9
     },
     "post-manual-mtfqo1w6": {
       "queries": {
@@ -14050,8 +14062,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-12T04:22:55.822Z",
-    "lastOkAt": "2026-12-12T04:22:55.822Z",
+    "lastRunAt": "2026-12-12T04:42:55.668Z",
+    "lastOkAt": "2026-12-12T04:42:55.668Z",
     "consecutiveFailedRuns": 0
   }
 }

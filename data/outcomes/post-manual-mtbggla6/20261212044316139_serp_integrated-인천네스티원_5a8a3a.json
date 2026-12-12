@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtbggla6",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:43:16.139Z",
+  "postAgeHours": 2561,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212044316139_serp_integrated-인천네스티원_5a8a3a",
+  "target": {
+    "surface": "integrated",
+    "query": "인천네스티원"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천네스티원",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 21,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224365923075",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224392407236",
+        "rank": 6
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224455875422",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
