@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtfqo1w6",
+  "source": "serp",
+  "capturedAt": "2026-12-12T05:23:15.599Z",
+  "postAgeHours": 2490,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212052315599_serp_integrated-무화량-전자담배_ec1532",
+  "target": {
+    "surface": "integrated",
+    "query": "무화량 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화량 전자담배",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 31,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224505258816",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224476660371",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224478066235",
+        "rank": 10
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221297508664",
+        "rank": 12
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "221183967965",
+        "rank": 16
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220842716815",
+        "rank": 17
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "221121600597",
+        "rank": 19
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "221191133141",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221076006485",
+        "rank": 23
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221139696809",
+        "rank": 24
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220798015611",
+        "rank": 26
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
