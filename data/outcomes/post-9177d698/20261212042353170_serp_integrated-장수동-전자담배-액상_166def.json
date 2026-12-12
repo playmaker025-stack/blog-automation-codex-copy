@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-9177d698",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:23:53.170Z",
+  "postAgeHours": 2561,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212042353170_serp_integrated-장수동-전자담배-액상_166def",
+  "target": {
+    "surface": "integrated",
+    "query": "장수동 전자담배 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "장수동 전자담배 액상",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 15,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224353627929",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224141880874",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224019225526",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224114774312",
+        "rank": 13
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

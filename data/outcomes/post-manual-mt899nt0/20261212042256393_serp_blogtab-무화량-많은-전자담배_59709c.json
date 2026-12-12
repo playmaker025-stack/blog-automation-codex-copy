@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt899nt0",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:22:56.393Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212042256393_serp_blogtab-무화량-많은-전자담배_59709c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "무화량 많은 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화량 많은 전자담배",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224284614293",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224286760466",
+        "rank": 9
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224478066235",
+        "rank": 11
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 15
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224285743991",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224393476732",
+        "rank": 28
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

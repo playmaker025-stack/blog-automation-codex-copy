@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-9177d698",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:24:00.073Z",
+  "postAgeHours": 2561,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212042400073_serp_blogtab-장수동-전자담배-액상_36af6c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "장수동 전자담배 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "장수동 전자담배 액상",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 15,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "220219608921",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224141880874",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223577911456",
+        "rank": 6
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224114774312",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "220222865788",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224019225526",
+        "rank": 13
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224392405714",
+        "rank": 15
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "220223948907",
+        "rank": 16
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224159093782",
+        "rank": 26
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
