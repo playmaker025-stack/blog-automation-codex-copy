@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-murwbngx",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:23:23.957Z",
+  "postAgeHours": 1687,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212112323957_serp_blogtab-모드기기와-무화기는-꼭_29b02c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "모드기기와 무화기는 꼭"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}

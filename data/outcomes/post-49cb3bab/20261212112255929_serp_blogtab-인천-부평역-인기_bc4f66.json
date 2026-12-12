@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-49cb3bab",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:22:55.929Z",
+  "postAgeHours": 1758,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212112255929_serp_blogtab-인천-부평역-인기_bc4f66",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 부평역 인기"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}

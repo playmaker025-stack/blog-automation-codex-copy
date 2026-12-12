@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-323da391",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:23:33.877Z",
+  "postAgeHours": 1659,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212112333877_serp_blogtab-남동구-전자담배_a746f3",
+  "target": {
+    "surface": "blog_tab",
+    "query": "남동구 전자담배"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}

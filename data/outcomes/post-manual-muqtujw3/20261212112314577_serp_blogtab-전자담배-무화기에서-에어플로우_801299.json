@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-muqtujw3",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:23:14.577Z",
+  "postAgeHours": 1705,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212112314577_serp_blogtab-전자담배-무화기에서-에어플로우_801299",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 무화기에서 에어플로우가"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
