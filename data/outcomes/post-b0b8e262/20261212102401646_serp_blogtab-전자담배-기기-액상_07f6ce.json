@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-b0b8e262",
+  "source": "serp",
+  "capturedAt": "2026-12-12T10:24:01.646Z",
+  "postAgeHours": 1854,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212102401646_serp_blogtab-전자담배-기기-액상_07f6ce",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 기기 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 기기 액상",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 22,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224370166800",
+        "rank": 9
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224423068124",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
