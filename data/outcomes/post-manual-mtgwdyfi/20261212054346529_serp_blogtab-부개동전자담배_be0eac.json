@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtgwdyfi",
+  "source": "serp",
+  "capturedAt": "2026-12-12T05:43:46.529Z",
+  "postAgeHours": 2471,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212054346529_serp_blogtab-부개동전자담배_be0eac",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부개동전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부개동전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "223886496680",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224138093669",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223970665546",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224232580002",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224254880929",
+        "rank": 7
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223969318812",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224162846510",
+        "rank": 9
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224136930090",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "223968394864",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224125210969",
+        "rank": 13
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223970654741",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223968247166",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

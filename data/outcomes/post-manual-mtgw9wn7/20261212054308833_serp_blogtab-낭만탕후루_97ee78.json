@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtgw9wn7",
+  "source": "serp",
+  "capturedAt": "2026-12-12T05:43:08.833Z",
+  "postAgeHours": 2471,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212054308833_serp_blogtab-낭만탕후루_97ee78",
+  "target": {
+    "surface": "blog_tab",
+    "query": "낭만탕후루"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "낭만탕후루",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 30,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224156417349",
+        "rank": 4
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223561837378",
+        "rank": 19
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223981749559",
+        "rank": 23
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223669625515",
+        "rank": 25
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223956512549",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
