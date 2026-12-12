@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-858a5a57",
+  "source": "serp",
+  "capturedAt": "2026-12-12T12:43:09.287Z",
+  "postAgeHours": 1666,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212124309287_serp_blogtab-전담-탄맛-발생_1223b6",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전담 탄맛 발생"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전담 탄맛 발생",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224430969295",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224113483238",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224298102259",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224364116644",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224224753742",
+        "rank": 13
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224243215965",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

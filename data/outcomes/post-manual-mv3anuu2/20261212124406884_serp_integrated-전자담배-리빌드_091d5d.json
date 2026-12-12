@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mv3anuu2",
+  "source": "serp",
+  "capturedAt": "2026-12-12T12:44:06.884Z",
+  "postAgeHours": 1497,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212124406884_serp_integrated-전자담배-리빌드_091d5d",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 리빌드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 리빌드",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 17,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224437888667",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224414188029",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224397752886",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224082778024",
+        "rank": 10
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223898304199",
+        "rank": 11
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
