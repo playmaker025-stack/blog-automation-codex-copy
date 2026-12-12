@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T08:44:11.754Z",
+  "updatedAt": "2026-12-12T09:04:09.238Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -10913,129 +10913,140 @@
         },
         "blog_tab::만수르 전자담배 제품별": {
           "okAgeHours": [
-            1418
+            1418,
+            2090
           ],
-          "lastCapturedAt": "2026-11-14T08:45:37.544Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:02:56.114Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T08:45:37.544Z"
+          "lastAttemptAt": "2026-12-12T09:02:56.114Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T08:44:08.416Z",
-      "total": 3
+      "lastCapturedAt": "2026-12-12T09:02:56.114Z",
+      "total": 4
     },
     "post-manual-mu446plp": {
       "queries": {
         "integrated::하이엔드전자담배": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T08:45:43.820Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:02.580Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T08:45:43.820Z"
+          "lastAttemptAt": "2026-12-12T09:03:02.580Z"
         },
         "blog_tab::하이엔드전자담배": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T08:45:50.448Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:09.128Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T08:45:50.448Z"
+          "lastAttemptAt": "2026-12-12T09:03:09.128Z"
         },
         "integrated::전자담배리빌드": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:04:38.660Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:15.405Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:04:38.660Z"
+          "lastAttemptAt": "2026-12-12T09:03:15.405Z"
         },
         "blog_tab::전자담배리빌드": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:04:44.983Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:21.981Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:04:44.983Z"
+          "lastAttemptAt": "2026-12-12T09:03:21.981Z"
         },
         "integrated::rda": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:04:51.217Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:27.494Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:04:51.217Z"
+          "lastAttemptAt": "2026-12-12T09:03:27.494Z"
         },
         "blog_tab::rda": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:04:57.785Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:34.217Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:04:57.785Z"
+          "lastAttemptAt": "2026-12-12T09:03:34.217Z"
         },
         "integrated::rta": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:05:04.052Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:40.520Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:05:04.052Z"
+          "lastAttemptAt": "2026-12-12T09:03:40.520Z"
         },
         "blog_tab::rta": {
           "okAgeHours": [
-            1412
+            1412,
+            2084
           ],
-          "lastCapturedAt": "2026-11-14T09:05:10.834Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:47.246Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:05:10.834Z"
+          "lastAttemptAt": "2026-12-12T09:03:47.246Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T09:05:10.834Z",
-      "total": 8
+      "lastCapturedAt": "2026-12-12T09:03:47.246Z",
+      "total": 16
     },
     "post-manual-mu6caa72": {
       "queries": {
         "integrated::하복2": {
           "okAgeHours": [
-            1375
+            1375,
+            2047
           ],
-          "lastCapturedAt": "2026-11-14T09:05:16.305Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:03:53.247Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:05:16.305Z"
+          "lastAttemptAt": "2026-12-12T09:03:53.247Z"
         },
         "blog_tab::하복2": {
           "okAgeHours": [
-            1375
+            1375,
+            2047
           ],
-          "lastCapturedAt": "2026-11-14T09:05:23.164Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:04:00.132Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:05:23.164Z"
+          "lastAttemptAt": "2026-12-12T09:04:00.132Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T09:05:23.164Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T09:04:00.132Z",
+      "total": 4
     },
     "post-38ff3252": {
       "queries": {
@@ -11087,13 +11098,14 @@
       "queries": {
         "integrated::간석동 전자담배 오토베이핑": {
           "okAgeHours": [
-            1345
+            1345,
+            2017
           ],
-          "lastCapturedAt": "2026-11-14T09:24:38.575Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T09:04:06.408Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T09:24:38.575Z"
+          "lastAttemptAt": "2026-12-12T09:04:06.408Z"
         },
         "blog_tab::간석동 전자담배 오토베이핑": {
           "okAgeHours": [
@@ -11106,8 +11118,8 @@
           "lastAttemptAt": "2026-11-14T09:24:45.539Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T09:24:45.539Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T09:04:06.408Z",
+      "total": 3
     },
     "post-manual-mu9eokhy": {
       "queries": {
@@ -14230,8 +14242,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-12T08:42:55.425Z",
-    "lastOkAt": "2026-12-12T08:42:55.425Z",
+    "lastRunAt": "2026-12-12T09:02:55.436Z",
+    "lastOkAt": "2026-12-12T09:02:55.436Z",
     "consecutiveFailedRuns": 0
   }
 }

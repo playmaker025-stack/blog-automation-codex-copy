@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mu6caa72",
+  "source": "serp",
+  "capturedAt": "2026-12-12T09:03:53.247Z",
+  "postAgeHours": 2047,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212090353247_serp_integrated-하복2_676df1",
+  "target": {
+    "surface": "integrated",
+    "query": "하복2"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "하복2",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 34,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

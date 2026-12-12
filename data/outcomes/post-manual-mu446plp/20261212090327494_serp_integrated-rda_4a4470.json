@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mu446plp",
+  "source": "serp",
+  "capturedAt": "2026-12-12T09:03:27.494Z",
+  "postAgeHours": 2084,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212090327494_serp_integrated-rda_4a4470",
+  "target": {
+    "surface": "integrated",
+    "query": "rda"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "rda",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 26,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224498557080",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224416368962",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224412967354",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
