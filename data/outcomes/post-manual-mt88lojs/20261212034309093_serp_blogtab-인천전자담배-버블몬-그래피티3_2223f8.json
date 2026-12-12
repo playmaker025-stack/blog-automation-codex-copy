@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt88lojs",
+  "source": "serp",
+  "capturedAt": "2026-12-12T03:43:09.093Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212034309093_serp_blogtab-인천전자담배-버블몬-그래피티3_2223f8",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천전자담배 버블몬 그래피티3"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 버블몬 그래피티3",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224183844278",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224184675070",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224188443504",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224196934494",
+        "rank": 24
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224105277371",
+        "rank": 26
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224106384648",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

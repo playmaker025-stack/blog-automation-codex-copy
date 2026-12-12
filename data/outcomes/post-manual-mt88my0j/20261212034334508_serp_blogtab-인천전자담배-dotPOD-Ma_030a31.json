@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt88my0j",
+  "source": "serp",
+  "capturedAt": "2026-12-12T03:43:34.508Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212034334508_serp_blogtab-인천전자담배-dotPOD-Ma_030a31",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천전자담배 dotPOD Max"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 dotPOD Max",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 12,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224209102690",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224208075783",
+        "rank": 5
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224209081110",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224208083611",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
