@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-85fe29a6",
+  "source": "serp",
+  "capturedAt": "2026-12-12T10:42:56.529Z",
+  "postAgeHours": 1827,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212104256529_serp_blogtab-부평구-전자담배-액상_4ad2e1",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평구 전자담배 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평구 전자담배 액상",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224423937307",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224423068124",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224167899721",
+        "rank": 15
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mujbcz36",
+  "source": "serp",
+  "capturedAt": "2026-12-12T10:44:02.478Z",
+  "postAgeHours": 1830,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212104402478_serp_blogtab-하이엔드_37619a",
+  "target": {
+    "surface": "blog_tab",
+    "query": "하이엔드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "하이엔드",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 31,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
