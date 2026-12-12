@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mufhed0y",
+  "source": "serp",
+  "capturedAt": "2026-12-12T10:04:07.357Z",
+  "postAgeHours": 1894,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212100407357_serp_integrated-연초액상_814766",
+  "target": {
+    "surface": "integrated",
+    "query": "연초액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "연초액상",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 37,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "222426098496",
+        "rank": 21
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224510312704",
+        "rank": 32
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
