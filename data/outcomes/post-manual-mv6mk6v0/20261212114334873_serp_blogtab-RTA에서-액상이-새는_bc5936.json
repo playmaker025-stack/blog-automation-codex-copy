@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mv6mk6v0",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:43:34.873Z",
+  "postAgeHours": 1440,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212114334873_serp_blogtab-RTA에서-액상이-새는_bc5936",
+  "target": {
+    "surface": "blog_tab",
+    "query": "RTA에서 액상이 새는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "RTA에서 액상이 새는",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 11,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224437888667",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224412967354",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224440643977",
+        "rank": 11
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223767512281",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-muxzr74p",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:42:56.110Z",
+  "postAgeHours": 1585,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212114256110_serp_integrated-전자담배-코일에서-핫스팟_90ff1a",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 코일에서 핫스팟이"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 코일에서 핫스팟이",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 10,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224434450881",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224445681418",
+        "rank": 4
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224437888667",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224397752886",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224083615082",
+        "rank": 9
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224082639970",
+        "rank": 10
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
