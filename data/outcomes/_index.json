@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T10:44:12.060Z",
+  "updatedAt": "2026-12-12T11:04:11.319Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -11801,141 +11801,153 @@
         },
         "blog_tab::인천 만수역 전자담배": {
           "okAgeHours": [
-            1130
+            1130,
+            1803
           ],
-          "lastCapturedAt": "2026-11-14T10:45:39.068Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:02:55.895Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T10:45:39.068Z"
+          "lastAttemptAt": "2026-12-12T11:02:55.895Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T10:44:08.788Z",
-      "total": 3
+      "lastCapturedAt": "2026-12-12T11:02:55.895Z",
+      "total": 4
     },
     "post-manual-mul5mi57": {
       "queries": {
         "integrated::스퀑크 모드란 무엇일까 -바텀피더와": {
           "okAgeHours": [
-            1127
+            1127,
+            1800
           ],
-          "lastCapturedAt": "2026-11-14T10:45:45.442Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:02.533Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T10:45:45.442Z"
+          "lastAttemptAt": "2026-12-12T11:03:02.533Z"
         },
         "blog_tab::스퀑크 모드란 무엇일까 -바텀피더와": {
           "okAgeHours": [
-            1127
+            1127,
+            1800
           ],
-          "lastCapturedAt": "2026-11-14T10:45:51.970Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:09.104Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T10:45:51.970Z"
+          "lastAttemptAt": "2026-12-12T11:03:09.104Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T10:45:51.970Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T11:03:09.104Z",
+      "total": 4
     },
     "post-manual-mumlit0u": {
       "queries": {
         "integrated::전자담배": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:04:39.074Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:15.455Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:04:39.074Z"
+          "lastAttemptAt": "2026-12-12T11:03:15.455Z"
         },
         "blog_tab::전자담배": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:04:46.163Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:22.298Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:04:46.163Z"
+          "lastAttemptAt": "2026-12-12T11:03:22.298Z"
         },
         "integrated::싱글코일": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:04:52.577Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:28.632Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:04:52.577Z"
+          "lastAttemptAt": "2026-12-12T11:03:28.632Z"
         },
         "blog_tab::싱글코일": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:04:59.393Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:35.487Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:04:59.393Z"
+          "lastAttemptAt": "2026-12-12T11:03:35.487Z"
         },
         "integrated::듀얼코일": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:05:05.666Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:41.826Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:05:05.666Z"
+          "lastAttemptAt": "2026-12-12T11:03:41.826Z"
         },
         "blog_tab::듀얼코일": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:05:12.652Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:48.707Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:05:12.652Z"
+          "lastAttemptAt": "2026-12-12T11:03:48.707Z"
         },
         "integrated::리빌드": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:05:18.969Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:03:54.942Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:05:18.969Z"
+          "lastAttemptAt": "2026-12-12T11:03:54.942Z"
         },
         "blog_tab::리빌드": {
           "okAgeHours": [
-            1104
+            1104,
+            1776
           ],
-          "lastCapturedAt": "2026-11-14T11:05:26.021Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:04:02.121Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:05:26.021Z"
+          "lastAttemptAt": "2026-12-12T11:04:02.121Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T11:05:26.021Z",
-      "total": 8
+      "lastCapturedAt": "2026-12-12T11:04:02.121Z",
+      "total": 16
     },
     "post-49cb3bab": {
       "queries": {
         "integrated::인천 부평역 인기": {
           "okAgeHours": [
-            1086
+            1086,
+            1758
           ],
-          "lastCapturedAt": "2026-11-14T11:05:31.560Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T11:04:08.439Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T11:05:31.560Z"
+          "lastAttemptAt": "2026-12-12T11:04:08.439Z"
         },
         "blog_tab::인천 부평역 인기": {
           "okAgeHours": [
@@ -11948,8 +11960,8 @@
           "lastAttemptAt": "2026-11-14T11:05:37.752Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T11:05:37.752Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T11:04:08.439Z",
+      "total": 3
     },
     "post-858a5a57": {
       "queries": {
@@ -14302,8 +14314,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-12T10:42:55.921Z",
-    "lastOkAt": "2026-12-12T10:42:55.921Z",
+    "lastRunAt": "2026-12-12T11:02:55.477Z",
+    "lastOkAt": "2026-12-12T11:02:55.477Z",
     "consecutiveFailedRuns": 0
   }
 }

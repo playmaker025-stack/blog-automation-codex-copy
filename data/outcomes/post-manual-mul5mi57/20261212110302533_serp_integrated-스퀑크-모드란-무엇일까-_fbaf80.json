@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mul5mi57",
+  "source": "serp",
+  "capturedAt": "2026-12-12T11:03:02.533Z",
+  "postAgeHours": 1800,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212110302533_serp_integrated-스퀑크-모드란-무엇일까-_fbaf80",
+  "target": {
+    "surface": "integrated",
+    "query": "스퀑크 모드란 무엇일까 -바텀피더와"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "스퀑크 모드란 무엇일까 -바텀피더와",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 4,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224425149483",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223845254821",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224201507449",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 4
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
