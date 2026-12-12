@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt6xepnf",
+  "source": "serp",
+  "capturedAt": "2026-12-12T00:03:41.534Z",
+  "postAgeHours": 2632,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212000341534_serp_integrated-베이포레소-크로스미니-6_e8a710",
+  "target": {
+    "surface": "integrated",
+    "query": "베이포레소 크로스미니 6"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "베이포레소 크로스미니 6",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 27,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
