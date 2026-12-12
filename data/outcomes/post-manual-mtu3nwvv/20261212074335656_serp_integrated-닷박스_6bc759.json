@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtu3nwvv",
+  "source": "serp",
+  "capturedAt": "2026-12-12T07:43:35.656Z",
+  "postAgeHours": 2251,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212074335656_serp_integrated-닷박스_6bc759",
+  "target": {
+    "surface": "integrated",
+    "query": "닷박스"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "닷박스",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 29,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224406047637",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224490239865",
+        "rank": 8
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 12
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
