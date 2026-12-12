@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt8824id",
+  "source": "serp",
+  "capturedAt": "2026-12-12T02:43:09.132Z",
+  "postAgeHours": 2613,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212024309132_serp_blogtab-인천전자담배-일회용-전담_dc7fe8",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천전자담배 일회용 전담"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 일회용 전담",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224455875422",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224435119042",
+        "rank": 9
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224501465735",
+        "rank": 16
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224413829217",
+        "rank": 21
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224156291763",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

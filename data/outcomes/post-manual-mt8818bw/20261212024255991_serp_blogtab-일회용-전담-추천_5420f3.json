@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt8818bw",
+  "source": "serp",
+  "capturedAt": "2026-12-12T02:42:55.991Z",
+  "postAgeHours": 2613,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212024255991_serp_blogtab-일회용-전담-추천_5420f3",
+  "target": {
+    "surface": "blog_tab",
+    "query": "일회용 전담 추천"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "일회용 전담 추천",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224501799394",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
