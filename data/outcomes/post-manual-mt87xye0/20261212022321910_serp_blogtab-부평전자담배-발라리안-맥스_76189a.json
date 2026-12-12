@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt87xye0",
+  "source": "serp",
+  "capturedAt": "2026-12-12T02:23:21.910Z",
+  "postAgeHours": 2613,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212022321910_serp_blogtab-부평전자담배-발라리안-맥스_76189a",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평전자담배 발라리안 맥스"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 발라리안 맥스",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224211395235",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224307036707",
+        "rank": 14
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223964907436",
+        "rank": 15
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224007609826",
+        "rank": 16
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
