@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt899eyt",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:03:59.493Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212040359493_serp_blogtab-휴대성-최강-전자담배_f85506",
+  "target": {
+    "surface": "blog_tab",
+    "query": "휴대성 최강 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "휴대성 최강 전자담배",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 30,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224476833497",
+        "rank": 26
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224272681012",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

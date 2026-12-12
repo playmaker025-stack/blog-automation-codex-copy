@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt897ee7",
+  "source": "serp",
+  "capturedAt": "2026-12-12T04:03:09.115Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212040309115_serp_blogtab-부평전자담배-아스몬-하이_2aea93",
+  "target": {
+    "surface": "blog_tab",
+    "query": "부평전자담배 아스몬 하이"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 아스몬 하이",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224219964000",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224219975047",
+        "rank": 14
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224220238928",
+        "rank": 20
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
