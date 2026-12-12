@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtpefc05",
+  "source": "serp",
+  "capturedAt": "2026-12-12T06:43:27.818Z",
+  "postAgeHours": 2329,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212064327818_serp_integrated-전자담배자동으로켜짐_cb9395",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배자동으로켜짐"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배자동으로켜짐",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 6,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtoak0se",
+  "source": "serp",
+  "capturedAt": "2026-12-12T06:43:08.861Z",
+  "postAgeHours": 2347,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212064308861_serp_blogtab-만수역전자담배_452fb7",
+  "target": {
+    "surface": "blog_tab",
+    "query": "만수역전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수역전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 10,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224376572221",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224424995162",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224351924908",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224402056009",
+        "rank": 10
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 14
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224327309099",
+        "rank": 20
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

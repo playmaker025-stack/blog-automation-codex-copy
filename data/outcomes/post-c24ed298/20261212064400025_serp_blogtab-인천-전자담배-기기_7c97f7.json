@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-c24ed298",
+  "source": "serp",
+  "capturedAt": "2026-12-12T06:44:00.025Z",
+  "postAgeHours": 2276,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212064400025_serp_blogtab-인천-전자담배-기기_7c97f7",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 전자담배 기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 전자담배 기기",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 10
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 19
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

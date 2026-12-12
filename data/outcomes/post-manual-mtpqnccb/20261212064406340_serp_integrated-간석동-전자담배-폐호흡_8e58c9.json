@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtpqnccb",
+  "source": "serp",
+  "capturedAt": "2026-12-12T06:44:06.340Z",
+  "postAgeHours": 2323,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212064406340_serp_integrated-간석동-전자담배-폐호흡_8e58c9",
+  "target": {
+    "surface": "integrated",
+    "query": "간석동 전자담배 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 폐호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 33,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224402871981",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224218539513",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223802560487",
+        "rank": 11
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223688868365",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224012065408",
+        "rank": 16
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
