@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mttpw671",
+  "source": "serp",
+  "capturedAt": "2026-12-12T07:03:57.862Z",
+  "postAgeHours": 2257,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212070357862_serp_blogtab-닷박스-220W-V2_aca996",
+  "target": {
+    "surface": "blog_tab",
+    "query": "닷박스 220W V2"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "닷박스 220W V2",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 12,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 7
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224406431446",
+        "rank": 10
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224412892154",
+        "rank": 11
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224406047637",
+        "rank": 12
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 14
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 16
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224490239865",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224416282372",
+        "rank": 21
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

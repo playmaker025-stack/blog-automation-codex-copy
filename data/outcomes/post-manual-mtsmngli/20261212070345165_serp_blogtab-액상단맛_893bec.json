@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtsmngli",
+  "source": "serp",
+  "capturedAt": "2026-12-12T07:03:45.165Z",
+  "postAgeHours": 2275,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212070345165_serp_blogtab-액상단맛_893bec",
+  "target": {
+    "surface": "blog_tab",
+    "query": "액상단맛"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "액상단맛",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
