@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-d34540b8",
+  "source": "serp",
+  "capturedAt": "2026-12-12T05:03:15.537Z",
+  "postAgeHours": 2514,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212050315537_serp_integrated-부평-전자담배_930561",
+  "target": {
+    "surface": "integrated",
+    "query": "부평 전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 36,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224496996929",
+        "rank": 11
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224486296946",
+        "rank": 14
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224506342300",
+        "rank": 17
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

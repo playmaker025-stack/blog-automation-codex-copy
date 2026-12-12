@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxjxyfxu",
+  "source": "serp",
+  "capturedAt": "2026-12-12T05:02:55.953Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212050255953_serp_integrated-부평-전자담배-단종된_cc18a3",
+  "target": {
+    "surface": "integrated",
+    "query": "부평 전자담배 단종된"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평 전자담배 단종된",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 27,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224513467745",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224463939042",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224196934494",
+        "rank": 5
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224286543558",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224167899721",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224159093782",
+        "rank": 9
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224177655281",
+        "rank": 12
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
