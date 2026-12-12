@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt88c8ut",
+  "source": "serp",
+  "capturedAt": "2026-12-12T03:22:56.121Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212032256121_serp_integrated-만수역전자담배-발라리안R_045aa5",
+  "target": {
+    "surface": "integrated",
+    "query": "만수역전자담배 발라리안R 스펙과"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}

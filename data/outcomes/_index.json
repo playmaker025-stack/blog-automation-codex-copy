@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T03:04:10.001Z",
+  "updatedAt": "2026-12-12T03:24:02.156Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -8353,25 +8353,25 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:05:44.425Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:05:44.425Z"
+          "lastCapturedAt": "2026-12-12T03:22:56.121Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:22:56.121Z"
         },
         "blog_tab::만수역전자담배 발라리안R 스펙과": {
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:05:51.175Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:05:51.175Z"
+          "lastCapturedAt": "2026-12-12T03:23:01.697Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:23:01.697Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:05:51.175Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:01.697Z",
+      "total": 4
     },
     "post-manual-mt88d6yz": {
       "queries": {
@@ -8379,11 +8379,11 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:24:38.708Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:24:38.708Z"
+          "lastCapturedAt": "2026-12-12T03:23:07.228Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:23:07.228Z"
         },
         "blog_tab::도림동전자담배 린코 네소": {
           "okAgeHours": [
@@ -8396,8 +8396,8 @@
           "lastAttemptAt": "2026-11-14T14:45:51.590Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T14:45:51.590Z",
-      "total": 3
+      "lastCapturedAt": "2026-12-12T03:23:07.228Z",
+      "total": 4
     },
     "post-manual-mt88e7d4": {
       "queries": {
@@ -8405,25 +8405,25 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:24:51.601Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:24:51.601Z"
+          "lastCapturedAt": "2026-12-12T03:23:11.563Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:23:11.563Z"
         },
         "blog_tab::연수동전자담배 디오X 후기": {
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:24:57.032Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:24:57.032Z"
+          "lastCapturedAt": "2026-12-12T03:23:17.110Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:23:17.110Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:24:57.032Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:17.110Z",
+      "total": 4
     },
     "post-manual-mt88euq2": {
       "queries": {
@@ -8431,89 +8431,95 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-11-14T03:25:03.282Z",
-          "total": 1,
-          "lastStatus": "ok",
-          "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:03.282Z"
+          "lastCapturedAt": "2026-12-12T03:23:21.447Z",
+          "total": 2,
+          "lastStatus": "request_failed",
+          "consecutiveFailures": 1,
+          "lastAttemptAt": "2026-12-12T03:23:21.447Z"
         },
         "blog_tab::남동구전자담배 하복 폐호흡": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:09.834Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:27.035Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:09.834Z"
+          "lastAttemptAt": "2026-12-12T03:23:27.035Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:25:09.834Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:27.035Z",
+      "total": 4
     },
     "post-manual-mt88g50o": {
       "queries": {
         "integrated::논현동전자담배 엘프바 아이스킹": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:15.843Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:33.274Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:15.843Z"
+          "lastAttemptAt": "2026-12-12T03:23:33.274Z"
         },
         "blog_tab::논현동전자담배 엘프바 아이스킹": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:22.323Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:39.733Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:22.323Z"
+          "lastAttemptAt": "2026-12-12T03:23:39.733Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:25:22.323Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:39.733Z",
+      "total": 4
     },
     "post-manual-mt88grgj": {
       "queries": {
         "integrated::주안동전자담배 네스티바 3만": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:27.829Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:46.093Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:27.829Z"
+          "lastAttemptAt": "2026-12-12T03:23:46.093Z"
         },
         "blog_tab::주안동전자담배 네스티바 3만": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:34.561Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:52.755Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:34.561Z"
+          "lastAttemptAt": "2026-12-12T03:23:52.755Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:25:34.561Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:52.755Z",
+      "total": 4
     },
     "post-manual-mt88hupy": {
       "queries": {
         "integrated::부평전자담배 아이폰 전담": {
           "okAgeHours": [
-            1942
+            1942,
+            2614
           ],
-          "lastCapturedAt": "2026-11-14T03:25:40.783Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-12T03:23:59.028Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-14T03:25:40.783Z"
+          "lastAttemptAt": "2026-12-12T03:23:59.028Z"
         },
         "blog_tab::부평전자담배 아이폰 전담": {
           "okAgeHours": [
@@ -8526,8 +8532,8 @@
           "lastAttemptAt": "2026-11-14T03:25:47.286Z"
         }
       },
-      "lastCapturedAt": "2026-11-14T03:25:47.286Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-12T03:23:59.028Z",
+      "total": 3
     },
     "post-manual-mt88lojs": {
       "queries": {
@@ -14008,8 +14014,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-12T03:02:55.406Z",
-    "lastOkAt": "2026-12-12T03:02:55.406Z",
+    "lastRunAt": "2026-12-12T03:22:55.535Z",
+    "lastOkAt": "2026-12-12T03:22:55.535Z",
     "consecutiveFailedRuns": 0
   }
 }
