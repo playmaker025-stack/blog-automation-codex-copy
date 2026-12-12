@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mttpw671",
+  "source": "serp",
+  "capturedAt": "2026-12-12T07:22:56.697Z",
+  "postAgeHours": 2257,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212072256697_serp_blogtab-닷모드_f8b6ec",
+  "target": {
+    "surface": "blog_tab",
+    "query": "닷모드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "닷모드",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 13
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 17
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 20
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 21
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224482515084",
+        "rank": 22
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224416282372",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

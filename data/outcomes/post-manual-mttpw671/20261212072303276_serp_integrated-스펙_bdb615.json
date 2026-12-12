@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mttpw671",
+  "source": "serp",
+  "capturedAt": "2026-12-12T07:23:03.276Z",
+  "postAgeHours": 2257,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212072303276_serp_integrated-스펙_bdb615",
+  "target": {
+    "surface": "integrated",
+    "query": "스펙"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "스펙",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 22,
+    "ours": [],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
