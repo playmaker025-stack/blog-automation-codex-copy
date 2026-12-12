@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt6z60ar",
+  "source": "serp",
+  "capturedAt": "2026-12-12T01:02:55.962Z",
+  "postAgeHours": 2633,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212010255962_serp_blogtab-인천-닷모드_1506e7",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 닷모드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 닷모드",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224482515084",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224416282372",
+        "rank": 4
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224479422982",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224482538807",
+        "rank": 8
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 9
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 11
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 15
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 17
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224208083611",
+        "rank": 18
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224406431446",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

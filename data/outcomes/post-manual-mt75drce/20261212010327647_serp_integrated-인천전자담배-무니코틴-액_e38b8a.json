@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt75drce",
+  "source": "serp",
+  "capturedAt": "2026-12-12T01:03:27.647Z",
+  "postAgeHours": 2630,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212010327647_serp_integrated-인천전자담배-무니코틴-액_e38b8a",
+  "target": {
+    "surface": "integrated",
+    "query": "인천전자담배 무니코틴 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배 무니코틴 액상",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 22,
+    "searchedResultLimit": 32,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224361724359",
+        "rank": 21
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224388865358",
+        "rank": 22
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
