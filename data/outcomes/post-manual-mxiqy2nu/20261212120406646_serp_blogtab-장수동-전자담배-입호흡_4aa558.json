@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxiqy2nu",
+  "source": "serp",
+  "capturedAt": "2026-12-12T12:04:06.646Z",
+  "postAgeHours": 27,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212120406646_serp_blogtab-장수동-전자담배-입호흡_4aa558",
+  "target": {
+    "surface": "blog_tab",
+    "query": "장수동 전자담배 입호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "장수동 전자담배 입호흡",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224141880874",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223801250659",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224353627929",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224019225526",
+        "rank": 8
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "222621945349",
+        "rank": 21
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

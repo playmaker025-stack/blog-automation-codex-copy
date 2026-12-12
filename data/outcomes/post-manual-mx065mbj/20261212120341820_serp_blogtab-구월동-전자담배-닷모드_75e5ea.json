@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mx065mbj",
+  "source": "serp",
+  "capturedAt": "2026-12-12T12:03:41.820Z",
+  "postAgeHours": 339,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212120341820_serp_blogtab-구월동-전자담배-닷모드_75e5ea",
+  "target": {
+    "surface": "blog_tab",
+    "query": "구월동 전자담배 닷모드"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월동 전자담배 닷모드",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224479422982",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224086565307",
+        "rank": 10
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224416282372",
+        "rank": 14
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "223978870917",
+        "rank": 25
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224120478269",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
