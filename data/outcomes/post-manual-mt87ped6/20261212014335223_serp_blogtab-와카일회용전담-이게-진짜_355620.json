@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt87ped6",
+  "source": "serp",
+  "capturedAt": "2026-12-12T01:43:35.223Z",
+  "postAgeHours": 2612,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212014335223_serp_blogtab-와카일회용전담-이게-진짜_355620",
+  "target": {
+    "surface": "blog_tab",
+    "query": "와카일회용전담 이게 진짜"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "와카일회용전담 이게 진짜",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223992696261",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223963854996",
+        "rank": 6
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "223964114009",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

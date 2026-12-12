@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt87rzfg",
+  "source": "serp",
+  "capturedAt": "2026-12-12T01:44:06.128Z",
+  "postAgeHours": 2612,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212014406128_serp_integrated-상동전자담배-닷투엑스-입_782872",
+  "target": {
+    "surface": "integrated",
+    "query": "상동전자담배 닷투엑스 입호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "상동전자담배 닷투엑스 입호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 7,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224006424774",
+        "rank": 2
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

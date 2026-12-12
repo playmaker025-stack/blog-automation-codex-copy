@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt87oul4",
+  "source": "serp",
+  "capturedAt": "2026-12-12T01:43:15.665Z",
+  "postAgeHours": 2612,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212014315665_serp_integrated-인천전자담배샵-폐호흡-모_f41db9",
+  "target": {
+    "surface": "integrated",
+    "query": "인천전자담배샵 폐호흡 모드기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천전자담배샵 폐호흡 모드기기",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 6,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223988115213",
+        "rank": 6
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223989205862",
+        "rank": 13
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224004212888",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "222005117585",
+        "rank": 20
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 24
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221511543607",
+        "rank": 25
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221707970613",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
