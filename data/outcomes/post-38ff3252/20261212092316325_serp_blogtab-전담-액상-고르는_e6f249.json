@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-38ff3252",
+  "source": "serp",
+  "capturedAt": "2026-12-12T09:23:16.325Z",
+  "postAgeHours": 2015,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212092316325_serp_blogtab-전담-액상-고르는_e6f249",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전담 액상 고르는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전담 액상 고르는",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224417157863",
+        "rank": 1
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

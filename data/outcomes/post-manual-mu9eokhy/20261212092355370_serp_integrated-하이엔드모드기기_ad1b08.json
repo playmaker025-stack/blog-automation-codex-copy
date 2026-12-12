@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mu9eokhy",
+  "source": "serp",
+  "capturedAt": "2026-12-12T09:23:55.370Z",
+  "postAgeHours": 1995,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212092355370_serp_integrated-하이엔드모드기기_ad1b08",
+  "target": {
+    "surface": "integrated",
+    "query": "하이엔드모드기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "하이엔드모드기기",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 20,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224417738172",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224419124868",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224498557080",
+        "rank": 5
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221070410979",
+        "rank": 8
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "222174611835",
+        "rank": 9
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221309542814",
+        "rank": 17
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
