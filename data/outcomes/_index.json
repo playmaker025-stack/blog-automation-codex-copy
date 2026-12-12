@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T12:04:09.733Z",
+  "updatedAt": "2026-12-12T12:23:27.516Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -8351,27 +8351,28 @@
       "queries": {
         "integrated::만수역전자담배 발라리안R 스펙과": {
           "okAgeHours": [
-            1942
+            1942,
+            2623
           ],
-          "lastCapturedAt": "2026-12-12T03:22:56.121Z",
-          "total": 2,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:22:56.121Z"
+          "lastCapturedAt": "2026-12-12T12:22:56.109Z",
+          "total": 3,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-12T12:22:56.109Z"
         },
         "blog_tab::만수역전자담배 발라리안R 스펙과": {
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-12-12T03:23:01.697Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-12T12:23:03.106Z",
+          "total": 3,
           "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:23:01.697Z"
+          "consecutiveFailures": 2,
+          "lastAttemptAt": "2026-12-12T12:23:03.106Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T03:23:01.697Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-12T12:23:03.106Z",
+      "total": 6
     },
     "post-manual-mt88d6yz": {
       "queries": {
@@ -8379,11 +8380,11 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-12-12T03:23:07.228Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-12T12:23:08.674Z",
+          "total": 3,
           "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:23:07.228Z"
+          "consecutiveFailures": 2,
+          "lastAttemptAt": "2026-12-12T12:23:08.674Z"
         },
         "blog_tab::도림동전자담배 린코 네소": {
           "okAgeHours": [
@@ -8396,8 +8397,8 @@
           "lastAttemptAt": "2026-11-14T14:45:51.590Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T03:23:07.228Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-12T12:23:08.674Z",
+      "total": 5
     },
     "post-manual-mt88e7d4": {
       "queries": {
@@ -8405,25 +8406,25 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-12-12T03:23:11.563Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-12T12:23:14.260Z",
+          "total": 3,
           "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:23:11.563Z"
+          "consecutiveFailures": 2,
+          "lastAttemptAt": "2026-12-12T12:23:14.260Z"
         },
         "blog_tab::연수동전자담배 디오X 후기": {
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-12-12T03:23:17.110Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-12T12:23:19.835Z",
+          "total": 3,
           "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:23:17.110Z"
+          "consecutiveFailures": 2,
+          "lastAttemptAt": "2026-12-12T12:23:19.835Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T03:23:17.110Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-12T12:23:19.835Z",
+      "total": 6
     },
     "post-manual-mt88euq2": {
       "queries": {
@@ -8431,11 +8432,11 @@
           "okAgeHours": [
             1942
           ],
-          "lastCapturedAt": "2026-12-12T03:23:21.447Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-12T12:23:25.433Z",
+          "total": 3,
           "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-12T03:23:21.447Z"
+          "consecutiveFailures": 2,
+          "lastAttemptAt": "2026-12-12T12:23:25.433Z"
         },
         "blog_tab::남동구전자담배 하복 폐호흡": {
           "okAgeHours": [
@@ -8449,8 +8450,8 @@
           "lastAttemptAt": "2026-12-12T03:23:27.035Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T03:23:27.035Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-12T12:23:25.433Z",
+      "total": 5
     },
     "post-manual-mt88g50o": {
       "queries": {
@@ -14340,8 +14341,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-12T12:02:55.532Z",
-    "lastOkAt": "2026-12-12T12:02:55.532Z",
+    "lastRunAt": "2026-12-12T12:22:55.636Z",
+    "lastOkAt": "2026-12-12T12:22:55.636Z",
     "consecutiveFailedRuns": 0
   }
 }
