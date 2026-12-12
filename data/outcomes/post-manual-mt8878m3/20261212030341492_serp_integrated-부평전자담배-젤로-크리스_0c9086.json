@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mt8878m3",
+  "source": "serp",
+  "capturedAt": "2026-12-12T03:03:41.492Z",
+  "postAgeHours": 2614,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212030341492_serp_integrated-부평전자담배-젤로-크리스_0c9086",
+  "target": {
+    "surface": "integrated",
+    "query": "부평전자담배 젤로 크리스탈"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "부평전자담배 젤로 크리스탈",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 18,
+    "searchedResultLimit": 19,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224133723934",
+        "rank": 9
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224133055678",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
