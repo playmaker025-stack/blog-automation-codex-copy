@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mtgwessj",
+  "source": "serp",
+  "capturedAt": "2026-12-12T06:02:55.826Z",
+  "postAgeHours": 2471,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261212060255826_serp_blogtab-만수동전자담배_4cdc24",
+  "target": {
+    "surface": "blog_tab",
+    "query": "만수동전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224274819132",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224327309099",
+        "rank": 13
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224347729064",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
