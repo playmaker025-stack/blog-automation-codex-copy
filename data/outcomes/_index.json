@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-13T07:23:06.861Z",
+  "updatedAt": "2026-12-13T09:03:19.332Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12223,28 +12223,30 @@
         "integrated::같은 액상인데 무화기마다": {
           "okAgeHours": [
             650,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-15T09:04:39.331Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-13T09:02:56.784Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-15T09:04:39.331Z"
+          "lastAttemptAt": "2026-12-13T09:02:56.784Z"
         },
         "blog_tab::같은 액상인데 무화기마다": {
           "okAgeHours": [
             650,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-15T09:04:46.423Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-13T09:03:03.751Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-15T09:04:46.423Z"
+          "lastAttemptAt": "2026-12-13T09:03:03.751Z"
         }
       },
-      "lastCapturedAt": "2026-11-15T09:04:46.423Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-13T09:03:03.751Z",
+      "total": 6
     },
     "post-manual-mvi2icv8": {
       "queries": {
@@ -13694,29 +13696,31 @@
           "okAgeHours": [
             0,
             168,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-11-29T09:04:47.248Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-13T09:03:09.969Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-29T09:04:47.248Z"
+          "lastAttemptAt": "2026-12-13T09:03:09.969Z"
         },
         "blog_tab::무화량 많은 폐호흡": {
           "okAgeHours": [
             0,
             168,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-11-29T09:04:54.323Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-13T09:03:16.574Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-29T09:04:54.323Z"
+          "lastAttemptAt": "2026-12-13T09:03:16.574Z"
         }
       },
-      "lastCapturedAt": "2026-11-29T09:04:54.323Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-13T09:03:16.574Z",
+      "total": 8
     },
     "post-manual-mwltsj5j": {
       "queries": {
@@ -14364,8 +14368,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-13T07:22:56.464Z",
-    "lastOkAt": "2026-12-13T07:22:56.464Z",
+    "lastRunAt": "2026-12-13T09:02:56.357Z",
+    "lastOkAt": "2026-12-13T09:02:56.357Z",
     "consecutiveFailedRuns": 0
   }
 }

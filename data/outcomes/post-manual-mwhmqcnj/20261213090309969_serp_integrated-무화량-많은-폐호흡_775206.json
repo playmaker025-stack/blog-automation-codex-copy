@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwhmqcnj",
+  "source": "serp",
+  "capturedAt": "2026-12-13T09:03:09.969Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261213090309969_serp_integrated-무화량-많은-폐호흡_775206",
+  "target": {
+    "surface": "integrated",
+    "query": "무화량 많은 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "무화량 많은 폐호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 19,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224478066235",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "221183967965",
+        "rank": 10
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223037819126",
+        "rank": 14
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "221112079466",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223828766105",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220892384040",
+        "rank": 18
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223829793388",
+        "rank": 19
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
