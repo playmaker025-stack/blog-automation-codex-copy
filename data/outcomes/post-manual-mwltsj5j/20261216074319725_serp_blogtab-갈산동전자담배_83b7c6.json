@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwltsj5j",
+  "source": "serp",
+  "capturedAt": "2026-12-16T07:43:19.725Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261216074319725_serp_blogtab-갈산동전자담배_83b7c6",
+  "target": {
+    "surface": "blog_tab",
+    "query": "갈산동전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "갈산동전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224482203220",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223885229740",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224382515346",
+        "rank": 8
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223969318812",
+        "rank": 11
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224234438162",
+        "rank": 13
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224221110021",
+        "rank": 17
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223928999162",
+        "rank": 29
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
