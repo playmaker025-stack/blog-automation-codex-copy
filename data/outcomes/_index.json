@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-16T07:43:35.987Z",
+  "updatedAt": "2026-12-16T08:23:09.020Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14250,27 +14250,29 @@
       "queries": {
         "integrated::부평 전자담배 슈퍼쿨": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-09T08:44:55.247Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-16T08:22:59.474Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-09T08:44:55.247Z"
+          "lastAttemptAt": "2026-12-16T08:22:59.474Z"
         },
         "blog_tab::부평 전자담배 슈퍼쿨": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-09T08:45:02.461Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-16T08:23:06.140Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-09T08:45:02.461Z"
+          "lastAttemptAt": "2026-12-16T08:23:06.140Z"
         }
       },
-      "lastCapturedAt": "2026-12-09T08:45:02.461Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-16T08:23:06.140Z",
+      "total": 4
     },
     "post-manual-mxipvie3": {
       "queries": {
@@ -14404,8 +14406,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-16T07:42:58.763Z",
-    "lastOkAt": "2026-12-16T07:42:58.763Z",
+    "lastRunAt": "2026-12-16T08:22:58.915Z",
+    "lastOkAt": "2026-12-16T08:22:58.915Z",
     "consecutiveFailedRuns": 0
   }
 }
