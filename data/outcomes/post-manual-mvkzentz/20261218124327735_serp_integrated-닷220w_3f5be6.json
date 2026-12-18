@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mvkzentz",
+  "source": "serp",
+  "capturedAt": "2026-12-18T12:43:27.735Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261218124327735_serp_integrated-닷220w_3f5be6",
+  "target": {
+    "surface": "integrated",
+    "query": "닷220w"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "닷220w",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 7,
+    "searchedResultLimit": 32,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224490239865",
+        "rank": 4
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 5
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

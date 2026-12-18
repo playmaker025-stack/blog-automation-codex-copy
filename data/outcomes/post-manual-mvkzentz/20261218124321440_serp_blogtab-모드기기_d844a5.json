@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mvkzentz",
+  "source": "serp",
+  "capturedAt": "2026-12-18T12:43:21.440Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261218124321440_serp_blogtab-모드기기_d844a5",
+  "target": {
+    "surface": "blog_tab",
+    "query": "모드기기"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "모드기기",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 9,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224495119814",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224505258816",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224451704218",
+        "rank": 9
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 14
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224475775112",
+        "rank": 15
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224430262358",
+        "rank": 22
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224476833497",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
