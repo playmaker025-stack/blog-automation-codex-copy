@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxipvie3",
+  "source": "serp",
+  "capturedAt": "2026-12-18T09:23:01.144Z",
+  "postAgeHours": 169,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261218092301144_serp_blogtab-슈퍼쿨맥스입호흡액상_d8bb14",
+  "target": {
+    "surface": "blog_tab",
+    "query": "슈퍼쿨맥스입호흡액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "슈퍼쿨맥스입호흡액상",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 1
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224512661672",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224512647893",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223634411271",
+        "rank": 7
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223791009437",
+        "rank": 8
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "223984322617",
+        "rank": 13
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
