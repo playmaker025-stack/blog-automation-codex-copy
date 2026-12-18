@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxix5h6t",
+  "source": "serp",
+  "capturedAt": "2026-12-18T11:23:07.763Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261218112307763_serp_blogtab-전자담배-입호흡-액상_fabb38",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 입호흡 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 입호흡 액상",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 13,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224512696297",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224512853021",
+        "rank": 13
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224512661672",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224512647893",
+        "rank": 26
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
