@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxipvie3",
+  "source": "serp",
+  "capturedAt": "2026-12-18T08:03:00.988Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261218080300988_serp_integrated-슈퍼쿨맥스입호흡액상_a9ee82",
+  "target": {
+    "surface": "integrated",
+    "query": "슈퍼쿨맥스입호흡액상"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
