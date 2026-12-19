@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T00:43:02.367Z",
+  "updatedAt": "2026-12-19T04:43:10.586Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14398,27 +14398,29 @@
       "queries": {
         "integrated::부평 전자담배 단종된": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-12T05:02:55.953Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-19T04:43:01.792Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T05:02:55.953Z"
+          "lastAttemptAt": "2026-12-19T04:43:01.792Z"
         },
         "blog_tab::부평 전자담배 단종된": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-12T05:03:02.926Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-19T04:43:08.780Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T05:03:02.926Z"
+          "lastAttemptAt": "2026-12-19T04:43:08.780Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T05:03:02.926Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-19T04:43:08.780Z",
+      "total": 4
     },
     "post-manual-mxln57h0": {
       "queries": {
@@ -14448,8 +14450,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-19T00:43:01.062Z",
-    "lastOkAt": "2026-12-18T12:43:00.596Z",
+    "lastRunAt": "2026-12-19T04:43:01.248Z",
+    "lastOkAt": "2026-12-19T04:43:01.248Z",
     "consecutiveFailedRuns": 0
   }
 }
