@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T04:43:10.586Z",
+  "updatedAt": "2026-12-19T09:03:11.884Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14203,28 +14203,30 @@
         "integrated::인천 전자담배 무화량": {
           "okAgeHours": [
             0,
-            171
+            171,
+            336
           ],
-          "lastCapturedAt": "2026-12-12T12:03:47.510Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-19T09:03:01.790Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T12:03:47.510Z"
+          "lastAttemptAt": "2026-12-19T09:03:01.790Z"
         },
         "blog_tab::인천 전자담배 무화량": {
           "okAgeHours": [
             0,
-            171
+            171,
+            336
           ],
-          "lastCapturedAt": "2026-12-12T12:03:53.581Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-19T09:03:08.967Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T12:03:53.581Z"
+          "lastAttemptAt": "2026-12-19T09:03:08.967Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T12:03:53.581Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-19T09:03:08.967Z",
+      "total": 6
     },
     "post-manual-mxbjm2si": {
       "queries": {
@@ -14450,8 +14452,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-19T04:43:01.248Z",
-    "lastOkAt": "2026-12-19T04:43:01.248Z",
+    "lastRunAt": "2026-12-19T09:03:01.498Z",
+    "lastOkAt": "2026-12-19T09:03:01.498Z",
     "consecutiveFailedRuns": 0
   }
 }

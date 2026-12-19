@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxa7702i",
+  "source": "serp",
+  "capturedAt": "2026-12-19T09:03:08.967Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261219090308967_serp_blogtab-인천-전자담배-무화량_10a952",
+  "target": {
+    "surface": "blog_tab",
+    "query": "인천 전자담배 무화량"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 전자담배 무화량",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224505258816",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223972620280",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224403800869",
+        "rank": 3
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224469048063",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224286760466",
+        "rank": 6
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224284614293",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220997022715",
+        "rank": 18
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224478217757",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224475775112",
+        "rank": 23
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224295089906",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

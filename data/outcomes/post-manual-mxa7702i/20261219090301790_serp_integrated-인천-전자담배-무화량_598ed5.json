@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxa7702i",
+  "source": "serp",
+  "capturedAt": "2026-12-19T09:03:01.790Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261219090301790_serp_integrated-인천-전자담배-무화량_598ed5",
+  "target": {
+    "surface": "integrated",
+    "query": "인천 전자담배 무화량"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "인천 전자담배 무화량",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 28,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224505258816",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224393476732",
+        "rank": 2
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224403800869",
+        "rank": 3
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224413829217",
+        "rank": 7
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224469048063",
+        "rank": 11
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220842716815",
+        "rank": 14
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220925535075",
+        "rank": 15
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220935145279",
+        "rank": 16
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221139696809",
+        "rank": 17
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "221256830992",
+        "rank": 19
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "221112079466",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220883304085",
+        "rank": 21
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220385871974",
+        "rank": 24
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "223596223794",
+        "rank": 25
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221076006485",
+        "rank": 26
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220795700511",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
