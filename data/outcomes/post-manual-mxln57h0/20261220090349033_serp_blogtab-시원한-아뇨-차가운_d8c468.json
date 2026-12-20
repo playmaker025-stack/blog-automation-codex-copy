@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxln57h0",
+  "source": "serp",
+  "capturedAt": "2026-12-20T09:03:49.033Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261220090349033_serp_blogtab-시원한-아뇨-차가운_d8c468",
+  "target": {
+    "surface": "blog_tab",
+    "query": "시원한 아뇨 차가운"
+  },
+  "status": "request_failed",
+  "note": "HTTP 403"
+}
