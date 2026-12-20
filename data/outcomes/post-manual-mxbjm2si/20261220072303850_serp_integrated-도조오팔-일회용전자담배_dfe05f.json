@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxbjm2si",
+  "source": "serp",
+  "capturedAt": "2026-12-20T07:23:03.850Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261220072303850_serp_integrated-도조오팔-일회용전자담배_dfe05f",
+  "target": {
+    "surface": "integrated",
+    "query": "도조오팔 일회용전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "도조오팔 일회용전자담배",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 7,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
