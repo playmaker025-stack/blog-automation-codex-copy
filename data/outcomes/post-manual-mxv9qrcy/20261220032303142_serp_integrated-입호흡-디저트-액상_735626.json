@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxv9qrcy",
+  "source": "serp",
+  "capturedAt": "2026-12-20T03:23:03.142Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261220032303142_serp_integrated-입호흡-디저트-액상_735626",
+  "target": {
+    "surface": "integrated",
+    "query": "입호흡 디저트 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "입호흡 디저트 액상",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 10,
+    "searchedResultLimit": 43,
+    "ours": [
+      {
+        "blogId": "moya5522",
+        "logNo": "224523736478",
+        "rank": 10
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224019076773",
+        "rank": 25
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}

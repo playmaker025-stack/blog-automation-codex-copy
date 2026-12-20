@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-19T23:43:02.976Z",
+  "updatedAt": "2026-12-20T03:23:25.088Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13906,29 +13906,31 @@
           "okAgeHours": [
             0,
             169,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-12-06T03:24:51.887Z",
-          "total": 4,
+          "lastCapturedAt": "2026-12-20T03:23:16.065Z",
+          "total": 5,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-06T03:24:51.887Z"
+          "lastAttemptAt": "2026-12-20T03:23:16.065Z"
         },
         "blog_tab::칸탈 클랩튼 코일은 맛표현과": {
           "okAgeHours": [
             0,
             169,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-12-06T03:24:58.888Z",
-          "total": 4,
+          "lastCapturedAt": "2026-12-20T03:23:22.514Z",
+          "total": 5,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-06T03:24:58.888Z"
+          "lastAttemptAt": "2026-12-20T03:23:22.514Z"
         }
       },
-      "lastCapturedAt": "2026-12-06T03:24:58.888Z",
-      "total": 8
+      "lastCapturedAt": "2026-12-20T03:23:22.514Z",
+      "total": 10
     },
     "post-manual-mwuglpj4": {
       "queries": {
@@ -14451,11 +14453,37 @@
       },
       "lastCapturedAt": "2026-12-13T09:43:03.699Z",
       "total": 2
+    },
+    "post-manual-mxv9qrcy": {
+      "queries": {
+        "integrated::입호흡 디저트 액상": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-20T03:23:03.142Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-20T03:23:03.142Z"
+        },
+        "blog_tab::입호흡 디저트 액상": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-20T03:23:09.654Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-20T03:23:09.654Z"
+        }
+      },
+      "lastCapturedAt": "2026-12-20T03:23:09.654Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2026-12-19T23:43:02.253Z",
-    "lastOkAt": "2026-12-19T11:23:02.007Z",
+    "lastRunAt": "2026-12-20T03:23:02.318Z",
+    "lastOkAt": "2026-12-20T03:23:02.318Z",
     "consecutiveFailedRuns": 0
   }
 }
