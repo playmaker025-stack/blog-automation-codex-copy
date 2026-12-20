@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T09:03:50.921Z",
+  "updatedAt": "2026-12-20T10:23:06.773Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14451,17 +14451,18 @@
         },
         "blog_tab::시원한 아뇨 차가운": {
           "okAgeHours": [
-            0
+            0,
+            169
           ],
-          "lastCapturedAt": "2026-12-20T09:03:49.033Z",
-          "total": 2,
-          "lastStatus": "request_failed",
-          "consecutiveFailures": 1,
-          "lastAttemptAt": "2026-12-20T09:03:49.033Z"
+          "lastCapturedAt": "2026-12-20T10:23:03.774Z",
+          "total": 3,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-20T10:23:03.774Z"
         }
       },
-      "lastCapturedAt": "2026-12-20T09:03:49.033Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-20T10:23:03.774Z",
+      "total": 5
     },
     "post-manual-mxv9qrcy": {
       "queries": {
@@ -14491,8 +14492,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-20T09:03:02.764Z",
-    "lastOkAt": "2026-12-20T09:03:02.764Z",
+    "lastRunAt": "2026-12-20T10:23:03.020Z",
+    "lastOkAt": "2026-12-20T10:23:03.020Z",
     "consecutiveFailedRuns": 0
   }
 }
