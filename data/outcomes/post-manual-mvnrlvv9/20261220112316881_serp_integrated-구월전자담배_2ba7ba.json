@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mvnrlvv9",
+  "source": "serp",
+  "capturedAt": "2026-12-20T11:23:16.881Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261220112316881_serp_integrated-구월전자담배_2ba7ba",
+  "target": {
+    "surface": "integrated",
+    "query": "구월전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "구월전자담배",
+    "surface": "integrated",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 17,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224496071713",
+        "rank": 1
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224453360618",
+        "rank": 5
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224262715643",
+        "rank": 14
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
