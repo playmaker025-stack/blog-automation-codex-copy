@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T06:03:13.681Z",
+  "updatedAt": "2026-12-21T08:43:13.534Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12769,28 +12769,30 @@
         "integrated::가정동 전자담배 입호흡 액상 입호흡액상 노멘액상 노멘 노멘솔 쿨링": {
           "okAgeHours": [
             460,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-23T08:44:43.580Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-21T08:43:03.959Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-23T08:44:43.580Z"
+          "lastAttemptAt": "2026-12-21T08:43:03.959Z"
         },
         "blog_tab::가정동 전자담배 입호흡 액상 입호흡액상 노멘액상 노멘 노멘솔 쿨링": {
           "okAgeHours": [
             460,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-23T08:44:50.463Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-21T08:43:10.877Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-23T08:44:50.463Z"
+          "lastAttemptAt": "2026-12-21T08:43:10.877Z"
         }
       },
-      "lastCapturedAt": "2026-11-23T08:44:50.463Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-21T08:43:10.877Z",
+      "total": 6
     },
     "post-manual-mvqo07yw": {
       "queries": {
@@ -14498,8 +14500,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-21T06:03:03.639Z",
-    "lastOkAt": "2026-12-21T06:03:03.639Z",
+    "lastRunAt": "2026-12-21T08:43:03.609Z",
+    "lastOkAt": "2026-12-21T08:43:03.609Z",
     "consecutiveFailedRuns": 0
   }
 }
