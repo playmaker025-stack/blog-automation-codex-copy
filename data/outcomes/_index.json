@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T23:43:04.066Z",
+  "updatedAt": "2026-12-21T06:03:13.681Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14277,28 +14277,30 @@
         "integrated::산곡동 전자담배 메가킥": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-12-14T06:02:57.765Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-21T06:03:04.120Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-14T06:02:57.765Z"
+          "lastAttemptAt": "2026-12-21T06:03:04.120Z"
         },
         "blog_tab::산곡동 전자담배 메가킥": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-12-14T06:03:04.536Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-21T06:03:10.958Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-14T06:03:04.536Z"
+          "lastAttemptAt": "2026-12-21T06:03:10.958Z"
         }
       },
-      "lastCapturedAt": "2026-12-14T06:03:04.536Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-21T06:03:10.958Z",
+      "total": 6
     },
     "post-manual-mxfvjodf": {
       "queries": {
@@ -14496,8 +14498,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-20T23:43:03.494Z",
-    "lastOkAt": "2026-12-20T11:23:03.142Z",
+    "lastRunAt": "2026-12-21T06:03:03.639Z",
+    "lastOkAt": "2026-12-21T06:03:03.639Z",
     "consecutiveFailedRuns": 0
   }
 }
