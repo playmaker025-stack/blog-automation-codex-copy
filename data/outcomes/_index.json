@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T11:23:14.638Z",
+  "updatedAt": "2026-12-22T12:03:15.521Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12799,28 +12799,30 @@
         "integrated::만수동 전자담배 폐호흡": {
           "okAgeHours": [
             433,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-24T12:04:57.443Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-22T12:03:05.582Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-24T12:04:57.443Z"
+          "lastAttemptAt": "2026-12-22T12:03:05.582Z"
         },
         "blog_tab::만수동 전자담배 폐호흡": {
           "okAgeHours": [
             433,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-24T12:05:04.352Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-22T12:03:12.719Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-24T12:05:04.352Z"
+          "lastAttemptAt": "2026-12-22T12:03:12.719Z"
         }
       },
-      "lastCapturedAt": "2026-11-24T12:05:04.352Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-22T12:03:12.719Z",
+      "total": 6
     },
     "post-manual-mvqobsc9": {
       "queries": {
@@ -14504,8 +14506,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-22T11:23:04.675Z",
-    "lastOkAt": "2026-12-22T11:23:04.675Z",
+    "lastRunAt": "2026-12-22T12:03:05.281Z",
+    "lastOkAt": "2026-12-22T12:03:05.281Z",
     "consecutiveFailedRuns": 0
   }
 }

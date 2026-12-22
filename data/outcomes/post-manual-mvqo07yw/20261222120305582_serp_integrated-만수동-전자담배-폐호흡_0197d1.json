@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mvqo07yw",
+  "source": "serp",
+  "capturedAt": "2026-12-22T12:03:05.582Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261222120305582_serp_integrated-만수동-전자담배-폐호흡_0197d1",
+  "target": {
+    "surface": "integrated",
+    "query": "만수동 전자담배 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배 폐호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 3,
+    "searchedResultLimit": 35,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224455867627",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 4
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 6
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224413829217",
+        "rank": 10
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224418875995",
+        "rank": 11
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224524024905",
+        "rank": 12
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224491965546",
+        "rank": 14
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221175166528",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221511543607",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221230583105",
+        "rank": 20
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221223203749",
+        "rank": 22
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221179311242",
+        "rank": 25
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221856411906",
+        "rank": 29
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223151132170",
+        "rank": 31
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
