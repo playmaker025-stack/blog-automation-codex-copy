@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mwumqiv7",
+  "source": "serp",
+  "capturedAt": "2026-12-22T11:23:05.072Z",
+  "postAgeHours": 672,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261222112305072_serp_integrated-닷모드-닷박스-폐호흡_f01b70",
+  "target": {
+    "surface": "integrated",
+    "query": "닷모드 닷박스 폐호흡"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "닷모드 닷박스 폐호흡",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 5,
+    "searchedResultLimit": 21,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224490239865",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224490148937",
+        "rank": 3
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224492046442",
+        "rank": 4
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224490422558",
+        "rank": 5
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
