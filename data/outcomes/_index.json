@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-23T08:23:15.382Z",
+  "updatedAt": "2026-12-23T10:43:16.319Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14024,29 +14024,31 @@
           "okAgeHours": [
             0,
             169,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-12-09T10:45:01.212Z",
-          "total": 4,
+          "lastCapturedAt": "2026-12-23T10:43:12.899Z",
+          "total": 5,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-09T10:45:01.212Z"
+          "lastAttemptAt": "2026-12-23T10:43:12.899Z"
         },
         "blog_tab::부평 전자담배 맛있는": {
           "okAgeHours": [
             0,
             168,
-            336
+            336,
+            672
           ],
-          "lastCapturedAt": "2026-12-09T10:44:54.685Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-23T10:43:06.382Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-09T10:44:54.685Z"
+          "lastAttemptAt": "2026-12-23T10:43:06.382Z"
         }
       },
-      "lastCapturedAt": "2026-12-09T10:45:01.212Z",
-      "total": 7
+      "lastCapturedAt": "2026-12-23T10:43:12.899Z",
+      "total": 9
     },
     "post-manual-mwyztnq4": {
       "queries": {
@@ -14516,8 +14518,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-23T08:23:05.578Z",
-    "lastOkAt": "2026-12-23T08:23:05.578Z",
+    "lastRunAt": "2026-12-23T10:43:06.116Z",
+    "lastOkAt": "2026-12-23T10:43:06.116Z",
     "consecutiveFailedRuns": 0
   }
 }
