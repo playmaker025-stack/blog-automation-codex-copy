@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-23T10:43:16.319Z",
+  "updatedAt": "2026-12-23T12:43:19.401Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14515,11 +14515,37 @@
       },
       "lastCapturedAt": "2026-12-20T03:23:09.654Z",
       "total": 2
+    },
+    "post-manual-my04h6kz": {
+      "queries": {
+        "integrated::만수동 전자담배 맛있는": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-23T12:43:06.416Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-23T12:43:06.416Z"
+        },
+        "blog_tab::만수동 전자담배 맛있는": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-23T12:43:13.234Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-23T12:43:13.234Z"
+        }
+      },
+      "lastCapturedAt": "2026-12-23T12:43:13.234Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2026-12-23T10:43:06.116Z",
-    "lastOkAt": "2026-12-23T10:43:06.116Z",
+    "lastRunAt": "2026-12-23T12:43:05.651Z",
+    "lastOkAt": "2026-12-23T12:43:05.651Z",
     "consecutiveFailedRuns": 0
   }
 }

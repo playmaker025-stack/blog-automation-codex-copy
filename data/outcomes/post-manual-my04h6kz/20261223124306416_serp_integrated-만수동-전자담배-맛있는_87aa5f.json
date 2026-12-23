@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-my04h6kz",
+  "source": "serp",
+  "capturedAt": "2026-12-23T12:43:06.416Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261223124306416_serp_integrated-만수동-전자담배-맛있는_87aa5f",
+  "target": {
+    "surface": "integrated",
+    "query": "만수동 전자담배 맛있는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배 맛있는",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224350453138",
+        "rank": 2
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224525348740",
+        "rank": 8
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224523736478",
+        "rank": 9
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224095821685",
+        "rank": 10
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220800240402",
+        "rank": 16
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220762892421",
+        "rank": 17
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "220775543306",
+        "rank": 18
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "222464638210",
+        "rank": 19
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "221173025612",
+        "rank": 20
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "220763898449",
+        "rank": 21
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224482203220",
+        "rank": 24
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224510124169",
+        "rank": 29
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224512647893",
+        "rank": 30
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

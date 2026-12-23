@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-my04h6kz",
+  "source": "serp",
+  "capturedAt": "2026-12-23T12:43:13.234Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261223124313234_serp_blogtab-만수동-전자담배-맛있는_1b3642",
+  "target": {
+    "surface": "blog_tab",
+    "query": "만수동 전자담배 맛있는"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배 맛있는",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 1
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224521966617",
+        "rank": 2
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224402056009",
+        "rank": 3
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "223896928265",
+        "rank": 7
+      },
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224264998918",
+        "rank": 18
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
