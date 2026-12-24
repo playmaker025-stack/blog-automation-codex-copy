@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T06:43:07.282Z",
+  "updatedAt": "2026-12-24T08:23:17.085Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -12931,28 +12931,30 @@
         "integrated::부평 전자담배 전자담배액상 액상 치즈 치즈맛액상 디저트 디저트액상 입호흡 입호흡액상 액상추천": {
           "okAgeHours": [
             388,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-26T08:24:45.401Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-24T08:23:07.217Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-26T08:24:45.401Z"
+          "lastAttemptAt": "2026-12-24T08:23:07.217Z"
         },
         "blog_tab::부평 전자담배 전자담배액상 액상 치즈 치즈맛액상 디저트 디저트액상 입호흡 입호흡액상 액상추천": {
           "okAgeHours": [
             388,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-26T08:24:52.354Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-24T08:23:14.516Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-26T08:24:52.354Z"
+          "lastAttemptAt": "2026-12-24T08:23:14.516Z"
         }
       },
-      "lastCapturedAt": "2026-11-26T08:24:52.354Z",
-      "total": 4
+      "lastCapturedAt": "2026-12-24T08:23:14.516Z",
+      "total": 6
     },
     "post-manual-mvth3u6y": {
       "queries": {
@@ -14544,8 +14546,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-24T06:43:06.673Z",
-    "lastOkAt": "2026-12-23T12:43:05.651Z",
+    "lastRunAt": "2026-12-24T08:23:06.750Z",
+    "lastOkAt": "2026-12-24T08:23:06.750Z",
     "consecutiveFailedRuns": 0
   }
 }
