@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-25T08:03:17.188Z",
+  "updatedAt": "2026-12-25T08:23:17.745Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14395,28 +14395,30 @@
         "integrated::장수동 전자담배 입호흡": {
           "okAgeHours": [
             27,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-12-18T08:23:01.475Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-25T08:23:08.151Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-18T08:23:01.475Z"
+          "lastAttemptAt": "2026-12-25T08:23:08.151Z"
         },
         "blog_tab::장수동 전자담배 입호흡": {
           "okAgeHours": [
             27,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-12-18T08:23:08.172Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-25T08:23:15.191Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-18T08:23:08.172Z"
+          "lastAttemptAt": "2026-12-25T08:23:15.191Z"
         }
       },
-      "lastCapturedAt": "2026-12-18T08:23:08.172Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-25T08:23:15.191Z",
+      "total": 8
     },
     "post-manual-mxix5h6t": {
       "queries": {
@@ -14556,8 +14558,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-25T08:03:07.656Z",
-    "lastOkAt": "2026-12-25T08:03:07.656Z",
+    "lastRunAt": "2026-12-25T08:23:07.551Z",
+    "lastOkAt": "2026-12-25T08:23:07.551Z",
     "consecutiveFailedRuns": 0
   }
 }
