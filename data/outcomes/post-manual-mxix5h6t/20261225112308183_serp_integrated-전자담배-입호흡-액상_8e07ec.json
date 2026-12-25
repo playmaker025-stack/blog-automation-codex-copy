@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxix5h6t",
+  "source": "serp",
+  "capturedAt": "2026-12-25T11:23:08.183Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261225112308183_serp_integrated-전자담배-입호흡-액상_8e07ec",
+  "target": {
+    "surface": "integrated",
+    "query": "전자담배 입호흡 액상"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 입호흡 액상",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 32,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
