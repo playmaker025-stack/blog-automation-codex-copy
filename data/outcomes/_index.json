@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-26T04:43:18.465Z",
+  "updatedAt": "2026-12-26T08:23:18.462Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14098,29 +14098,31 @@
           "okAgeHours": [
             0,
             168,
-            339
+            339,
+            672
           ],
-          "lastCapturedAt": "2026-12-12T12:03:34.994Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-26T08:23:08.956Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T12:03:34.994Z"
+          "lastAttemptAt": "2026-12-26T08:23:08.956Z"
         },
         "blog_tab::구월동 전자담배 닷모드": {
           "okAgeHours": [
             0,
             168,
-            339
+            339,
+            672
           ],
-          "lastCapturedAt": "2026-12-12T12:03:41.820Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-26T08:23:15.940Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-12T12:03:41.820Z"
+          "lastAttemptAt": "2026-12-26T08:23:15.940Z"
         }
       },
-      "lastCapturedAt": "2026-12-12T12:03:41.820Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-26T08:23:15.940Z",
+      "total": 8
     },
     "post-manual-mx1hgxm2": {
       "queries": {
@@ -14590,8 +14592,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-26T04:43:08.071Z",
-    "lastOkAt": "2026-12-26T04:43:08.071Z",
+    "lastRunAt": "2026-12-26T08:23:08.379Z",
+    "lastOkAt": "2026-12-26T08:23:08.379Z",
     "consecutiveFailedRuns": 0
   }
 }
