@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T06:43:18.677Z",
+  "updatedAt": "2026-12-27T08:23:18.825Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13094,29 +13094,31 @@
           "okAgeHours": [
             317,
             336,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-29T08:24:47.021Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-27T08:23:09.575Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-29T08:24:47.021Z"
+          "lastAttemptAt": "2026-12-27T08:23:09.575Z"
         },
         "blog_tab::만수르전자담배 말론S 사용기": {
           "okAgeHours": [
             317,
             336,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-11-29T08:24:54.069Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-27T08:23:16.391Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-11-29T08:24:54.069Z"
+          "lastAttemptAt": "2026-12-27T08:23:16.391Z"
         }
       },
-      "lastCapturedAt": "2026-11-29T08:24:54.069Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-27T08:23:16.391Z",
+      "total": 8
     },
     "post-manual-mw0o0nh4": {
       "queries": {
@@ -14624,8 +14626,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-27T06:43:09.006Z",
-    "lastOkAt": "2026-12-27T06:43:09.006Z",
+    "lastRunAt": "2026-12-27T08:23:08.996Z",
+    "lastOkAt": "2026-12-27T08:23:08.996Z",
     "consecutiveFailedRuns": 0
   }
 }
