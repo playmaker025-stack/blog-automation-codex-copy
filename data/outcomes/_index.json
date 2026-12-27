@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-26T21:03:09.718Z",
+  "updatedAt": "2026-12-27T02:43:19.199Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14518,27 +14518,29 @@
       "queries": {
         "integrated::입호흡 디저트 액상": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-20T03:23:03.142Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-27T02:43:09.825Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-20T03:23:03.142Z"
+          "lastAttemptAt": "2026-12-27T02:43:09.825Z"
         },
         "blog_tab::입호흡 디저트 액상": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-20T03:23:09.654Z",
-          "total": 1,
+          "lastCapturedAt": "2026-12-27T02:43:16.628Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-20T03:23:09.654Z"
+          "lastAttemptAt": "2026-12-27T02:43:16.628Z"
         }
       },
-      "lastCapturedAt": "2026-12-20T03:23:09.654Z",
-      "total": 2
+      "lastCapturedAt": "2026-12-27T02:43:16.628Z",
+      "total": 4
     },
     "post-manual-my04h6kz": {
       "queries": {
@@ -14594,8 +14596,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-26T21:03:09.068Z",
-    "lastOkAt": "2026-12-26T09:03:08.061Z",
+    "lastRunAt": "2026-12-27T02:43:09.205Z",
+    "lastOkAt": "2026-12-27T02:43:09.205Z",
     "consecutiveFailedRuns": 0
   }
 }
