@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T08:23:18.825Z",
+  "updatedAt": "2026-12-27T09:03:19.468Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14495,28 +14495,30 @@
         "integrated::시원한 아뇨 차가운": {
           "okAgeHours": [
             0,
-            168
+            168,
+            336
           ],
-          "lastCapturedAt": "2026-12-20T09:03:42.342Z",
-          "total": 2,
+          "lastCapturedAt": "2026-12-27T09:03:09.708Z",
+          "total": 3,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-20T09:03:42.342Z"
+          "lastAttemptAt": "2026-12-27T09:03:09.708Z"
         },
         "blog_tab::시원한 아뇨 차가운": {
           "okAgeHours": [
             0,
-            169
+            169,
+            336
           ],
-          "lastCapturedAt": "2026-12-20T10:23:03.774Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-27T09:03:16.750Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-20T10:23:03.774Z"
+          "lastAttemptAt": "2026-12-27T09:03:16.750Z"
         }
       },
-      "lastCapturedAt": "2026-12-20T10:23:03.774Z",
-      "total": 5
+      "lastCapturedAt": "2026-12-27T09:03:16.750Z",
+      "total": 7
     },
     "post-manual-mxv9qrcy": {
       "queries": {
@@ -14626,8 +14628,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-27T08:23:08.996Z",
-    "lastOkAt": "2026-12-27T08:23:08.996Z",
+    "lastRunAt": "2026-12-27T09:03:09.141Z",
+    "lastOkAt": "2026-12-27T09:03:09.141Z",
     "consecutiveFailedRuns": 0
   }
 }

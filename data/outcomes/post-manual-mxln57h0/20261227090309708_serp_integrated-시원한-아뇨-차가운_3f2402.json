@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mxln57h0",
+  "source": "serp",
+  "capturedAt": "2026-12-27T09:03:09.708Z",
+  "postAgeHours": 336,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261227090309708_serp_integrated-시원한-아뇨-차가운_3f2402",
+  "target": {
+    "surface": "integrated",
+    "query": "시원한 아뇨 차가운"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "시원한 아뇨 차가운",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": null,
+    "searchedResultLimit": 0,
+    "ours": [],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
