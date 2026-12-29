@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T08:03:12.423Z",
+  "updatedAt": "2026-12-29T12:03:20.476Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -13126,29 +13126,31 @@
           "okAgeHours": [
             265,
             336,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-12-01T12:04:48.160Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-29T12:03:11.756Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-01T12:04:48.160Z"
+          "lastAttemptAt": "2026-12-29T12:03:11.756Z"
         },
         "blog_tab::한정판 액상 파이브폰즈": {
           "okAgeHours": [
             265,
             336,
-            672
+            672,
+            1344
           ],
-          "lastCapturedAt": "2026-12-01T12:04:55.232Z",
-          "total": 3,
+          "lastCapturedAt": "2026-12-29T12:03:17.921Z",
+          "total": 4,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-01T12:04:55.232Z"
+          "lastAttemptAt": "2026-12-29T12:03:17.921Z"
         }
       },
-      "lastCapturedAt": "2026-12-01T12:04:55.232Z",
-      "total": 6
+      "lastCapturedAt": "2026-12-29T12:03:17.921Z",
+      "total": 8
     },
     "post-manual-mw1xcoyb": {
       "queries": {
@@ -14630,8 +14632,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2026-12-29T08:03:11.216Z",
-    "lastOkAt": "2026-12-28T07:43:09.833Z",
+    "lastRunAt": "2026-12-29T12:03:11.399Z",
+    "lastOkAt": "2026-12-29T12:03:11.399Z",
     "consecutiveFailedRuns": 0
   }
 }

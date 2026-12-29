@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw0o0nh4",
+  "source": "serp",
+  "capturedAt": "2026-12-29T12:03:11.756Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261229120311756_serp_integrated-한정판-액상-파이브폰즈_0c29c6",
+  "target": {
+    "surface": "integrated",
+    "query": "한정판 액상 파이브폰즈"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "한정판 액상 파이브폰즈",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 7,
+    "searchedResultLimit": 9,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224497269122",
+        "rank": 6
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224463939042",
+        "rank": 7
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
