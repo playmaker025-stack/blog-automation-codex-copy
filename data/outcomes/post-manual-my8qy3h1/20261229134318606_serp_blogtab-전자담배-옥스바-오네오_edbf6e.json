@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-my8qy3h1",
+  "source": "serp",
+  "capturedAt": "2026-12-29T13:43:18.606Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20261229134318606_serp_blogtab-전자담배-옥스바-오네오_edbf6e",
+  "target": {
+    "surface": "blog_tab",
+    "query": "전자담배 옥스바 오네오"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "전자담배 옥스바 오네오",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 11,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "iibodii00",
+        "logNo": "224528309748",
+        "rank": 1
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224496996929",
+        "rank": 2
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224535889351",
+        "rank": 11
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "223332491659",
+        "rank": 24
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}

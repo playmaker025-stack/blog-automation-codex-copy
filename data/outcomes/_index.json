@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T12:03:20.476Z",
+  "updatedAt": "2026-12-29T13:43:21.201Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14629,11 +14629,37 @@
       },
       "lastCapturedAt": "2026-12-27T04:43:16.588Z",
       "total": 2
+    },
+    "post-manual-my8qy3h1": {
+      "queries": {
+        "integrated::전자담배 옥스바 오네오": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-29T13:43:11.727Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-29T13:43:11.727Z"
+        },
+        "blog_tab::전자담배 옥스바 오네오": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2026-12-29T13:43:18.606Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2026-12-29T13:43:18.606Z"
+        }
+      },
+      "lastCapturedAt": "2026-12-29T13:43:18.606Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2026-12-29T12:03:11.399Z",
-    "lastOkAt": "2026-12-29T12:03:11.399Z",
+    "lastRunAt": "2026-12-29T13:43:11.066Z",
+    "lastOkAt": "2026-12-29T13:43:11.066Z",
     "consecutiveFailedRuns": 0
   }
 }
