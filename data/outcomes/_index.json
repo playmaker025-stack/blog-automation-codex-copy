@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2027-01-01T05:03:14.309Z",
+  "updatedAt": "2027-01-01T10:03:24.307Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14590,27 +14590,29 @@
       "queries": {
         "integrated::간석동 전자담배 옥스바": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-25T10:43:07.793Z",
-          "total": 1,
+          "lastCapturedAt": "2027-01-01T10:03:14.704Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-25T10:43:07.793Z"
+          "lastAttemptAt": "2027-01-01T10:03:14.704Z"
         },
         "blog_tab::간석동 전자담배 옥스바": {
           "okAgeHours": [
-            0
+            0,
+            168
           ],
-          "lastCapturedAt": "2026-12-25T10:43:14.598Z",
-          "total": 1,
+          "lastCapturedAt": "2027-01-01T10:03:22.121Z",
+          "total": 2,
           "lastStatus": "ok",
           "consecutiveFailures": 0,
-          "lastAttemptAt": "2026-12-25T10:43:14.598Z"
+          "lastAttemptAt": "2027-01-01T10:03:22.121Z"
         }
       },
-      "lastCapturedAt": "2026-12-25T10:43:14.598Z",
-      "total": 2
+      "lastCapturedAt": "2027-01-01T10:03:22.121Z",
+      "total": 4
     },
     "post-manual-my5cu698": {
       "queries": {
@@ -14666,8 +14668,8 @@
     }
   },
   "health": {
-    "lastRunAt": "2027-01-01T05:03:13.764Z",
-    "lastOkAt": "2026-12-31T11:03:12.978Z",
+    "lastRunAt": "2027-01-01T10:03:14.101Z",
+    "lastOkAt": "2027-01-01T10:03:14.101Z",
     "consecutiveFailedRuns": 0
   }
 }

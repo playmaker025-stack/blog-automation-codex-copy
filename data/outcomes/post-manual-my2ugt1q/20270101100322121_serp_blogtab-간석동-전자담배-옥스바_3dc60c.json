@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-my2ugt1q",
+  "source": "serp",
+  "capturedAt": "2027-01-01T10:03:22.121Z",
+  "postAgeHours": 168,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20270101100322121_serp_blogtab-간석동-전자담배-옥스바_3dc60c",
+  "target": {
+    "surface": "blog_tab",
+    "query": "간석동 전자담배 옥스바"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "간석동 전자담배 옥스바",
+    "surface": "blog_tab",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 4,
+    "searchedResultLimit": 7,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "223822289850",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224530691959",
+        "rank": 4
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
