@@ -2,18 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-6ddbe0b4",
-      "product": "와카 버스트",
-      "field": "batteryMah",
-      "value": "850mAh",
-      "evidence": "배터리 용량 : 850mAh",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
       "id": "cand-8976ed76",
       "product": "와카 버스트",
       "field": "charging",
@@ -5730,7 +5718,18 @@
       "postTitle": "전자담배 옥스바 오네오 프로 출시! 이야 이거 정말 좋다! 부평 만수르 베이프",
       "extractedAt": "2026-12-29T13:33:47.885Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-ecc0d2db",
+      "product": "나이트메어 V2 RDA",
+      "field": "resistanceOhm",
+      "value": "0.15옴",
+      "evidence": "0.3옴 2개로 리빌드를 고정하면 0.15옴이 됩니다",
+      "postId": "post-manual-mycugojk",
+      "postTitle": "만수동 전자담배 직접 코일을 말아주는 RDA 리빌드 방법",
+      "extractedAt": "2027-01-01T10:23:12.543Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2026-12-29T13:33:48.888Z"
+  "updatedAt": "2027-01-01T10:23:12.992Z"
 }
