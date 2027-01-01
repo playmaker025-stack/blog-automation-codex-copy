@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mycugojk",
+  "source": "serp",
+  "capturedAt": "2027-01-01T10:23:14.541Z",
+  "postAgeHours": 0,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20270101102314541_serp_integrated-만수동-전자담배-직접_1f832f",
+  "target": {
+    "surface": "integrated",
+    "query": "만수동 전자담배 직접"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "만수동 전자담배 직접",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 9,
+    "searchedResultLimit": 20,
+    "ours": [
+      {
+        "blogId": "godmaker0",
+        "logNo": "224453360618",
+        "rank": 3
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224521966617",
+        "rank": 4
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224510132691",
+        "rank": 6
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224450321386",
+        "rank": 8
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224539613270",
+        "rank": 9
+      },
+      {
+        "blogId": "iibodii00",
+        "logNo": "224293727182",
+        "rank": 19
+      }
+    ],
+    "aiBriefing": "rendered",
+    "cited": "unknown"
+  }
+}
