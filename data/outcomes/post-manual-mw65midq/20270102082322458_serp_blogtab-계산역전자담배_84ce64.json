@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw65midq",
+  "source": "serp",
+  "capturedAt": "2027-01-02T08:23:22.458Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20270102082322458_serp_blogtab-계산역전자담배_84ce64",
+  "target": {
+    "surface": "blog_tab",
+    "query": "계산역전자담배"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "계산역전자담배",
+    "surface": "blog_tab",
+    "querySource": "user",
+    "device": "mobile",
+    "rank": 1,
+    "searchedResultLimit": 30,
+    "ours": [
+      {
+        "blogId": "mansur_vape",
+        "logNo": "224468430088",
+        "rank": 1
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224368143303",
+        "rank": 22
+      },
+      {
+        "blogId": "godmaker0",
+        "logNo": "224295302695",
+        "rank": 25
+      },
+      {
+        "blogId": "moya5522",
+        "logNo": "224282236121",
+        "rank": 27
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
