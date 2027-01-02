@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2027-01-02T09:03:25.547Z",
+  "updatedAt": "2027-01-02T09:23:25.193Z",
   "posts": {
     "post-manual-mu6u9v3o": {
       "queries": {
@@ -14705,11 +14705,37 @@
       },
       "lastCapturedAt": "2027-01-01T10:23:21.610Z",
       "total": 2
+    },
+    "post-manual-mye7cz7y": {
+      "queries": {
+        "integrated::인천 전자담배 가볍고": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2027-01-02T09:23:15.811Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T09:23:15.811Z"
+        },
+        "blog_tab::인천 전자담배 가볍고": {
+          "okAgeHours": [
+            0
+          ],
+          "lastCapturedAt": "2027-01-02T09:23:22.659Z",
+          "total": 1,
+          "lastStatus": "ok",
+          "consecutiveFailures": 0,
+          "lastAttemptAt": "2027-01-02T09:23:22.659Z"
+        }
+      },
+      "lastCapturedAt": "2027-01-02T09:23:22.659Z",
+      "total": 2
     }
   },
   "health": {
-    "lastRunAt": "2027-01-02T09:03:15.063Z",
-    "lastOkAt": "2027-01-02T09:03:15.063Z",
+    "lastRunAt": "2027-01-02T09:23:15.515Z",
+    "lastOkAt": "2027-01-02T09:23:15.515Z",
     "consecutiveFailedRuns": 0
   }
 }
