@@ -15378,7 +15378,41 @@
       "publishedAt": "2027-01-01T10:22:52.601Z",
       "createdAt": "2027-01-01T10:22:52.601Z",
       "updatedAt": "2027-01-01T10:22:52.601Z"
+    },
+    {
+      "postId": "post-manual-mye7cz7y",
+      "topicId": "",
+      "userId": "b",
+      "title": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "status": "published",
+      "naverPostUrl": "https://blog.naver.com/youferst/224540667599",
+      "wordCount": 0,
+      "targetKeywords": [],
+      "outcomeTracking": {
+        "canonicalPost": {
+          "blogId": "youferst",
+          "logNo": "224540667599",
+          "canonicalUrl": "https://blog.naver.com/youferst/224540667599"
+        },
+        "targetKeywords": [
+          {
+            "query": "인천 전자담배 가볍고",
+            "role": "primary",
+            "source": "title_guess"
+          }
+        ],
+        "publishedTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+        "contentHash": "811c9dc5",
+        "trackedFrom": "2027-01-02T09:11:41.100Z",
+        "backfilled": true
+      },
+      "evalScore": null,
+      "compositionSessionId": null,
+      "pendingApproval": null,
+      "publishedAt": "2027-01-02T09:11:41.100Z",
+      "createdAt": "2027-01-02T09:11:41.100Z",
+      "updatedAt": "2027-01-02T09:11:41.100Z"
     }
   ],
-  "lastUpdated": "2027-01-01T10:22:52.601Z"
+  "lastUpdated": "2027-01-02T09:11:41.100Z"
 }
