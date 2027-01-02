@@ -2,126 +2,6 @@
   "version": 1,
   "candidates": [
     {
-      "id": "cand-8976ed76",
-      "product": "와카 버스트",
-      "field": "charging",
-      "value": "C 타입",
-      "evidence": "충전방식 : C 타입",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-24098650",
-      "product": "와카 버스트",
-      "field": "liquidRefillable",
-      "value": "액상 탱크 구조 : 2탱크 (메인 탱크 15ml + 쿨링 아이스 블라스트 5ml)",
-      "evidence": "액상 탱크 구조 : 2탱크 (메인 탱크 15ml + 쿨링 아이스 블라스트 5ml)",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "거절",
-      "decidedAt": "2026-08-27T10:29:01.113Z"
-    },
-    {
-      "id": "cand-1e67bda1",
-      "product": "와카 버스트",
-      "field": "wattControl",
-      "value": "있음",
-      "evidence": "출력모드 : 버튼 두번 터치로 변경가능하며 스무스(16W), 노멀(20W), 터보(24W) 이 세가지 출력모드를 지원합니다.",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-0dcacbc1",
-      "product": "와카 버스트",
-      "field": "airflowControl",
-      "value": "있음",
-      "evidence": "에어플로우 : 흡입압 조절 가능",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-3b606a40",
-      "product": "네스티바",
-      "field": "puffs",
-      "value": "20,000 퍼프",
-      "evidence": "최대 흡입 횟수 : 20,000 퍼프",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-63c1eae9",
-      "product": "네스티바",
-      "field": "batteryMah",
-      "value": "700mAh",
-      "evidence": "배터리 용량 : 700mAh",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-e71e2de3",
-      "product": "네스티바",
-      "field": "charging",
-      "value": "C 타입",
-      "evidence": "충전방식 : C 타입",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-882d0e92",
-      "product": "네스티바",
-      "field": "liquidRefillable",
-      "value": "액상 탱크 : 20ml",
-      "evidence": "액상 탱크 : 20ml",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "거절",
-      "decidedAt": "2026-08-27T10:29:01.113Z"
-    },
-    {
-      "id": "cand-4d380b5e",
-      "product": "네스티바",
-      "field": "wattControl",
-      "value": "있음",
-      "evidence": "출력모드 : 3가지 - 에코(2만퍼프) , 노멀(1만5천퍼프) , 터보(1만퍼프)",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
-      "id": "cand-ce6cad12",
-      "product": "네스티바",
-      "field": "airflowControl",
-      "value": "있음",
-      "evidence": "에어플로우 : 2개의 단계로 조절 가능",
-      "postId": "post-manual-mt87u9qe",
-      "postTitle": "삼산체육관역전자담배 일회용 전담 5종 만수르 에서 모아보기",
-      "extractedAt": "2026-08-25T05:20:28.454Z",
-      "status": "승인",
-      "decidedAt": "2026-08-26T03:41:26.796Z"
-    },
-    {
       "id": "cand-7af758bf",
       "product": "엘프바",
       "field": "puffs",
@@ -5729,7 +5609,117 @@
       "postTitle": "만수동 전자담배 직접 코일을 말아주는 RDA 리빌드 방법",
       "extractedAt": "2027-01-01T10:23:12.543Z",
       "status": "대기"
+    },
+    {
+      "id": "cand-1e055d66",
+      "product": "포켓코리아 아머미니",
+      "field": "form",
+      "value": "팟 일체형 입호흡 전자담배",
+      "evidence": "아머미니는 팟 일체형 입호흡 전자담배라서 코일을 직접 교체하거나 복잡한 세팅 없이 팟만 갈아끼우면 끝입니다.",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-40151062",
+      "product": "포켓코리아 아머미니",
+      "field": "inhaleMode",
+      "value": "자동",
+      "evidence": "버튼 누를 필요 없이 자동 흡입되는 단순 조작.",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-032a8a8b",
+      "product": "포켓코리아 아머미니",
+      "field": "drawStyle",
+      "value": "입호흡",
+      "evidence": "아머미니는 팟 일체형 입호흡 전자담배라서 코일을 직접 교체하거나 복잡한 세팅 없이 팟만 갈아끼우면 끝입니다.",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-ec63634d",
+      "product": "포켓코리아 아머미니",
+      "field": "sizeMm",
+      "value": "104.5*28.2*16mm",
+      "evidence": "스펙 사이즈 : 104.5*28.2*16mm",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-f30a4f4e",
+      "product": "포켓코리아 아머미니",
+      "field": "weightG",
+      "value": "49g",
+      "evidence": "무게 : 49g",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-28dd407c",
+      "product": "포켓코리아 아머미니",
+      "field": "batteryMah",
+      "value": "1,200mAh",
+      "evidence": "배터리 : 1,200mAh",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-d0bf7269",
+      "product": "포켓코리아 아머미니",
+      "field": "podMl",
+      "value": "3.5ml",
+      "evidence": "팟 용량 : 3.5ml",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-2920bd78",
+      "product": "포켓코리아 아머미니",
+      "field": "resistanceOhm",
+      "value": "0.6옴 / 0.8옴",
+      "evidence": "팟 종류 : 0.6옴 / 0.8옴 팟 용량 : 3.5ml",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-b3f7fe7e",
+      "product": "포켓코리아 아머미니",
+      "field": "batteryRechargeable",
+      "value": "가능",
+      "evidence": "C타입 충전 포트",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
+    },
+    {
+      "id": "cand-a1c96e48",
+      "product": "포켓코리아 아머미니",
+      "field": "charging",
+      "value": "C 타입",
+      "evidence": "충전 : C 타입",
+      "postId": "post-manual-mye7cz7y",
+      "postTitle": "인천 전자담배 가볍고 휴대성 좋은 입문용 기기 추천 포켓코리아 아머미니",
+      "extractedAt": "2027-01-02T09:12:02.382Z",
+      "status": "대기"
     }
   ],
-  "updatedAt": "2027-01-01T10:23:12.992Z"
+  "updatedAt": "2027-01-02T09:12:03.427Z"
 }
