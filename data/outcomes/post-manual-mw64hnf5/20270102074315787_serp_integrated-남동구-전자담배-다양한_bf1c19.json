@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "postId": "post-manual-mw64hnf5",
+  "source": "serp",
+  "capturedAt": "2027-01-02T07:43:15.787Z",
+  "postAgeHours": 1344,
+  "collector": {
+    "method": "crawler",
+    "version": "1"
+  },
+  "observationId": "20270102074315787_serp_integrated-남동구-전자담배-다양한_bf1c19",
+  "target": {
+    "surface": "integrated",
+    "query": "남동구 전자담배 다양한"
+  },
+  "status": "ok",
+  "serp": {
+    "query": "남동구 전자담배 다양한",
+    "surface": "integrated",
+    "querySource": "title_guess",
+    "device": "mobile",
+    "rank": 2,
+    "searchedResultLimit": 15,
+    "ours": [
+      {
+        "blogId": "youferst",
+        "logNo": "224468407841",
+        "rank": 2
+      },
+      {
+        "blogId": "youferst",
+        "logNo": "224412892154",
+        "rank": 12
+      }
+    ],
+    "aiBriefing": "not_rendered",
+    "cited": "unknown"
+  }
+}
